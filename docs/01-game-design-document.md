@@ -32,7 +32,7 @@ You live through 26 years of war as ordinary soldiers of the Sri Lankan Army, al
 
 ### No shooting
 
-**This is a proposal that needs the owner's approval.** Soldiers carry period equipment, but the player never aims or fires at a person. Danger is shown through sheltering, protecting others and dealing with what follows.
+**Approved by the owner on 29 December 2026.** Soldiers carry period equipment, but the player never aims or fires at a person. Danger is shown through sheltering, protecting others and dealing with what follows.
 
 Reasons:
 

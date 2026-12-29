@@ -1,0 +1,1 @@
+{ "name": "EchoesNorth.Content", "rootNamespace": "EchoesNorth.Content", "references": ["EchoesNorth.Core"], "noEngineReferences": true, "autoReferenced": false, "overrideReferences": true, "precompiledReferences": ["Newtonsoft.Json.dll"] }

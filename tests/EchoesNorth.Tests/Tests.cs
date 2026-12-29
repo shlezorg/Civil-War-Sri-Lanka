@@ -1,0 +1,199 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using EchoesNorth.Content;
+using EchoesNorth.Core;
+using Xunit;
+
+namespace EchoesNorth.Tests
+{
+    public static class Repo
+    {
+        public static string Content
+        {
+            get
+            {
+                var dir = new DirectoryInfo(AppContext.BaseDirectory);
+                while (dir != null && !File.Exists(Path.Combine(dir.FullName, "content", "sources.json"))) dir = dir.Parent;
+                return Path.Combine(dir!.FullName, "content");
+            }
+        }
+        public static PlayableMission Prototype => JsonContent.LoadMission(Path.Combine(Content, "prototype", "checkpoint.json"));
+        public static Localizer Languages => JsonContent.LoadLanguages(Path.Combine(Content, "localization"));
+    }
+
+    public class MissionTests
+    {
+        private static MissionAuthority New() => new MissionAuthority(Repo.Prototype.Mission);
+
+        [Fact]
+        public void Objectives_complete_once_and_in_order()
+        {
+            var m = New();
+            var events = new List<MissionEvent>();
+            m.Changed += events.Add;
+            Assert.Equal(CommandResult.RequirementsMissing, m.CompleteObjective("barrier"));
+            Assert.Equal(CommandResult.Accepted, m.CompleteObjective("talk"));
+            Assert.Equal(CommandResult.AlreadyComplete, m.CompleteObjective("talk"));
+            Assert.Equal(CommandResult.UnknownObjective, m.CompleteObjective("nothing"));
+            m.CompleteObjective("patient");
+            Assert.False(m.IsComplete);
+            m.CompleteObjective("barrier");
+            Assert.True(m.IsComplete);
+            Assert.Equal(new[] { "talk", "patient", "barrier", "p01" }, events.Select(e => e.Id));
+            Assert.Equal(MissionEventKind.MissionCompleted, events.Last().Kind);
+        }
+
+        [Fact]
+        public void A_listener_can_send_the_next_command_and_the_mission_still_ends_once()
+        {
+            var m = New();
+            var endings = 0;
+            m.Changed += e =>
+            {
+                if (e.Id == "talk") m.CompleteObjective("patient");
+                if (e.Id == "patient") m.CompleteObjective("barrier");
+                if (e.Kind == MissionEventKind.MissionCompleted) endings++;
+            };
+            m.CompleteObjective("talk");
+            Assert.Equal(1, endings);
+        }
+
+        [Fact]
+        public void Circular_requirements_are_rejected()
+        {
+            var bad = new MissionDefinition { Id = "x", Objectives = {
+                new ObjectiveDefinition { Id = "a", Requires = { "b" } }, new ObjectiveDefinition { Id = "b", Requires = { "a" } } } };
+            Assert.Throws<ArgumentException>(() => new MissionAuthority(bad));
+        }
+    }
+
+    public class DialogueTests
+    {
+        [Theory, InlineData(0, "p01.d03", "p01.listened"), InlineData(1, "p01.d04", "p01.followed_rules")]
+        public void Each_answer_leads_to_its_own_reply_and_then_the_objective(int answer, string reply, string remembered)
+        {
+            var d = new DialogueRunner(Repo.Prototype.Dialogues.Single());
+            string? objective = null, choice = null;
+            d.ObjectiveReached += o => objective = o;
+            d.ChoiceRemembered += c => choice = c;
+            d.Advance();
+            Assert.Throws<InvalidOperationException>(() => d.Advance());
+            Assert.Throws<ArgumentOutOfRangeException>(() => d.Choose(2));
+            d.Choose(answer);
+            Assert.Equal(reply, d.Current!.Key);
+            d.Advance();
+            Assert.Null(objective);
+            d.Advance();
+            Assert.True(d.IsFinished);
+            Assert.Equal("talk", objective);
+            Assert.Equal(remembered, choice);
+        }
+
+        [Fact]
+        public void A_link_to_a_missing_line_is_rejected()
+        {
+            var bad = new DialogueDefinition { Id = "x", Start = "a", Nodes = { new DialogueNode { Id = "a", Next = "gone" } } };
+            Assert.Throws<ArgumentException>(() => new DialogueRunner(bad));
+        }
+    }
+
+    public class LanguageTests
+    {
+        [Fact]
+        public void Untranslated_text_falls_back_to_English_and_says_so()
+        {
+            var l = Repo.Languages;
+            l.Language = "ta";
+            Assert.False(l.Get("ui.menu.new_game").IsFallback);
+            var line = l.Get("p01.d01");
+            Assert.True(line.IsFallback);
+            Assert.Equal("en", line.Language);
+            Assert.Equal("[[no.such.key]]", l.Get("no.such.key").Text);
+        }
+
+        [Fact]
+        public void Every_prototype_key_has_English_text()
+        {
+            var p = Repo.Prototype;
+            var l = Repo.Languages;
+            var nodes = p.Dialogues.SelectMany(d => d.Nodes).ToList();
+            var keys = p.Mission.Objectives.Select(o => o.Key).Append(p.Mission.TitleKey)
+                .Concat(nodes.Select(n => n.Key)).Concat(nodes.SelectMany(n => n.Choices).Select(c => c.Key));
+            Assert.All(keys, k => Assert.DoesNotContain("[[", l.Get(k).Text));
+            var objectives = p.Mission.Objectives.Select(o => o.Id).ToList();
+            Assert.All(nodes.Where(n => n.CompletesObjective != null), n => Assert.Contains(n.CompletesObjective, objectives));
+        }
+    }
+
+    public sealed class SaveTests : IDisposable
+    {
+        private readonly string _folder = Path.Combine(Path.GetTempPath(), "echoes-" + Guid.NewGuid());
+        private SaveStore Store => new SaveStore(_folder, 1, new JsonSaveCodec());
+        private string Main => Path.Combine(_folder, "slot1.json");
+        private static SaveData With(string mission) => new SaveData { CurrentMission = mission, Language = "si" };
+        public void Dispose() { if (Directory.Exists(_folder)) Directory.Delete(_folder, true); }
+
+        [Fact]
+        public void No_save_is_reported() => Assert.Equal(LoadStatus.NoSave, Store.Load().Status);
+
+        [Fact]
+        public void A_half_finished_mission_can_be_continued()
+        {
+            var before = new MissionAuthority(Repo.Prototype.Mission);
+            before.CompleteObjective("talk");
+            var data = With("p01");
+            data.CompletedObjectives.AddRange(before.Completed);
+            data.RememberedChoices.Add("p01.listened");
+            Store.Save(data);
+
+            var loaded = Store.Load();
+            Assert.Equal(LoadStatus.Loaded, loaded.Status);
+            Assert.Equal("si", loaded.Data!.Language);
+            Assert.Equal(new[] { "p01.listened" }, loaded.Data.RememberedChoices);
+            var after = new MissionAuthority(Repo.Prototype.Mission, loaded.Data.CompletedObjectives);
+            Assert.Equal(CommandResult.AlreadyComplete, after.CompleteObjective("talk"));
+            Assert.Equal(CommandResult.Accepted, after.CompleteObjective("patient"));
+        }
+
+        [Theory, InlineData(""), InlineData("{ \"Version\": 1, \"Compl"), InlineData("[]"), InlineData("null"), InlineData("{}"),
+         InlineData("{\"Version\":1,\"CompletedObjectives\":null}"), InlineData("{\"Version\":99999999999999}")]
+        public void A_damaged_save_uses_the_backup(string damage)
+        {
+            Store.Save(With("first"));
+            Store.Save(With("second"));
+            File.WriteAllText(Main, damage);
+            var r = Store.Load();
+            Assert.Equal(LoadStatus.LoadedFromBackup, r.Status);
+            Assert.Equal("first", r.Data!.CurrentMission);
+        }
+
+        [Fact]
+        public void Saving_over_damage_keeps_the_good_backup()
+        {
+            Store.Save(With("first"));
+            Store.Save(With("second"));
+            File.WriteAllText(Main, "broken");
+            Store.Save(With("third"));
+            Assert.Equal("third", Store.Load().Data!.CurrentMission);
+            File.WriteAllText(Main, "broken again");
+            Assert.Equal("first", Store.Load().Data!.CurrentMission);
+        }
+
+        [Fact]
+        public void Damage_without_a_backup_is_reported()
+        {
+            Directory.CreateDirectory(_folder);
+            File.WriteAllText(Main, "broken");
+            Assert.Equal(LoadStatus.Damaged, Store.Load().Status);
+        }
+
+        [Fact]
+        public void A_save_from_a_newer_game_is_not_opened()
+        {
+            Store.Save(new SaveData { Version = SaveData.CurrentVersion + 1 });
+            Assert.Equal(LoadStatus.FromNewerGame, Store.Load().Status);
+        }
+    }
+}

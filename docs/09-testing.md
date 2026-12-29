@@ -5,7 +5,8 @@
 | Check | State |
 |---|---|
 | `python tools/content.py check` | Exists and runs |
-| Everything below | Planned. There is no game to test yet. |
+| `dotnet test tests/EchoesNorth.Tests` | Exists. Covers missions, dialogue, language and saves outside Unity. |
+| Everything that needs Unity | Planned. There is no game to test yet. |
 
 Record real results only. A test that was not run is written as "not run".
 
@@ -14,7 +15,7 @@ Record real results only. A test that was not run is written as "not run".
 | Kind | Tool | When |
 |---|---|---|
 | Content data | `tools/content.py` | Before every commit that touches `content/` |
-| Core rules | Unity Test Framework, Edit Mode | Every change |
+| Core rules | .NET test project | Every change |
 | Scenes and flow | Unity Test Framework, Play Mode | Every milestone |
 | Manual playthrough | Checklist below | Every build given to anyone |
 | Performance | Unity Profiler on the development laptop | From the prototype on |
@@ -49,3 +50,4 @@ Each mission's own tests are in the [mission document](04-campaign-missions.md).
 
 | Date | Build | Test | Result | Tester | Notes |
 |---|---|---|---|---|---|
+| 29 December 2026 | No build | Core rules, 20 tests | 20 passed | Claude | .NET 10, outside Unity |

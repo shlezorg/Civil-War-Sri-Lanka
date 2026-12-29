@@ -1006,6 +1006,50 @@
     "chapter.5.title": {
       "text": "The Last Chapter",
       "status": "source"
+    },
+    "p01.title": {
+      "text": "The Queue",
+      "status": "source"
+    },
+    "p01.o01": {
+      "text": "Speak with the teacher at the front of the queue",
+      "status": "source"
+    },
+    "p01.o02": {
+      "text": "Bring the sick man out of the sun",
+      "status": "source"
+    },
+    "p01.o03": {
+      "text": "Raise the barrier",
+      "status": "source"
+    },
+    "p01.d01": {
+      "text": "There is a sick man behind me. He has been standing since seven.",
+      "status": "source"
+    },
+    "p01.d02": {
+      "text": "The barrier opens at nine, teacher.",
+      "status": "source"
+    },
+    "p01.c01": {
+      "text": "Which man? Show me.",
+      "status": "source"
+    },
+    "p01.c02": {
+      "text": "Those are my orders.",
+      "status": "source"
+    },
+    "p01.d03": {
+      "text": "The one in the white shirt. Thank you for looking.",
+      "status": "source"
+    },
+    "p01.d04": {
+      "text": "Then your orders can hold his arm while he falls.",
+      "status": "source"
+    },
+    "p01.d05": {
+      "text": "Bring him into the shade. I will open it.",
+      "status": "source"
     }
   }
 }

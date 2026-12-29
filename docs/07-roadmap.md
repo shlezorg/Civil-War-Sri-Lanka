@@ -4,7 +4,7 @@ Time estimates assume one student working about 12 hours a week. They are rough 
 
 | Milestone | Finished when | Estimate |
 |---|---|---|
-| **M1 Planning** | Architecture approved, documents reviewed | Now |
+| **M1 Planning** | Architecture approved, documents reviewed | Approved 29 December 2026. Outside review still to do. |
 | **M2a Text test** | Sinhala and Tamil show correctly in a Unity build and a native reader confirms both | 1 week |
 | **M2b Prototype** | Menu, one scene, one character, dialogue, three objectives, results, save and load, in a Windows build that passes its tests | 6 to 8 weeks |
 | **M3 Core systems** | Every offline system in the architecture works, and a new mission can be added using data and a scene | 4 to 5 months |

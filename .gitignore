@@ -29,3 +29,7 @@
 __pycache__/
 Thumbs.db
 Desktop.ini
+
+# .NET tests
+/tests/**/bin/
+/tests/**/obj/

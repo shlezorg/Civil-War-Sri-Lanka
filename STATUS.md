@@ -13,11 +13,9 @@ Last updated: 29 December 2026
 - [x] Source, asset and risk registers, first version
 - [x] Roadmap and testing plan
 - [x] Content checker
-
-## Waiting for approval
-
-- [ ] Engine and architecture
-- [ ] No-shooting design, described in the [design document](docs/01-game-design-document.md)
+- [x] Engine, architecture and no-shooting design approved ([decision 0002](docs/decisions/0002-owner-approvals.md))
+- [x] Core rules for missions, dialogue, language and saves, with 20 passing tests outside Unity
+- [x] Openly licensed fonts for all three languages
 
 ## Not done
 
@@ -27,4 +25,6 @@ Last updated: 29 December 2026
 - [ ] Consent for the living historical profile
 - [ ] Documentation for the entry "Nero"
 - [ ] Unity installation
-- [ ] Any game code, scene, model, sound or build
+- [ ] Proof that Sinhala and Tamil display correctly in Unity
+- [ ] Core rules compiled and run inside Unity
+- [ ] Any scene, movement, camera, interface, model, sound or build

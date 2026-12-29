@@ -1,3 +1,11 @@
 # game/
 
-The Unity project goes here. It does not exist yet. It is created at the start of Phase 2, after the architecture is approved. See [setup](../docs/10-setup.md).
+The Unity project folder. Unity has not opened it yet, so there is no scene and nothing to play.
+
+What exists:
+
+- `Assets/Scripts/Core/`: mission, dialogue, language and save rules in plain C#
+- `Assets/Scripts/Content/`: reads the JSON files in `content/`
+- `Assets/Fonts/`: Noto fonts for English, Sinhala and Tamil
+
+The rules are tested without Unity by the project in `tests/`.

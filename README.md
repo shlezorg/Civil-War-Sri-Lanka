@@ -2,7 +2,7 @@
 
 A story-driven 3D historical drama set in Sri Lanka between 1983 and 2009, for 1 to 10 players. It is about people, memory and consequences. It is not a combat simulator.
 
-**Status: Phase 1, planning. There is no playable game yet.** See [STATUS.md](STATUS.md) for what is done and what is not.
+**Status: Phase 2, prototype started. The core rules are written and tested, but there is no playable game yet.** See [STATUS.md](STATUS.md) for what is done and what is not.
 
 ## Documents
 
@@ -18,6 +18,7 @@ A story-driven 3D historical drama set in Sri Lanka between 1983 and 2009, for 1
 | [Roadmap](docs/07-roadmap.md) | Milestones and time estimates |
 | [Risk register](docs/08-risk-register.md) | What could go wrong and what we do about it |
 | [Testing plan](docs/09-testing.md) | How each milestone is checked |
+| [Third-party material](THIRD_PARTY.md) | What we use from others, and the licences |
 | [Setup](docs/10-setup.md) | Preparing a computer, dependencies and configuration |
 
 ## Folders
@@ -27,10 +28,19 @@ content/         Missions, characters, sources and translations (the master data
 docs/            Planning documents
 docs/decisions/  Important technical decisions and their reasons
 tools/           Scripts that check content and build documents
-game/            Unity project (created in Phase 2)
+game/            Unity project: core rules and fonts so far
+tests/           Automated tests that run without Unity
 server/          Reserved for a later server
 assets-source/   Editable art and audio originals (Git LFS)
 private/         Personal details awaiting consent, ignored by Git
+```
+
+## Running the tests
+
+You need the .NET 10 SDK.
+
+```
+dotnet test tests/EchoesNorth.Tests
 ```
 
 ## Checking the content

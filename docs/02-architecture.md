@@ -1,6 +1,6 @@
 # Technical architecture
 
-Version 0.1. **Waiting for the owner's approval. No game code is written until then.**
+Version 0.1. Approved by the owner on 29 December 2026.
 
 ## The development computer
 
@@ -32,6 +32,7 @@ The project folder and the GitHub repository were both empty.
 | Multiplayer (Phase 4) | Netcode for GameObjects, with Unity's session, lobby and relay services |
 | Saves | Versioned JSON files on the player's computer |
 | Backend | None until Phase 4 shows we need one |
+| Reading JSON | Newtonsoft.Json, through Unity's package |
 | 3D modelling | Blender |
 | Target | Windows PC, 1080p at 60 frames per second on this laptop |
 

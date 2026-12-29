@@ -1,7 +1,7 @@
 # Decision 0001: engine
 
 **Date:** 29 December 2026  
-**Status:** proposed, waiting for the owner's approval
+**Status:** accepted, see [decision 0002](0002-owner-approvals.md)
 
 ## Comparison
 

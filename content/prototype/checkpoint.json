@@ -1,0 +1,29 @@
+{
+  "Schema": 1,
+  "Note": "Prototype scene. Fictional, set at the Mission 3 checkpoint, November 1984. Not one of the 30 missions.",
+  "Mission": {
+    "Id": "p01",
+    "TitleKey": "p01.title",
+    "Objectives": [
+      { "Id": "talk", "Key": "p01.o01", "Requires": [] },
+      { "Id": "patient", "Key": "p01.o02", "Requires": ["talk"] },
+      { "Id": "barrier", "Key": "p01.o03", "Requires": ["patient"] }
+    ]
+  },
+  "Dialogues": [
+    {
+      "Id": "teacher",
+      "Start": "a",
+      "Nodes": [
+        { "Id": "a", "Speaker": "yogarani", "Key": "p01.d01", "Next": "b" },
+        { "Id": "b", "Speaker": "nimal", "Key": "p01.d02", "Choices": [
+          { "Key": "p01.c01", "Next": "c", "Remember": "p01.listened" },
+          { "Key": "p01.c02", "Next": "d", "Remember": "p01.followed_rules" }
+        ] },
+        { "Id": "c", "Speaker": "yogarani", "Key": "p01.d03", "Next": "e" },
+        { "Id": "d", "Speaker": "yogarani", "Key": "p01.d04", "Next": "e" },
+        { "Id": "e", "Speaker": "nimal", "Key": "p01.d05", "CompletesObjective": "talk" }
+      ]
+    }
+  ]
+}
