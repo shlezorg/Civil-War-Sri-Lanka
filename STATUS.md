@@ -22,7 +22,7 @@ Last updated: 29 December 2026
 - [x] Detailed people with walking, talking, coughing and sitting animations, in local dress
 - [x] Detailed bus, road, hut, shelter, barrier, palms, water and sky
 - [x] One short mission from menu to results, with dialogue, a choice, three objectives, pause and saving
-- [x] Six automated play tests, passed in a Windows build
+- [x] Ten automated play tests passed in a Windows build. An eleventh, for sound, passed in the editor.
 - [x] Sound for walking, objects, vehicles and nature, with a volume setting
 - [x] First playable version of Mission 1, "Thirteen Names": a night camp, four objectives, four choices and provisional history notes
 - [x] Windows build, started on the development laptop

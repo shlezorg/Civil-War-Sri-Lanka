@@ -61,3 +61,7 @@ Each mission's own tests are in the [mission document](04-campaign-missions.md).
 | 29 December 2026 | Second Windows build | Manual playthrough, gamepad, frame rate | Not run | | |
 | 29 December 2026 | Mission 1 and sound | Core rules and text, 22 tests | 22 passed | Claude | One test checks that no real person is named |
 | 29 December 2026 | Mission 1 and sound, test build | Unity play tests, 10 tests | 10 passed | Claude | Windows player on the development laptop. The gamepad was simulated, and only for the first part of Mission 1. |
+| 29 December 2026 | Mission 1 and sound | Loudness of the camp inside the game, in the Unity editor | Passed | Claude | Clearly above silence, and silent at volume 0 |
+| 29 December 2026 | Third Windows build, 285 MB | Sound sent to Windows, first try | Failed | Claude | Windows could not open the Bluetooth headphones, so Unity ran without sound |
+| 29 December 2026 | Third Windows build, 285 MB | Sound sent to Windows, second try | Passed | Claude | Same build, after the headphones worked again. Measured, not listened to. |
+| 29 December 2026 | Third Windows build, 285 MB | Manual playthrough, real gamepad, frame rate | Not run | | |

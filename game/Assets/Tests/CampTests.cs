@@ -145,6 +145,30 @@ namespace EchoesNorth.PlayTests
 
         private string Hint() => _game.HintKey;
 
+        /// <summary>Measures the finished mix inside the game, so it also works when the computer has no working sound output.</summary>
+        [UnityTest, Timeout(60000)]
+        public IEnumerator The_camp_can_be_heard_and_volume_zero_is_silent()
+        {
+            _game.NewGame();
+            yield return Read(0);
+            yield return new WaitForSeconds(2.5f);
+            float loud = 0, quiet = 0;
+            for (var i = 0; i < 30; i++, loud = Mathf.Max(loud, Loudness())) yield return null;
+            Debug.Log($"Camp loudness: {loud:F4}");
+            Assert.Greater(loud, 0.003f, "The camp must be heard.");
+            for (var i = 0; i < 10; i++) _game.SetVolume(_game.Volume - 1);
+            yield return new WaitForSeconds(0.5f);
+            for (var i = 0; i < 30; i++, quiet = Mathf.Max(quiet, Loudness())) yield return null;
+            Assert.Less(quiet, 0.0001f);
+        }
+
+        private static float Loudness()
+        {
+            var wave = new float[1024];
+            AudioListener.GetOutputData(wave, 0);
+            return Mathf.Sqrt(wave.Average(s => s * s));
+        }
+
         [UnityTest, Timeout(200000)]
         public IEnumerator The_tutorial_works_with_a_gamepad()
         {
