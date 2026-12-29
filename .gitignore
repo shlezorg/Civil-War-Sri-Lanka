@@ -33,3 +33,7 @@ Desktop.ini
 # .NET tests
 /tests/**/bin/
 /tests/**/obj/
+
+game/.vscode/
+game/Assets/InitTestScene*
+game/Assets/StreamingAssets*

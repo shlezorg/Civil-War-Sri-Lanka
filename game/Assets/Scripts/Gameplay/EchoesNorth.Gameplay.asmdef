@@ -1,0 +1,1 @@
+{ "name": "EchoesNorth.Gameplay", "rootNamespace": "EchoesNorth.Gameplay", "references": ["EchoesNorth.Core", "EchoesNorth.Content", "Unity.InputSystem", "Unity.Cinemachine"] }

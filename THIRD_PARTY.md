@@ -10,6 +10,8 @@
 
 The font licences are beside the fonts in `game/Assets/Fonts/`. The fonts themselves are unmodified, but the files were renamed.
 
+The starting project and render settings come from Unity's own Universal 3D template and are used under the Unity terms.
+
 Newtonsoft.Json and xUnit are downloaded by the test project and are not stored in this repository. Newtonsoft.Json will also ship in the game through Unity's own package.
 
 ## Rules

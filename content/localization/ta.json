@@ -1050,6 +1050,82 @@
     "p01.d05": {
       "text": "",
       "status": "untranslated"
+    },
+    "ui.game_title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.prototype_note": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.translation_pending": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.menu.replace_save": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.save.backup": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.save.damaged": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.save.newer": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.prompt.talk": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.prompt.help": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.prompt.barrier": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.next": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.pause.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.pause.resume": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.pause.to_menu": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.p01.listened": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.p01.followed_rules": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "character.nimal": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "character.yogarani": {
+      "text": "",
+      "status": "untranslated"
     }
   }
 }

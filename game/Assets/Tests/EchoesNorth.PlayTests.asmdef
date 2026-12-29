@@ -1,0 +1,1 @@
+{ "name": "EchoesNorth.PlayTests", "rootNamespace": "EchoesNorth.PlayTests", "references": ["EchoesNorth.Core", "EchoesNorth.Gameplay", "EchoesNorth.UI", "Unity.InputSystem", "UnityEngine.TestRunner"], "overrideReferences": true, "precompiledReferences": ["nunit.framework.dll"], "autoReferenced": false, "defineConstraints": ["UNITY_INCLUDE_TESTS"] }

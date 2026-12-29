@@ -16,6 +16,12 @@ Last updated: 29 December 2026
 - [x] Engine, architecture and no-shooting design approved ([decision 0002](docs/decisions/0002-owner-approvals.md))
 - [x] Core rules for missions, dialogue, language and saves, with 20 passing tests outside Unity
 - [x] Openly licensed fonts for all three languages
+- [x] Unity 6.7 LTS installed and the project created
+- [x] Core rules compiled and run inside Unity
+- [x] Grey-box checkpoint scene with movement and camera
+- [x] One short mission from menu to results, with dialogue, a choice, three objectives, pause and saving
+- [x] Six automated play tests, passed in a Windows build
+- [x] Windows build, started on the development laptop
 
 ## Not done
 
@@ -24,7 +30,11 @@ Last updated: 29 December 2026
 - [ ] Any reviewed Sinhala or Tamil translation. Six interface strings are unreviewed machine drafts used for font tests.
 - [ ] Consent for the living historical profile
 - [ ] Documentation for the entry "Nero"
-- [ ] Unity installation
-- [ ] Proof that Sinhala and Tamil display correctly in Unity
-- [ ] Core rules compiled and run inside Unity
-- [ ] Any scene, movement, camera, interface, model, sound or build
+- [ ] A native reader's confirmation that Sinhala and Tamil display correctly. The six sample strings look correct in screenshots.
+- [ ] Prototype played by a person. So far only automated tests have played it.
+- [ ] Gamepad test. The controls are written but no gamepad has been tried.
+- [ ] Build tried on a computer without Unity
+- [ ] Performance measurement
+- [ ] Finished models, animation, music, sound or voices
+- [ ] Any of the 30 campaign missions
+- [ ] Multiplayer

@@ -6,7 +6,8 @@
 |---|---|
 | `python tools/content.py check` | Exists and runs |
 | `dotnet test tests/EchoesNorth.Tests` | Exists. Covers missions, dialogue, language and saves outside Unity. |
-| Everything that needs Unity | Planned. There is no game to test yet. |
+| Unity play tests in `game/Assets/Tests` | Exist. Six tests play the prototype. The menu keyboard test needs a focused window, so it is skipped in the editor's batch mode and runs in the Windows build. |
+| Multiplayer, performance and language review | Planned |
 
 Record real results only. A test that was not run is written as "not run".
 
@@ -51,3 +52,7 @@ Each mission's own tests are in the [mission document](04-campaign-missions.md).
 | Date | Build | Test | Result | Tester | Notes |
 |---|---|---|---|---|---|
 | 29 December 2026 | No build | Core rules, 20 tests | 20 passed | Claude | .NET 10, outside Unity |
+| 29 December 2026 | Prototype test build | Unity play tests, 6 tests | 6 passed | Claude | Windows player on the development laptop |
+| 29 December 2026 | First Windows build, 105 MB | Starts without errors in the log | Passed | Claude | 20 seconds, without a window |
+| 29 December 2026 | First Windows build | Manual playthrough | Not run | | |
+| 29 December 2026 | First Windows build | Gamepad | Not run | | |

@@ -1050,6 +1050,82 @@
     "p01.d05": {
       "text": "Bring him into the shade. I will open it.",
       "status": "source"
+    },
+    "ui.game_title": {
+      "text": "Echoes of the North",
+      "status": "source"
+    },
+    "ui.prototype_note": {
+      "text": "Prototype. Simple shapes stand in for finished art.",
+      "status": "source"
+    },
+    "ui.translation_pending": {
+      "text": "Some text is not translated yet",
+      "status": "source"
+    },
+    "ui.menu.replace_save": {
+      "text": "This will replace your saved game. Press New Game again to go on.",
+      "status": "source"
+    },
+    "ui.save.backup": {
+      "text": "Your last save was damaged, so an older one was opened.",
+      "status": "source"
+    },
+    "ui.save.damaged": {
+      "text": "Your saved game is damaged and cannot be opened.",
+      "status": "source"
+    },
+    "ui.save.newer": {
+      "text": "Your save was made by a newer version of the game.",
+      "status": "source"
+    },
+    "ui.prompt.talk": {
+      "text": "Talk",
+      "status": "source"
+    },
+    "ui.prompt.help": {
+      "text": "Help him walk",
+      "status": "source"
+    },
+    "ui.prompt.barrier": {
+      "text": "Raise the barrier",
+      "status": "source"
+    },
+    "ui.next": {
+      "text": "Next",
+      "status": "source"
+    },
+    "ui.pause.title": {
+      "text": "Paused",
+      "status": "source"
+    },
+    "ui.pause.resume": {
+      "text": "Resume",
+      "status": "source"
+    },
+    "ui.pause.to_menu": {
+      "text": "Save and return to menu",
+      "status": "source"
+    },
+    "ui.results.title": {
+      "text": "The queue moves",
+      "status": "source"
+    },
+    "ui.results.p01.listened": {
+      "text": "You asked which man was sick. Yogarani will remember that you looked.",
+      "status": "source"
+    },
+    "ui.results.p01.followed_rules": {
+      "text": "You answered with your orders. Yogarani will remember that too.",
+      "status": "source"
+    },
+    "character.nimal": {
+      "text": "Nimal",
+      "status": "source"
+    },
+    "character.yogarani": {
+      "text": "Yogarani",
+      "status": "source"
     }
   }
 }
