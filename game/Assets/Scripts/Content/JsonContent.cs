@@ -32,6 +32,7 @@ namespace EchoesNorth.Content
             {
                 var settings = (File.Exists(path) ? JsonConvert.DeserializeObject<GameSettings>(File.ReadAllText(path, Encoding.UTF8)) : null) ?? new GameSettings();
                 settings.Volume = Math.Max(0, Math.Min(10, settings.Volume));
+                if (!(settings.Language is "si" or "ta" or "en")) settings.Language = new GameSettings().Language;
                 return settings;
             }
             catch (Exception e) when (e is JsonException || e is IOException || e is OverflowException)

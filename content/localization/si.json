@@ -28,36 +28,36 @@
       "status": "machine_draft_unreviewed"
     },
     "m01.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "නම් දහතුනක්",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "නම් හෙමින් ලියන්න, නිමල්. ඔය අකුරු කියවන්නේ කාගේ හරි අම්මා කෙනෙක්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඊයෙත් එයාලා කුස්සියේ හිනා වෙවී හිටියා. එයාගේ ලයිටරේ තාම මගේ ළඟ.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "සර්, කොල්ලෝ එළියට යන්න කතා වෙනවා. කවුද එයාලව නවත්තන්නේ?",
+      "status": "machine_draft_unreviewed"
     },
     "m01.o01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "රෑ මුර වටය යමින් ඇවිදින්නත් වටපිට බලන්නත් පුරුදු වෙන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m01.o02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "උත්තර නොලැබුණු රේඩියෝ ලොග් පොත අසේල ලුතිනන්ට ගෙනියන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m01.o03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පුද්ගලික පෙට්ටි දහතුන පරිස්සමෙන් එකතු කරන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m01.o04": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ගේට්ටුව ළඟ ඉන්න අය යන්න කලින් අසේලව හොයාගන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m02.title": {
       "text": "",
@@ -988,504 +988,536 @@
       "status": "untranslated"
     },
     "chapter.1.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ආරම්භය",
+      "status": "machine_draft_unreviewed"
     },
     "chapter.2.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "කොඩි තුනක්",
+      "status": "machine_draft_unreviewed"
     },
     "chapter.3.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "බෙදුණු අවුරුදු",
+      "status": "machine_draft_unreviewed"
     },
     "chapter.4.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "බිඳෙනසුලු සාමය",
+      "status": "machine_draft_unreviewed"
     },
     "chapter.5.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "අවසන් පරිච්ඡේදය",
+      "status": "machine_draft_unreviewed"
     },
     "p01.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පෝලිම",
+      "status": "machine_draft_unreviewed"
     },
     "p01.o01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පෝලිම ඉස්සරහ ඉන්න ගුරුතුමිය එක්ක කතා කරන්න",
+      "status": "machine_draft_unreviewed"
     },
     "p01.o02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "අසනීප මනුස්සයා අව්වෙන් එහාට ගෙනියන්න",
+      "status": "machine_draft_unreviewed"
     },
     "p01.o03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "බාධකය උස්සන්න",
+      "status": "machine_draft_unreviewed"
     },
     "p01.d01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මගේ පිටිපස්සේ අසනීප මනුස්සයෙක් ඉන්නවා. එයා හතේ ඉඳලා හිටගෙන.",
+      "status": "machine_draft_unreviewed"
     },
     "p01.d02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "බාධකය අරින්නේ නවයට, ටීචර්.",
+      "status": "machine_draft_unreviewed"
     },
     "p01.c01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "කවුද ඒ මනුස්සයා? මට පෙන්නන්න.",
+      "status": "machine_draft_unreviewed"
     },
     "p01.c02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මට ලැබිලා තියෙන නියෝගය ඒක.",
+      "status": "machine_draft_unreviewed"
     },
     "p01.d03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "සුදු කමිසේ ඇඳන් ඉන්න කෙනා. බැලුවට ස්තූතියි.",
+      "status": "machine_draft_unreviewed"
     },
     "p01.d04": {
-      "text": "",
-      "status": "untranslated"
+      "text": "එහෙනම් එයා වැටෙද්දී, ඔයාගේ නියෝගයට එයාගේ අතින් අල්ලගන්න කියන්න.",
+      "status": "machine_draft_unreviewed"
     },
     "p01.d05": {
-      "text": "",
-      "status": "untranslated"
+      "text": "එයාව හෙවණට එක්කගෙන එන්න. මම බාධකය අරින්නම්.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.game_title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "උතුරේ දෝංකාරය",
+      "status": "machine_draft_unreviewed"
     },
     "ui.prototype_note": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මුල් අනුවාදය. දැනට කොටස් දෙකයි.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.translation_pending": {
-      "text": "",
-      "status": "untranslated"
+      "text": "සමහර කොටස් තවම පරිවර්තනය කරලා නැහැ",
+      "status": "machine_draft_unreviewed"
     },
     "ui.menu.replace_save": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මේකෙන් ඔබේ සුරැකි ක්‍රීඩාව මැකෙනවා. ඉදිරියට යන්න, ආයෙත් ඔබන්න.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.save.backup": {
-      "text": "",
-      "status": "untranslated"
+      "text": "අන්තිම සුරැකුම හානි වෙලා තිබුණු නිසා, පරණ එකක් විවෘත කළා.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.save.damaged": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඔබේ සුරැකි ක්‍රීඩාව හානි වෙලා. ඒක විවෘත කරන්න බැහැ.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.save.newer": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඔබේ සුරැකුම හදලා තියෙන්නේ ක්‍රීඩාවේ අලුත් අනුවාදයකින්.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.prompt.talk": {
-      "text": "",
-      "status": "untranslated"
+      "text": "කතා කරන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.prompt.help": {
-      "text": "",
-      "status": "untranslated"
+      "text": "එයාට ඇවිදින්න උදව් කරන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.prompt.barrier": {
-      "text": "",
-      "status": "untranslated"
+      "text": "බාධකය උස්සන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.next": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඊළඟ",
+      "status": "machine_draft_unreviewed"
     },
     "ui.pause.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "නවතා ඇත",
+      "status": "machine_draft_unreviewed"
     },
     "ui.pause.resume": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ආයෙත් පටන් ගන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.pause.to_menu": {
-      "text": "",
-      "status": "untranslated"
+      "text": "සුරැකලා මෙනුවට යන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පෝලිම ඉස්සරහට යනවා",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.p01.listened": {
-      "text": "",
-      "status": "untranslated"
+      "text": "අසනීප කවුද කියලා ඔබ ඇහුවා. ඔබ හැරිලා බැලුව එක යෝගරාණිට මතක හිටියි.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.p01.followed_rules": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඔබ උත්තර දුන්නේ නියෝගයෙන්. යෝගරාණිට ඒකත් මතක හිටියි.",
+      "status": "machine_draft_unreviewed"
     },
     "character.nimal": {
-      "text": "",
-      "status": "untranslated"
+      "text": "නිමල්",
+      "status": "machine_draft_unreviewed"
     },
     "character.yogarani": {
-      "text": "",
-      "status": "untranslated"
+      "text": "යෝගරාණි",
+      "status": "machine_draft_unreviewed"
     },
     "ui.settings.sound": {
       "text": "ශබ්දය",
       "status": "machine_draft_unreviewed"
     },
     "ui.results.next": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඊළඟ කොටසට යන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.history": {
-      "text": "",
-      "status": "untranslated"
+      "text": "දන්නා කරුණු",
+      "status": "machine_draft_unreviewed"
     },
     "m01.n01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "1983 ජූලි 24. එළි වෙන්න කලින්. යාපනය අර්ධද්වීපයේ පුංචි හමුදා කඳවුරක්. නිමල් සොල්දාදුවෙක් වෙලා තාම සති තුනයි.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d04": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පාම් ටූ, මේ පාම් වන්. උත්තර දෙන්න, ඕවර්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.n02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "රේඩියෝවෙන් ඇහෙන්නේ හිස් හඬක් විතරයි.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d05": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පාම් ටූ, මේ පාම් වන්. අපි අහගෙන ඉන්නේ. උත්තර දෙන්න, ඕවර්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d06": {
-      "text": "",
-      "status": "untranslated"
+      "text": "හෑන්ඩ්සෙට් එක මට දීපන්, නිමල්. ගිහින් වටයක් ඇවිදලා වරෙන්. මේ නිහඬකම අහගෙන ඉන්නවට වඩා, ඇවිදින එක ලේසියි.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d07": {
-      "text": "",
-      "status": "untranslated"
+      "text": "එයාලා කිව්වේ මහ රෑ වෙන්න කලින් එනවා කියලා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d08": {
-      "text": "",
-      "status": "untranslated"
+      "text": "එහෙනම් එයාලා පරක්කුයි. ආවම මම හොඳටම බනිනවා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d09": {
-      "text": "",
-      "status": "untranslated"
+      "text": "දහනම පාරක් කතා කළා. හැම එකක්ම මම ලිව්වා. ලොග් පොත අසේල ලුතිනන් මහත්තයාට ගිහින් දීපන්. ඒක අරගෙන යන්න මට හිත හදාගන්න බෑ.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d10": {
-      "text": "",
-      "status": "untranslated"
+      "text": "සර්, රේඩියෝ ලොග් පොත. දහනම පාරක් කතා කළා. උත්තරයක් නෑ.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d11": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මම දන්නවා. මූලස්ථානයෙන් කතා කළා. පාරේදී, හැංගිලා ඉඳලා පහර දීලා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d12": {
-      "text": "",
-      "status": "untranslated"
+      "text": "අපේ කොල්ලෝ දහතුන් දෙනෙක් නැති වුණා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d13": {
-      "text": "",
-      "status": "untranslated"
+      "text": "දහතුන් දෙනෙක්, සර්?",
+      "status": "machine_draft_unreviewed"
     },
     "m01.c01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මම මොකක්ද කරන්න ඕනෙ, සර්?",
+      "status": "machine_draft_unreviewed"
     },
     "m01.c02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "කවුද මේක කළේ, සර්?",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d14": {
-      "text": "",
-      "status": "untranslated"
+      "text": "කළුවරේ හිටපු, තුවක්කු තිබුණු මිනිස්සු. අපේ ගේට්ටුවෙන් පේන මිනිස්සු නෙවෙයි. අද දවසේ ඒක මතක තියාගන්න, නිමල්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d15": {
-      "text": "",
-      "status": "untranslated"
+      "text": "එයාලගේ බඩු තියෙන්නේ බැරැක්කෙ. හැම කෙනෙක්ගෙම පෙට්ටිය දිග මේසෙ උඩින් තියන්න. පරිස්සමෙන්. ඒවා අරින්නේ එයාලගේ ගෙවල්වල අය.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.n03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පැයකට පස්සේ.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d16": {
-      "text": "",
-      "status": "untranslated"
+      "text": "රුවන්. ඔය උඹ ළඟ තියෙන්නේ එයාගේ පෙට්ටිය.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.c03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ලයිටරේ ඒකට දාපන්. ඒක එයා එක්කම ගෙදර යන්න ඕනෙ.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.c04": {
-      "text": "",
-      "status": "untranslated"
+      "text": "තියාගනින්. අපි මෙහෙම කසුකුසු ගානවා දැක්කොත් එයා හිනා වෙයි.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d17": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඔව්. දැන් ඒක එයාගේ අම්මගේ.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d18": {
-      "text": "",
-      "status": "untranslated"
+      "text": "හිනා වෙයි තමයි. දවසක මමම ගිහින් ඒක එයාගේ අම්මගේ අතට දෙනවා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.n04": {
-      "text": "",
-      "status": "untranslated"
+      "text": "නිමල් පළමු නම ලිව්වා. ඊට පස්සේ ඊළඟ නම. හයවෙනි නම ලියද්දී, ඔහුගේ අත වෙව්ලන එක නැවතිලා තිබුණා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d19": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ලියලා ඉවර වුණාම ගණන් කරන්න. ආයෙත් ගණන් කරන්න. එක්කෙනෙක්වත් මඟ ඇරෙන්න බෑ.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.n05": {
-      "text": "",
-      "status": "untranslated"
+      "text": "නම් දහතුනක්. එළියේ මිනිස්සු කෑගහන්න පටන් අරගෙන.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.n06": {
-      "text": "",
-      "status": "untranslated"
+      "text": "එළිය වැටෙන වෙලාව.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d20": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මම. එයාලා මොනවා කරනවා කියලද කියන්නේ?",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d21": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මේකට කවුරුහරි වන්දි ගෙවන්න ඕනෙ කියනවා, සර්. එයාලා බලාගෙන ඉන්නේ ගම දිහා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d22": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඔයා, නිමල්? ඔයා මොකද කියන්නේ?",
+      "status": "machine_draft_unreviewed"
     },
     "m01.c05": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මටත් ඕනෙ කවුරුහරි මේකට වන්දි ගෙවනවා දකින්න, සර්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.c06": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මට තවත් නම් ලියන්න ඕනෙ නෑ, සර්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d23": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මටත් එහෙමයි. ඒ නිසයි අපි දෙන්නගෙන කවුරුවත් අර ගේට්ටුව ළඟ තනියම හිටගන්න හොඳ නැත්තේ. මාත් එක්ක එන්න.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d24": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඔව්. මටත් ඕනෙ නෑ. මාත් එක්ක එන්න.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d25": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ගේට්ටුව අරින්න, සර්. යන්න ඕනෙ කොහෙද කියලා අපි දන්නවා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d26": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඔයාලා දන්නේ ගමක් තියෙන තැන විතරයි. මේක කළේ කවුද කියලා දන්නේ නෑ. ඒ ගෙවල්වල පොඩි ළමයි නිදි.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d27": {
-      "text": "",
-      "status": "untranslated"
+      "text": "එයා මගේ යාළුවා, සර්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d28": {
-      "text": "",
-      "status": "untranslated"
+      "text": "එයා මගෙත් කෙනෙක්. දැන් එළියට ගියොත්, ඒක එයා වෙනුවෙන් නෙවෙයි. ගේට්ටුව අරින්නේ නෑ.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.n07": {
-      "text": "",
-      "status": "untranslated"
+      "text": "කවුරුවත් හෙල්ලෙන්නේ නෑ. රුවන් බලාගෙන ඉන්නේ නිමල් දිහා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.c07": {
-      "text": "",
-      "status": "untranslated"
+      "text": "රුවන්. වරෙන්, පොත ඉවර කරන්න මට උදව් කරපන්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.c08": {
-      "text": "",
-      "status": "untranslated"
+      "text": "කතා නොකර ලුතිනන් මහත්තයා ළඟින් හිටගන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m01.d29": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මගේ අකුරු උඹේ ඒවටත් වඩා කැතයි.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.n08": {
-      "text": "",
-      "status": "untranslated"
+      "text": "නිමල් ලුතිනන්වරයා ළඟින් හිටගත්තා. ගොඩක් වෙලාවකට පස්සේ, රුවනුත් ඇවිත් එතන හිටගත්තා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.n09": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පාරෙන් එහා ගෙවල්වල දොරවල් වැහෙනවා. ගේට්ටුව ළඟ හිටපු සොල්දාදුවන් දිහා, ගම බලාගෙන හිටියා. ගම බය වෙලා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.n10": {
-      "text": "",
-      "status": "untranslated"
+      "text": "නම් දහතුනකින් පොත වැහෙනවා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.r01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ජෙනරේටරේ කහිනවා, ඒත් වැඩ.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.r02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "වතුර ටැංකිය බාගෙට පිරිලා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.r03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පාරෙන් එහා ගමත් නිදි නෑ. දොරවල් පිටිපස්සේ ලාම්පු පත්තු වෙනවා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "හතරට නවපු තුවායක්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "නූලකින් ගැටගහපු ලියුම්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මුණින් අතට හරවපු ඡායාරූපයක්. නිමල් ඒක එහෙමම තියනවා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b04": {
-      "text": "",
-      "status": "untranslated"
+      "text": "තාම කොළේ ඔතලා තියෙන අලුත් කමිසයක්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b05": {
-      "text": "",
-      "status": "untranslated"
+      "text": "සපත්තු පොලිෂ් ටින් එකකුයි, පනාවකින් බාගෙකුයි.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b06": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පේළියක් මැද නැවතුණු ලියුමක්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b07": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ගෙවිලා සිනිඳු වුණු ක්‍රිකට් බෝලයක්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b08": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පොඩි ළමයෙක් ඇඳපු ගෙයක චිත්‍රයක්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b09": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මේස් එකක ඔතපු පුංචි කණ්ණාඩියක්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b10": {
-      "text": "",
-      "status": "untranslated"
+      "text": "නිවාඩුවට ගෙදර යන්න ගත්තු බස් ටිකට් එකක්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b11": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඊළඟ මැච් එකට ඉතුරු කරපු රේඩියෝ බැටරි.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.b12": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඇතුළේ මලක් තද කරපු වන්දනා පොතක්.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.h01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මේ මෙහෙවරේ කඳවුර, නාම ලේඛනය, පුද්ගලික බඩු සහ කතා කරන හැම චරිතයක්ම මනඃකල්පිතයි.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.h02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "1983 ජූලි 23 රෑ යාපනය අසල තිරුනෙල්වේලියේදී, එල්.ටී.ටී.ඊ. සැඟවී පහරදීමකින් සොල්දාදුවන් දහතුන් දෙනෙක් මිය ගියා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.h03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඒ පහරදීමෙන් පස්සේ, සොල්දාදුවන් තිරුනෙල්වේලියේ සිවිල් වැසියන් මරා දැමුවා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.h04": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඒ ජූලි මාසයේ දෙමළ ජනතාවට එරෙහිව ඇති වුණු ප්‍රචණ්ඩත්වය ඇවිළුණේ මේ පහරදීමෙන් කියලා බොහෝ විට විස්තර කෙරෙනවා. ඊට කලින් තිබුණු හේතු සහ සංවිධානය කිරීම් ගැනත් බොහෝ වාර්තා අවධාරණය කරනවා.",
+      "status": "machine_draft_unreviewed"
     },
     "m01.h05": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මේ සටහන් තාවකාලිකයි. ඉතිහාසඥයෙක් තවම ඒවා පරීක්ෂා කරලා නැහැ.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.m01.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ගේට්ටුව වහලම තිබුණා",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.m01.asked_what_to_do": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඔබට කරන්න පුළුවන් දේ ඔබ ඇහුවා. අසේලට ඒක මතක හිටියි.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.m01.asked_who": {
-      "text": "",
-      "status": "untranslated"
+      "text": "කවුද කළේ කියලා ඔබ ඇහුවා. අසේලට කියන්න නමක් තිබුණේ නැහැ.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.m01.lighter_home": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ලයිටරේ පෙට්ටියත් එක්ක ගෙදර ගියා.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.m01.lighter_kept": {
-      "text": "",
-      "status": "untranslated"
+      "text": "රුවන් ලයිටරේ තියාගත්තා. එයා ඒක තමන්ම ගෙදරට ගෙනියනවා.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.m01.wanted_revenge": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඔබේ තරහ ගැන ඇත්ත ඔබ අසේලට කිව්වා.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.m01.no_more_names": {
-      "text": "",
-      "status": "untranslated"
+      "text": "තවත් නම් ලියන්න ඕනෙ නෑ කියලා ඔබ අසේලට කිව්වා.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.m01.called_ruwan": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඔබ රුවන්ව ආපහු පොත ළඟට අඬගැහුවා.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.results.m01.stood_silent": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඔබ මොකුත් කිව්වේ නැහැ. හිටගන්න ඕනෙ තැන හිටගත්තා.",
+      "status": "machine_draft_unreviewed"
     },
     "ui.prompt.generator": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ජෙනරේටරේ බලන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.prompt.tank": {
-      "text": "",
-      "status": "untranslated"
+      "text": "වතුර ටැංකිය බලන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.prompt.gate": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ගේට්ටුවෙන් එළිය බලන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.prompt.box": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පෙට්ටිය මේසෙට ගෙනියන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.prompt.write": {
-      "text": "",
-      "status": "untranslated"
+      "text": "නම් ලියන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.hint.walk.keys": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඇවිදින්න W A S D හෝ ඊතල යතුරු ඔබන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.hint.walk.gamepad": {
-      "text": "",
-      "status": "untranslated"
+      "text": "වම් ස්ටික් එකෙන් ඇවිදින්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.hint.look.keys": {
-      "text": "",
-      "status": "untranslated"
+      "text": "වටපිට බලන්න මවුසය හොලවන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.hint.look.gamepad": {
-      "text": "",
-      "status": "untranslated"
+      "text": "වටපිට බලන්න දකුණු ස්ටික් එක හොලවන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.hint.use.keys": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ලකුණ දිගේ ගිහින්, ළං වුණාම E ඔබන්න",
+      "status": "machine_draft_unreviewed"
     },
     "ui.hint.use.gamepad": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ලකුණ දිගේ ගිහින්, ළං වුණාම X ඔබන්න",
+      "status": "machine_draft_unreviewed"
     },
     "character.asela": {
-      "text": "",
-      "status": "untranslated"
+      "text": "අසේල",
+      "status": "machine_draft_unreviewed"
     },
     "character.ruwan": {
-      "text": "",
-      "status": "untranslated"
+      "text": "රුවන්",
+      "status": "machine_draft_unreviewed"
     },
     "character.soldier": {
-      "text": "",
-      "status": "untranslated"
+      "text": "සොල්දාදුවෙක්",
+      "status": "machine_draft_unreviewed"
+    },
+    "m01.i01": {
+      "text": "ශ්‍රී ලංකාවේ උතුරු කෙළවර. 1983 ජූලි මාසය.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m01.i02": {
+      "text": "නිදහස ලැබිලා අවුරුදු තිස්පහක් ගත වෙලා තිබුණා. ඒත් සිංහල සහ දෙමළ ජනතාව අතර විශ්වාසය, ටිකෙන් ටික බිඳෙමින් තිබුණා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m01.i03": {
+      "text": "භාෂාව. ඉඩම්. අධ්‍යාපනය. රැකියා. දේශපාලනයෙන් මේ ප්‍රශ්න විසඳුණේ නැහැ. උතුරේ සමහර තරුණයන් අවි අතට ගත්තා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m01.i04": {
+      "text": "මේ ගම්වල හැම දොරක් පිටිපස්සෙම හිටියේ, උදේ වෙනකම් බලාගෙන හිටපු පවුලක්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m01.i05": {
+      "text": "ජූලි 23 වෙනිදා රෑ, හමුදා මුර සංචාරයක් පාරට බැස්සා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m01.i06": {
+      "text": "මේ, ඒ අය ආපහු එනකම් බලාගෙන හිටපු තරුණ සොල්දාදුවෙක්ගේ කතාව.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.film.skip": {
+      "text": "මඟ හරින්න",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.film.fiction": {
+      "text": "කඳවුරත් එහි මිනිසුනුත් මනඃකල්පිතයි. කාලය සත්‍යයි.",
+      "status": "machine_draft_unreviewed"
     }
   }
 }

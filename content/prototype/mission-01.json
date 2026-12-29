@@ -43,6 +43,53 @@
   },
   "Dialogues": [
     {
+      "Id": "film",
+      "Start": "f1",
+      "Nodes": [
+        {
+          "Id": "f1",
+          "Speaker": "",
+          "Key": "m01.i01",
+          "Next": "f2"
+        },
+        {
+          "Id": "f2",
+          "Speaker": "",
+          "Key": "m01.i02",
+          "Next": "f3"
+        },
+        {
+          "Id": "f3",
+          "Speaker": "",
+          "Key": "m01.i03",
+          "Next": "f4"
+        },
+        {
+          "Id": "f4",
+          "Speaker": "",
+          "Key": "m01.i04",
+          "Next": "f5"
+        },
+        {
+          "Id": "f5",
+          "Speaker": "",
+          "Key": "m01.i05",
+          "Next": "f6"
+        },
+        {
+          "Id": "f6",
+          "Speaker": "",
+          "Key": "m01.i06",
+          "Next": "f7"
+        },
+        {
+          "Id": "f7",
+          "Speaker": "",
+          "Key": "m01.title"
+        }
+      ]
+    },
+    {
       "Id": "opening",
       "Start": "a",
       "Nodes": [

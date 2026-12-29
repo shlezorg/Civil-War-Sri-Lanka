@@ -11,13 +11,13 @@
 .volume { min-width: 330px; -unity-text-align: middle-center; }
 .selected { background-color: rgb(120, 92, 48); }
 .message { max-width: 1000px; white-space: normal; -unity-text-align: middle-center; color: rgb(244, 190, 120); margin: 10px; }
-.objective { position: absolute; left: 48px; top: 40px; max-width: 900px; padding: 14px 24px; white-space: normal; background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
+.objective { position: absolute; left: 48px; top: 40px; max-width: 900px; padding: 14px 24px; background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
 .notice { position: absolute; right: 48px; top: 40px; padding: 10px 18px; font-size: 22px; background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
 .marker { position: absolute; width: 22px; height: 22px; margin-left: -11px; margin-top: -11px; border-radius: 11px; border-width: 4px; border-color: rgb(238, 196, 110); background-color: rgba(18, 16, 13, 0.5); }
 .low { position: absolute; bottom: 90px; left: 0; right: 0; align-items: center; }
-.caption { max-width: 1200px; white-space: normal; -unity-text-align: middle-center; padding: 12px 26px; margin-bottom: 14px; font-size: 32px; background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
+.caption { max-width: 1200px; align-items: center; padding: 12px 26px; margin-bottom: 14px; background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
 .hint { padding: 12px 26px; margin-bottom: 14px; color: rgb(238, 196, 110); background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
-.telling { font-size: 34px; white-space: normal; margin-bottom: 14px; -unity-font-style: italic; color: rgb(214, 204, 184); }
+.telling { font-size: 34px; white-space: normal; margin-bottom: 4px; -unity-font-style: italic; color: rgb(214, 204, 184); }
 .choice { font-size: 28px; white-space: normal; color: rgb(244, 190, 120); margin: 4px; }
 .done { font-size: 30px; white-space: normal; margin-bottom: 8px; }
 .heading { margin-top: 22px; color: rgb(238, 196, 110); }
@@ -25,5 +25,18 @@
 .prompt { padding: 14px 28px; background-color: rgba(18, 16, 13, 0.82); border-radius: 6px; }
 .dialogue { position: absolute; bottom: 56px; align-self: center; width: 1300px; padding: 28px 40px; background-color: rgba(18, 16, 13, 0.9); border-radius: 8px; }
 .speaker { color: rgb(238, 196, 110); font-size: 26px; margin-bottom: 6px; }
-.line { font-size: 36px; white-space: normal; margin-bottom: 14px; }
+.line { font-size: 38px; white-space: normal; margin-bottom: 4px; }
+.objective-text { white-space: normal; }
+.caption-text { font-size: 33px; white-space: normal; -unity-text-align: middle-center; }
+.english { font-size: 21px; white-space: normal; color: rgb(178, 170, 152); margin-bottom: 12px; }
+.choice-english { font-size: 19px; -unity-text-align: middle-center; color: rgb(178, 170, 152); margin-top: -4px; margin-bottom: 8px; }
+.objective .english, .caption .english { margin-bottom: 0; }
+.band-top { position: absolute; left: 0; right: 0; top: 0; height: 110px; background-color: black; }
+.band-low { position: absolute; left: 0; right: 0; bottom: 0; height: 190px; padding: 14px 200px 0 200px; align-items: center; background-color: black; }
+.film-line { font-size: 38px; white-space: normal; -unity-text-align: middle-center; margin-bottom: 4px; }
+.band-low .english { -unity-text-align: middle-center; }
+.film-title { position: absolute; left: 0; right: 0; top: 34%; align-items: center; }
+.film-title .title { font-size: 120px; }
+.film-title .english { font-size: 34px; }
+.skip { position: absolute; right: 36px; top: 26px; min-width: 150px; padding: 8px 20px; margin: 0; font-size: 24px; background-color: rgba(40, 34, 26, 0.8); }
 .hidden { display: none; }

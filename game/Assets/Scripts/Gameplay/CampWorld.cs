@@ -34,6 +34,7 @@ namespace EchoesNorth.Gameplay
         [Header("Views")]
         public GameObject radioView = null!;
         public GameObject ledgerView = null!, gateView = null!, villageView = null!, talkView = null!;
+        public OpeningFilm film = null!;
         [Header("Light")]
         public Light moon = null!;
         public Cubemap nightSky = null!, dawnSky = null!;
@@ -58,10 +59,11 @@ namespace EchoesNorth.Gameplay
         private int _lightsOut;
         private bool _inMenu, _aselaWalks;
 
-        public override string? Opening => "opening";
+        public override string? Opening => "film";
+        public override string? Film => "film";
         public override float EndingSeconds => 12;
         public override bool HoldsPlayer => _fade >= 0 || _ending >= 0;
-        public override float Darkness => _fade < 0 ? 0
+        public override float Darkness => film.Running ? film.Darkness : _fade < 0 ? 0
             : Mathf.Clamp01(Mathf.Min(_fade / FadeSeconds, (2 * FadeSeconds + DarkSeconds - _fade) / FadeSeconds));
 
         private void Awake()
@@ -84,6 +86,7 @@ namespace EchoesNorth.Gameplay
             _fade = _ending = -1;
             _lightsOut = 0;
             _whenDark = null;
+            film.Stop();
             Arrange();
             for (var i = 0; i < Boxes; i++) PutBox(i, Game.Done(BoxStep(i)));
             foreach (var light in villageLights) light.SetActive(true);
@@ -203,6 +206,12 @@ namespace EchoesNorth.Gameplay
             _talk = "";
             switch (dialogue)
             {
+                case "film":
+                    film.Stop();
+                    _dawn = DawnGoal;
+                    ShowDawn();
+                    StartTalk("opening");
+                    break;
                 case "radio": Game.Step("log"); break;
                 case "ruwan": TakeBox(RuwansBox); break;
                 case "asela": Fade("m01.n03", Arrange); break;
@@ -221,12 +230,23 @@ namespace EchoesNorth.Gameplay
         public override void Speaking(DialogueNode? line, Transform player)
         {
             // The opening is started by the game itself.
-            if (line != null && _talk == "") _talk = "opening";
+            if (line != null && _talk == "") _talk = "film";
             if (line == null) _talk = "";
+            if (_talk == "film")
+            {
+                // Lines of the film are numbered from f1, and each has its own shot.
+                film.Play(int.Parse(line!.Id.Substring(1)) - 1, Game.LineSeconds);
+                ShowDawn();
+            }
             Person? Who(string? id) => id switch { "nimal" => player.GetComponent<Person>(), "asela" => asela.GetComponent<Person>(), "ruwan" => ruwan.GetComponent<Person>(),
                 "soldier" => crowd[0].GetComponent<Person>(), _ => null };
             var speaker = Who(line?.Speaker);
-            foreach (var id in new[] { "nimal", "asela", "ruwan", "soldier" }) Who(id)!.Talking = Who(id) == speaker && speaker != null;
+            foreach (var id in new[] { "nimal", "asela", "ruwan", "soldier" }) 
+            {
+                var person = Who(id)!;
+                person.Talking = person == speaker;
+                person.GetComponent<Face>().Speaking = person == speaker;
+            }
             var writes = _talk == "ledger" && line != null;
             player.GetComponent<Person>().Writing = writes;
             if (writes && line!.Speaker == "" && !pencil.isPlaying) pencil.Play();
@@ -238,7 +258,7 @@ namespace EchoesNorth.Gameplay
         /// <summary>Chooses the camera. Without a view of its own, a moment is seen from behind the player.</summary>
         private void Look()
         {
-            radioView.SetActive(_inMenu || _talk == "opening");
+            radioView.SetActive(_inMenu || _talk is "opening" or "film");
             ledgerView.SetActive(_talk == "ledger");
             gateView.SetActive(_talk == "gate");
             villageView.SetActive(_ending >= 0);
@@ -291,7 +311,7 @@ namespace EchoesNorth.Gameplay
             }
             if (_aselaWalks && _ending < 0) LeadToGate(player);
             TickFade();
-            _dawn = Mathf.MoveTowards(_dawn, DawnGoal, Time.deltaTime * 0.05f);
+            if (!film.Running) _dawn = Mathf.MoveTowards(_dawn, DawnGoal, Time.deltaTime * 0.05f);
             ShowDawn();
             if (_ending >= 0) TickEnding();
         }
@@ -347,6 +367,7 @@ namespace EchoesNorth.Gameplay
 
         private void ShowDawn()
         {
+            if (film.Running) _dawn = film.Light;
             Color Between(Color night, Color day) => Color.Lerp(night, day, _dawn);
             RenderSettings.ambientSkyColor = Between(new Color(0.13f, 0.17f, 0.27f), new Color(0.44f, 0.50f, 0.62f));
             RenderSettings.ambientEquatorColor = Between(new Color(0.10f, 0.12f, 0.18f), new Color(0.46f, 0.41f, 0.41f));
@@ -354,7 +375,8 @@ namespace EchoesNorth.Gameplay
             RenderSettings.fogColor = Between(new Color(0.045f, 0.065f, 0.115f), new Color(0.47f, 0.45f, 0.50f));
             RenderSettings.reflectionIntensity = Mathf.Lerp(0.5f, 0.8f, _dawn);
             moon.color = Between(new Color(0.55f, 0.68f, 1f), new Color(1f, 0.80f, 0.66f));
-            moon.intensity = Mathf.Lerp(0.32f, 0.75f, _dawn);
+            // Seen from the air, the land needs more light than the camp at the same hour.
+            moon.intensity = Mathf.Lerp(0.32f, 0.75f, _dawn) * (film.Running ? 1.3f + 1.1f * _dawn : 1);
             // The change from one sky to the other happens while the screen is black.
             var light = _dawn > 0.5f;
             _sky.SetTexture("_Tex", light ? dawnSky : nightSky);

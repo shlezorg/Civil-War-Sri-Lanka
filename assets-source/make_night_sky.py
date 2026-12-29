@@ -46,7 +46,10 @@ for _ in range(2600):
     bright = min(rng.pareto(1.6) * 0.05 + 0.03, 1.1) * np.clip(h / 25, 0, 1) * (1 - 0.8 * near[0, x])
     colour = np.array([1, 1, 1]) + rng.uniform(-0.22, 0.22) * np.array([1, 0.1, -1])
     sky[y, x] += bright * colour * (1 - cloud[y, x])
-sky[high[:, 0] < 0] = sky[H // 2 - 1] * 0.5
+# Under the horizon the sky goes on and slowly gets darker, so that far land never ends at a hard line.
+under = high[:, 0] < 0
+fade = (0.5 + 0.5 * np.exp(high[under] / 25))[..., None]
+sky[under] = sky[H // 2 - 1] * fade
 write(sys.argv[1], np.maximum(sky, 0).astype(np.float32))
 
 above = np.clip(high, 0, 90)
@@ -56,5 +59,8 @@ dawn = np.broadcast_to(dawn + near[..., None] * glow, (H, W, 3)).copy()
 # Clouds are lit from below on the side of the sun, and are grey on the other side.
 lit = near[..., None] * np.array([0.62, 0.32, 0.22]) + (1 - near[..., None]) * np.array([0.17, 0.17, 0.21])
 dawn += (lit - dawn) * (0.75 * cloud[..., None])
-dawn[high[:, 0] < 0] = dawn[H // 2 - 1] * 0.5
+# Haze low over the land. It has the colour of the fog in CampWorld.cs, so that land and sky run into each other.
+haze = np.exp(-above / 2.6)[..., None]
+dawn += (np.array([0.234, 0.214, 0.268]) - dawn) * haze
+dawn[under] = dawn[H // 2 - 1]
 write(sys.argv[2], np.maximum(dawn, 0).astype(np.float32))

@@ -116,6 +116,28 @@ namespace EchoesNorth.Tests
         }
 
         [Fact]
+        public void Sinhala_comes_with_small_English_words_and_English_does_not()
+        {
+            var l = Repo.Languages;
+            Assert.Null(l.Subtitle("p01.d01"));
+            l.Language = "si";
+            Assert.StartsWith("There is a sick man", l.Subtitle("p01.d01"));
+            // Without a translation the line is English already.
+            l.Language = "ta";
+            Assert.Null(l.Subtitle("p01.d01"));
+        }
+
+        [Fact]
+        public void Everything_on_the_screen_has_Sinhala_text()
+        {
+            var l = Repo.Languages;
+            var keys = JsonDocument.Parse(File.ReadAllText(Path.Combine(Repo.Content, "localization", "en.json"))).RootElement.GetProperty("entries")
+                .EnumerateObject().Select(e => e.Name).Where(k => k.StartsWith("m01.") || k.StartsWith("p01.") || k.StartsWith("ui."));
+            l.Language = "si";
+            Assert.All(keys, k => Assert.False(l.Get(k).IsFallback, k));
+        }
+
+        [Fact]
         public void Every_prototype_key_has_English_text()
         {
             var p = Repo.Prototype;
@@ -210,7 +232,7 @@ namespace EchoesNorth.Tests
             Across After An And Answer By Collect Come Find First Give Go He Headquarters Hold If It Keep
             Lamps Learn Letters Listening Many Men My Names Nineteen No Nobody Nor Not Only Open Outside Put
             Radio So Somebody Stand Take That The Their Then There These They Thirteen We What When Who Write
-            Yes You";
+            Yes You Sri Lanka Thirty Sinhala Language Land Education Work Politics Behind But On This";
 
         [Fact]
         public void Nobody_real_is_named()

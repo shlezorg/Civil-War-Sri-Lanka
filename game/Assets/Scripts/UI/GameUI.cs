@@ -88,6 +88,7 @@ namespace EchoesNorth.UI
             {
                 case GameState.Menu: DrawMenu(); break;
                 case GameState.Playing: DrawPlaying(); break;
+                case GameState.Dialogue when game.InFilm: DrawFilm(); break;
                 case GameState.Dialogue: DrawDialogue(); break;
                 case GameState.Paused: DrawPause(); break;
                 case GameState.Results: DrawResults(); break;
@@ -139,30 +140,68 @@ namespace EchoesNorth.UI
             if (objective != null)
             {
                 var progress = game.Progress;
-                Add(_root, "objective", T(objective.Key) + (progress == null ? "" : $"   {progress.Value.Done} / {progress.Value.Of}"));
+                var box = Box(_root, "objective");
+                Add(box, "objective-text", T(objective.Key) + (progress == null ? "" : $"   {progress.Value.Done} / {progress.Value.Of}"));
+                Subtitle(box, objective.Key);
             }
             var low = new VisualElement();
             low.AddToClassList("low");
             _root.Add(low);
-            if (game.CaptionKey != null) Add(low, "caption", T(game.CaptionKey));
+            if (game.CaptionKey != null)
+            {
+                var caption = Box(low, "caption");
+                Add(caption, "caption-text", T(game.CaptionKey));
+                Subtitle(caption, game.CaptionKey);
+            }
             if (game.HintKey != null) Add(low, "hint", T(game.HintKey + (game.UsingGamepad ? ".gamepad" : ".keys")));
             if (game.Nearby != null) Add(low, "prompt", $"[{(game.UsingGamepad ? "X" : "E")}]  {T(game.Nearby.PromptKey)}");
         }
 
+        /// <summary>Black bands above and below, the words of the narrator, and one button to go past it all.</summary>
+        private void DrawFilm()
+        {
+            var key = game.Dialogue!.Current!.Key;
+            Box(_root, "band-top");
+            var low = Box(_root, "band-low");
+            if (key == game.Mission.TitleKey)
+            {
+                var middle = Box(_root, "film-title");
+                Add(middle, "title", T(key));
+                Subtitle(middle, key);
+                Add(low, "film-line", T("ui.film.fiction"));
+                Subtitle(low, "ui.film.fiction");
+            }
+            else
+            {
+                Add(low, "film-line", T(key));
+                Subtitle(low, key);
+            }
+            Press(_root, "ui.film.skip", game.SkipFilm);
+            _root.Q<Button>("ui.film.skip").AddToClassList("skip");
+        }
+
         private void DrawDialogue()
         {
+            var box = Box(_root, "dialogue");
+            if (game.Said != null)
+            {
+                Add(box, "speaker", T("character.nimal"));
+                Add(box, "line", T(game.Said));
+                Subtitle(box, game.Said);
+                Press(box, "ui.next", game.AdvanceDialogue, turnPage);
+                return;
+            }
             var node = game.Dialogue!.Current!;
-            var box = new VisualElement();
-            box.AddToClassList("dialogue");
-            _root.Add(box);
             // A line without a speaker tells what happens.
             if (node.Speaker != "") Add(box, "speaker", T("character." + node.Speaker));
             Add(box, node.Speaker != "" ? "line" : "telling", T(node.Key));
+            Subtitle(box, node.Key);
             if (node.Choices.Count == 0) Press(box, "ui.next", game.AdvanceDialogue, turnPage);
             for (var i = 0; i < node.Choices.Count; i++)
             {
                 var index = i;
                 Press(box, node.Choices[i].Key, () => game.ChooseDialogue(index), turnPage);
+                Subtitle(box, node.Choices[i].Key, "choice-english");
             }
         }
 
@@ -236,6 +275,20 @@ namespace EchoesNorth.UI
             var text = game.Text.Get(key);
             _usedFallback |= text.IsFallback;
             return text.Text;
+        }
+
+        /// <summary>The same words in small English letters, under Sinhala or Tamil.</summary>
+        private void Subtitle(VisualElement parent, string key, string kind = "english")
+        {
+            if (game.Text.Subtitle(key) is { } english) Add(parent, kind, english);
+        }
+
+        private static VisualElement Box(VisualElement parent, string kind)
+        {
+            var box = new VisualElement();
+            box.AddToClassList(kind);
+            parent.Add(box);
+            return box;
         }
 
         private static void Add(VisualElement parent, string kind, string text)

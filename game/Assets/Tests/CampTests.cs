@@ -37,7 +37,7 @@ namespace EchoesNorth.PlayTests
                     yield return new WaitForSeconds(1.6f);
                     yield return Picture(name);
                 }
-                if (line.Choices.Count > 0) _game.ChooseDialogue(choice);
+                if (line.Choices.Count > 0) Choose(choice);
                 else _game.AdvanceDialogue();
                 yield return null;
             }
@@ -144,6 +144,56 @@ namespace EchoesNorth.PlayTests
         }
 
         private string Hint() => _game.HintKey;
+
+        [UnityTest, Timeout(150000)]
+        public IEnumerator The_film_tells_the_story_and_leads_into_the_mission()
+        {
+            _game.NewGame();
+            var said = 0;
+            for (var i = 1; i <= 7; i++)
+            {
+                Assert.IsTrue(_game.InFilm);
+                Assert.AreEqual("f" + i, _game.Dialogue.Current.Id);
+                if (_game.Voice.Has(_game.Dialogue.Current.Key)) said++;
+                yield return new WaitForSeconds(_game.LineSeconds * 0.45f);
+                yield return Picture("film-" + i);
+                // The last one must go on by itself.
+                if (i < 7) _game.AdvanceDialogue();
+            }
+            Assert.AreEqual(6, said, "The narrator speaks in every shot except the title.");
+            for (var until = Time.time + 8; _game.InFilm && Time.time < until;) yield return null;
+            Assert.AreEqual("a", _game.Dialogue.Current.Id);
+            Assert.IsFalse(_world.film.Running);
+            Assert.IsFalse(_world.film.wideLand.activeSelf);
+        }
+
+        [UnityTest, Timeout(60000)]
+        public IEnumerator Every_line_has_a_voice_and_the_mouth_moves_with_it()
+        {
+            var silent = _game.Content.Dialogues.SelectMany(d => d.Nodes).SelectMany(n => n.Choices.Select(c => c.Key).Append(n.Key))
+                .Where(k => !_game.Voice.Has(k));
+            CollectionAssert.AreEquivalent(new[] { "m01.title", "m01.c08" }, silent);
+
+            _game.NewGame();
+            _game.SkipFilm();
+            _game.AdvanceDialogue();
+            Assert.AreEqual("nimal", _game.Dialogue.Current.Speaker);
+            float Moved(Transform who)
+            {
+                var jaw = who.GetComponentsInChildren<Transform>().First(t => t.name.EndsWith("MJaw"));
+                return jaw.localEulerAngles.x + jaw.localEulerAngles.y * 3 + jaw.localEulerAngles.z * 7;
+            }
+            var mine = new System.Collections.Generic.HashSet<int>();
+            var his = new System.Collections.Generic.HashSet<int>();
+            for (var until = Time.time + 1.8f; Time.time < until;)
+            {
+                yield return null;
+                mine.Add(Mathf.RoundToInt(Moved(_nimal) * 2));
+                his.Add(Mathf.RoundToInt(Moved(_world.ruwan) * 2));
+            }
+            Assert.Greater(mine.Count, 4, "The mouth of the speaker must move.");
+            Assert.AreEqual(1, his.Count, "The mouth of the listener must stay still.");
+        }
 
         /// <summary>Measures the finished mix inside the game, so it also works when the computer has no working sound output.</summary>
         [UnityTest, Timeout(60000)]

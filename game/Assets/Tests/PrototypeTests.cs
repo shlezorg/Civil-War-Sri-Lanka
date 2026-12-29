@@ -28,7 +28,7 @@ namespace EchoesNorth.PlayTests
         {
             Assert.AreEqual(GameState.Menu, _game.State);
             Assert.IsFalse(_game.CanContinue);
-            yield return Picture("1-menu-en");
+            yield return Picture("1-menu");
             _game.StartMission("p01");
             yield return Picture("2-start");
             var steps = _nimal.GetComponent<Footsteps>();
@@ -44,6 +44,8 @@ namespace EchoesNorth.PlayTests
             _game.AdvanceDialogue();
             yield return Picture("4-choice");
             _game.ChooseDialogue(0);
+            Assert.AreEqual("p01.c01", _game.Said, "Nimal must say his answer aloud.");
+            _game.AdvanceDialogue();
             _game.AdvanceDialogue();
             _game.AdvanceDialogue();
             Assert.AreEqual(GameState.Playing, _game.State);
@@ -89,7 +91,7 @@ namespace EchoesNorth.PlayTests
             yield return WalkTo(_world.teacher.position, 1.8f);
             _game.Interact();
             _game.AdvanceDialogue();
-            _game.ChooseDialogue(1);
+            Choose(1);
             _game.AdvanceDialogue();
             _game.AdvanceDialogue();
             yield return Load();
@@ -162,8 +164,20 @@ namespace EchoesNorth.PlayTests
             Find();
             Assert.AreEqual("m01", _game.Mission.Id);
             Assert.AreEqual(GameState.Dialogue, _game.State, "A new game begins with the opening of Mission 1.");
+            Assert.IsTrue(_game.InFilm);
+            yield return Tap(Key.Enter);
+            Assert.AreEqual("a", _game.Dialogue.Current.Id, "Enter must go past the film.");
             yield return Tap(Key.Enter);
             Assert.AreEqual("b", _game.Dialogue.Current.Id, "Enter must move the conversation on.");
+        }
+
+        [UnityTest]
+        public IEnumerator The_language_is_Sinhala_at_first_and_a_choice_is_remembered()
+        {
+            Assert.AreEqual("si", _game.Text.Language);
+            _game.SetLanguage("en");
+            yield return Load();
+            Assert.AreEqual("en", _game.Text.Language);
         }
 
         [UnityTest]

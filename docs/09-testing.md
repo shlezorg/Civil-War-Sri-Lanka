@@ -6,7 +6,7 @@
 |---|---|
 | `python tools/content.py check` | Exists and runs |
 | `dotnet test tests/EchoesNorth.Tests` | Exists. Covers missions, dialogue, language and saves outside Unity. |
-| Unity play tests in `game/Assets/Tests` | Exist. Six tests play the prototype. The menu keyboard test needs a focused window, so it is skipped in the editor's batch mode and runs in the Windows build. |
+| Unity play tests in `game/Assets/Tests` | Exist. Fourteen tests play both scenes and the opening film. The menu keyboard test needs a focused window, so it is skipped in the editor's batch mode and runs in the Windows build. |
 | Multiplayer, performance and language review | Planned |
 
 Record real results only. A test that was not run is written as "not run".
@@ -66,3 +66,7 @@ Each mission's own tests are in the [mission document](04-campaign-missions.md).
 | 29 December 2026 | Third Windows build, 285 MB | Sound sent to Windows, second try | Passed | Claude | Same build, after the headphones worked again. Measured, not listened to. |
 | 29 December 2026 | Third Windows build, 285 MB | Manual playthrough, real gamepad, frame rate | Not run | | |
 | 29 December 2026 | Fourth Windows build, lamps and dawn sky corrected | Sound sent to Windows | Passed | Claude | The 4 Mission 1 tests passed in the editor just before this build |
+| 29 December 2026 | Opening film and Sinhala voices | Core rules and text, 24 tests | 24 passed | Claude | One test checks that every Mission 1, trial scene and menu text has Sinhala |
+| 29 December 2026 | Opening film and Sinhala voices, test build | Unity play tests, 14 tests | 14 passed | Claude | Windows player on the development laptop. After that, 14 voice lines were made again. |
+| 29 December 2026 | All 59 voice lines | Heard by a Sinhala speech recogniser and compared with the text | Mostly understood | Claude | 18 unclear lines were made again and 14 became clearer. Radio call signs, some names and a last word "සර්" are still often misheard. No person has judged the voices. |
+| 29 December 2026 | Fifth Windows build, 293 MB, with film and voices | Starts, and sound is sent to Windows | Passed | Claude | At the menu only, for 20 seconds. The film and the voice clips passed their editor tests just before this build. |

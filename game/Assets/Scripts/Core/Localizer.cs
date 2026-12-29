@@ -38,6 +38,10 @@ namespace EchoesNorth.Core
             }
         }
 
+        /// <summary>The English text, for small subtitles. Null when the text on the screen is English already.</summary>
+        public string? Subtitle(string key) =>
+            _language != SourceLanguage && !Get(key).IsFallback && _tables[SourceLanguage].TryGetValue(key, out var text) && text.Length > 0 ? text : null;
+
         public LocalizedText Get(string key)
         {
             if (_tables[_language].TryGetValue(key, out var text) && text.Length > 0) return new LocalizedText(text, _language, false);

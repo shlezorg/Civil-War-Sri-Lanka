@@ -11,26 +11,42 @@ namespace EchoesNorth.EditorTools
     public static class WindowsBuild
     {
         private const string Streaming = "Assets/StreamingAssets";
-        public const string Output = "Builds/Windows/EchoesOfTheNorth.exe";
+        public const string Output = "Builds/Windows/EchoesOfTheNorth.exe", SecondOutput = "Builds/Windows-new/EchoesOfTheNorth.exe";
 
         [MenuItem("Echoes/Build for Windows")]
         public static void Build()
         {
             var repo = Path.GetFullPath("..");
             CheckContent(repo);
+            var output = InUse(Output) ? SecondOutput : Output;
             try
             {
                 Copy(repo, "localization");
                 Copy(repo, "prototype");
                 AssetDatabase.Refresh();
                 PlayerSettings.SetScriptingBackend(NamedBuildTarget.Standalone, ScriptingImplementation.Mono2x);
-                var report = BuildPipeline.BuildPlayer(Array.ConvertAll(EditorBuildSettings.scenes, s => s.path), Output, BuildTarget.StandaloneWindows64, BuildOptions.None);
+                var report = BuildPipeline.BuildPlayer(Array.ConvertAll(EditorBuildSettings.scenes, s => s.path), output, BuildTarget.StandaloneWindows64, BuildOptions.None);
                 if (report.summary.result != BuildResult.Succeeded) throw new BuildFailedException("The Windows build failed. See the log above.");
-                UnityEngine.Debug.Log($"Windows build finished: {Output}, {report.summary.totalSize / 1048576} MB");
+                UnityEngine.Debug.Log($"Windows build finished: {output}, {report.summary.totalSize / 1048576} MB");
             }
             finally
             {
                 AssetDatabase.DeleteAsset(Streaming);
+            }
+        }
+
+        /// <summary>True while somebody plays the last build. Windows does not let us replace it then.</summary>
+        private static bool InUse(string file)
+        {
+            if (!File.Exists(file)) return false;
+            try
+            {
+                using var _ = File.Open(file, FileMode.Open, FileAccess.ReadWrite, FileShare.None);
+                return false;
+            }
+            catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+            {
+                return true;
             }
         }
 

@@ -66,6 +66,7 @@ Every mission also has to pass the shared tests in the [testing plan](09-testing
 
 **Cinematic scenes**
 
+- Film: the lagoon, the villages, a lit door, the patrol leaving on the evening of 23 July, and the camp from above. A narrator speaks Sinhala. The ambush is not shown.
 - Opening: the lamp in the radio hut, a call sign repeated with no answer.
 - Closing: the ledger closes and the village lights go out one by one.
 

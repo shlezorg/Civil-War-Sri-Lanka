@@ -83,6 +83,8 @@ namespace EchoesNorth.Gameplay
         public override void Speaking(DialogueNode? line, Transform player)
         {
             _teacher.Talking = line?.Speaker == "yogarani";
+            _teacher.GetComponent<Face>().Speaking = line?.Speaker == "yogarani";
+            player.GetComponent<Face>().Speaking = line?.Speaker == "nimal";
             _listener = line == null ? null : player;
         }
 

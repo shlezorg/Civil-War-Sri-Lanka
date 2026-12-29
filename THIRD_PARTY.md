@@ -11,6 +11,9 @@
 | Ground067, Asphalt026C, CorrugatedSteel005, Planks012, Wood049, Fabric030, ThatchedRoof001A, Concrete034 | Earth, road, roofs, wood, cloth and plaster | [ambientCG](https://ambientcg.com) | CC0 | 29 December 2026 |
 | Kloofendal 48d Partly Cloudy (Pure Sky) | Sky | [Poly Haven](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) | CC0 | 29 December 2026 |
 | Kenney Impact Sounds, RPG Audio and Interface Sounds: 28 of the sounds | Footsteps, wood, metal, cloth, books and buttons | [kenney.nl](https://kenney.nl/assets), downloaded from the copy at [ETdoFresh/kenney.nl](https://github.com/ETdoFresh/kenney.nl) | CC0 | 29 December 2026 |
+| SinhalaVITS-TTS voices M1, M2 and F1, by Dialog Axiata PLC and the Dialog-UoM Research Lab | Making the spoken Sinhala lines | [huggingface.co/dialoglk](https://huggingface.co/dialoglk) | MPL-2.0 | 29 December 2026 |
+
+The voice models are not in this repository or in the game. Only the spoken lines that `assets-source/make_voices.py` made with them are. Each character has a voice of its own, made by changing the pitch and pace of one of the three. The people who lent their voices to the models are not actors in this game, and no real person of the story is imitated. One article calls the release non-commercial, while the pages of the models state MPL-2.0. Ask Dialog before the game is sold.
 
 The Rocketbox licence is in `game/Assets/Art/Licences/`. We changed this material:
 

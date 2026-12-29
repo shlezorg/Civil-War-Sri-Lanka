@@ -14,7 +14,7 @@ Last updated: 29 December 2026
 - [x] Roadmap and testing plan
 - [x] Content checker
 - [x] Engine, architecture and no-shooting design approved ([decision 0002](docs/decisions/0002-owner-approvals.md))
-- [x] Core rules for missions, dialogue, language and saves, with 20 passing tests outside Unity
+- [x] Core rules for missions, dialogue, language and saves, with 24 passing tests outside Unity
 - [x] Openly licensed fonts for all three languages
 - [x] Unity 6.7 LTS installed and the project created
 - [x] Core rules compiled and run inside Unity
@@ -22,16 +22,19 @@ Last updated: 29 December 2026
 - [x] Detailed people with walking, talking, coughing and sitting animations, in local dress
 - [x] Detailed bus, road, hut, shelter, barrier, palms, water and sky
 - [x] One short mission from menu to results, with dialogue, a choice, three objectives, pause and saving
-- [x] Ten automated play tests passed in a Windows build. An eleventh, for sound, passed in the editor.
+- [x] Fourteen automated play tests passed in a Windows build
 - [x] Sound for walking, objects, vehicles and nature, with a volume setting
 - [x] First playable version of Mission 1, "Thirteen Names": a night camp, four objectives, four choices and provisional history notes
+- [x] Opening film for Mission 1, with a Sinhala narrator and seven shots, most of them from the air
+- [x] A Sinhala voice for every spoken line, with a different voice for each character, moving mouths and blinking eyes ([decision 0003](docs/decisions/0003-sinhala-first.md))
+- [x] Sinhala as the main text, with small English subtitles
 - [x] Windows build, started on the development laptop
 
 ## Not done
 
 - [ ] Read any historical source in full. Only search summaries have been read.
 - [ ] Historian review
-- [ ] Any reviewed Sinhala or Tamil translation. Six interface strings are unreviewed machine drafts used for font tests.
+- [ ] Any reviewed Sinhala or Tamil translation. The Sinhala text of Mission 1 and "The Queue" is a draft by Claude. Tamil has only six interface strings.
 - [ ] Consent for the living historical profile
 - [ ] Documentation for the entry "Nero"
 - [ ] A native reader's confirmation that Sinhala and Tamil display correctly. The six sample strings look correct in screenshots.
@@ -39,10 +42,12 @@ Last updated: 29 December 2026
 - [ ] Gamepad test. A simulated gamepad passes the first part of Mission 1, but no real one has been tried.
 - [ ] Build tried on a computer without Unity
 - [ ] Performance measurement
-- [ ] Check of the clothes, uniform, bus and buildings against photographs of the period. The uniform has a modern cut, and the women's blouses and shoes are not right for 1984.
-- [ ] Moving faces and lips
+- [ ] Check of the clothes, uniform, bus and buildings against photographs of the period. The barracks, the ground and the patrol vehicles follow references from the time. The uniform has a modern cut, and the women's blouses and shoes are not right for 1984.
+- [ ] Lips that follow each sound. The mouth opens and closes with the loudness of the voice.
 - [ ] A person's judgement of the sounds. They were measured, not listened to.
-- [ ] Music and voices
-- [ ] Mission 1 at final quality: subtitles for sounds, scene skip, translations, reviewed history
+- [ ] Music
+- [ ] Actors. The voices are made by a computer.
+- [ ] Tamil voices and text
+- [ ] Mission 1 at final quality: subtitles for sounds, reviewed translations, reviewed history
 - [ ] Missions 2 to 30
 - [ ] Multiplayer

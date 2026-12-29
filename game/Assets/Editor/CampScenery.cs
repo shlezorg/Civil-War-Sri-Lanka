@@ -15,14 +15,19 @@ namespace EchoesNorth.EditorTools
             Paint("mattress", "cloth", new Color(0.95f, 0.92f, 0.82f), 0.04f);
             Paint("blanket", "cloth", new Color(0.62f, 0.66f, 0.42f), 0.04f);
             Paint("wall", "concrete", new Color(1.15f, 1.06f, 0.90f), 0.05f, 0.8f);
+            // Barracks of the time, in a photograph from 1982: whitewash, with a dark band along the foot of the wall.
+            Paint("whitewash", "concrete", new Color(1.42f, 1.38f, 1.28f), 0.05f, 0.6f);
+            Paint("wall band", "concrete", new Color(0.42f, 0.13f, 0.10f), 0.12f, 0.6f);
             Paint("floor", "concrete", new Color(0.62f, 0.58f, 0.52f), 0.2f);
-            Paint("camp earth", "earth", new Color(0.62f, 0.60f, 0.58f), 0.05f, 1.2f);
+            // The soil of the peninsula is red.
+            Paint("camp earth", "earth", new Color(0.74f, 0.56f, 0.48f), 0.05f, 1.2f);
             Paint("lane", "earth", new Color(1.05f, 1.05f, 1.02f), 0.04f, 0.7f);
             Paint("book", null, new Color(0.20f, 0.05f, 0.04f), 0.35f);
             Paint("page", null, new Color(0.80f, 0.75f, 0.62f), 0.1f);
             Glow("bulb", new Color(1f, 0.72f, 0.38f), 9);
             Glow("doorway", new Color(1f, 0.42f, 0.12f), 1.15f);
             Glow("dial", new Color(1f, 0.42f, 0.10f), 1.2f);
+            Glow("tail light", new Color(1f, 0.05f, 0.02f), 3);
         }
 
         /// <summary>
@@ -37,7 +42,8 @@ namespace EchoesNorth.EditorTools
             _paint[name] = m;
         }
 
-        public void CampGround()
+        /// <summary>Returns the line of trees around the camp, which must be away when the camp is seen from the air.</summary>
+        public GameObject CampGround()
         {
             const float size = 150;
             float Height(float x, float z)
@@ -82,14 +88,15 @@ namespace EchoesNorth.EditorTools
                 Place(new Vector3(x, Height(x, z), z), Quaternion.Euler(Any(0, 360), Any(0, 360), Any(0, 360)),
                     () => With("stone").Box(Vector3.zero, new Vector3(s, s * 0.8f, s), s * 0.26f, 3));
             }
+            Finish("Camp ground");
+            Solid("Ground to stand on", new Vector3(0, -0.5f, 0), new Vector3(90, 1, 90));
             // A dark line of trees all around. The land is flat.
             With("shore").Sheet(1600, 1, (u, v) =>
             {
                 var a = -u * 2 * Mathf.PI;
                 return new Vector3(Mathf.Cos(a) * 70, -0.5f + v * (4.4f + Rough(u * 300, 2, 0.3f) * 1.2f + Rough(u * 1600, 7, 0.45f) * 0.9f), Mathf.Sin(a) * 70 - 14);
             }, (u, v) => Vector2.zero);
-            Finish("Camp ground");
-            Solid("Ground to stand on", new Vector3(0, -0.5f, 0), new Vector3(90, 1, 90));
+            return Finish("Trees around the camp").gameObject;
         }
 
         private static bool CampBuilding(float x, float z) =>
@@ -157,17 +164,20 @@ namespace EchoesNorth.EditorTools
             floor.Box(new Vector3(middle, -0.02f, (south + north) / 2), new Vector3(8.4f, 0.10f, north - south + 0.4f), 0.02f);
             foreach (var x in new[] { west, east })
             {
-                With("wall").Box(new Vector3(x, 0.55f, (south + north) / 2), new Vector3(0.16f, 1.1f, north - south));
+                With("whitewash").Box(new Vector3(x, 0.55f, (south + north) / 2), new Vector3(0.16f, 1.1f, north - south));
+                With("wall band").Box(new Vector3(x, 0.22f, (south + north) / 2), new Vector3(0.175f, 0.44f, north - south + 0.01f));
                 With("wood").Box(new Vector3(x, 1.12f, (south + north) / 2), new Vector3(0.22f, 0.05f, north - south + 0.1f), 0.01f);
                 for (var z = south; z <= north + 0.01f; z += 2.75f) With("wood").Box(new Vector3(x, 1.35f, z), new Vector3(0.14f, 2.7f, 0.14f), 0.01f);
                 Solid("Barracks wall", new Vector3(x, 0.6f, (south + north) / 2), new Vector3(0.2f, 1.2f, north - south));
                 With("wood").Box(new Vector3(x, 2.68f, (south + north) / 2), new Vector3(0.12f, 0.12f, north - south + 0.4f), 0.01f);
             }
-            With("wall").Box(new Vector3(middle, 1.35f, north), new Vector3(8, 2.7f, 0.16f));
+            With("whitewash").Box(new Vector3(middle, 1.35f, north), new Vector3(8, 2.7f, 0.16f));
+            With("wall band").Box(new Vector3(middle, 0.22f, north), new Vector3(8.01f, 0.44f, 0.175f));
             Solid("Barracks wall", new Vector3(middle, 1.35f, north), new Vector3(8, 2.7f, 0.2f));
             foreach (var x in new[] { -11.6f, -6.4f })
             {
-                With("wall").Box(new Vector3(x, 1.35f, south), new Vector3(2.8f, 2.7f, 0.16f));
+                With("whitewash").Box(new Vector3(x, 1.35f, south), new Vector3(2.8f, 2.7f, 0.16f));
+                With("wall band").Box(new Vector3(x, 0.22f, south), new Vector3(2.81f, 0.44f, 0.175f));
                 Solid("Barracks wall", new Vector3(x, 1.35f, south), new Vector3(2.8f, 2.7f, 0.2f));
             }
             for (var z = south; z <= north + 0.01f; z += 2.75f)

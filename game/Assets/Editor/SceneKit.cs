@@ -111,6 +111,12 @@ namespace EchoesNorth.EditorTools
             var game = new GameObject("Game").AddComponent<GameController>();
             Set(game, "player", player);
             Set(game, "world", world);
+            var voice = Source(game.transform, null, 1, 0).gameObject.AddComponent<Voice>();
+            voice.name = "Voices";
+            voice.lines = AssetDatabase.FindAssets("t:AudioClip", new[] { "Assets/Audio/Voices" }).Select(id => Asset<AudioClip>(AssetDatabase.GUIDToAssetPath(id)))
+                .Where(c => c.name.StartsWith(missionId + ".")).OrderBy(c => c.name, StringComparer.Ordinal).ToArray();
+            Set(game, "voice", voice);
+            foreach (var person in Object.FindObjectsByType<Person>()) person.gameObject.AddComponent<Face>().voice = voice;
 
             var ui = new GameObject("Interface");
             var document = ui.AddComponent<UIDocument>();

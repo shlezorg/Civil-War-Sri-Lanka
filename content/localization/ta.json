@@ -1486,6 +1486,38 @@
     "character.soldier": {
       "text": "",
       "status": "untranslated"
+    },
+    "m01.i01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.i02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.i03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.i04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.i05": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.i06": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.film.skip": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.film.fiction": {
+      "text": "",
+      "status": "untranslated"
     }
   }
 }

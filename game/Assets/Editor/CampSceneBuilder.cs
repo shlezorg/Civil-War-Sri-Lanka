@@ -1,5 +1,6 @@
 using System.Linq;
 using EchoesNorth.Gameplay;
+using Unity.Cinemachine;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -19,7 +20,7 @@ namespace EchoesNorth.EditorTools
 
             var scenery = new Scenery();
             scenery.PaintCamp();
-            scenery.CampGround();
+            var trees = scenery.CampGround();
             scenery.Barracks();
             scenery.RadioHut();
             scenery.Office();
@@ -81,6 +82,8 @@ namespace EchoesNorth.EditorTools
             world.moon = moon;
             world.villageLights = village;
 
+            world.film = Film(scenery, trees);
+
             var game = Game(player, world, "m01");
 
             // Lamps. They all hang on the same weak generator, except the lanterns.
@@ -115,6 +118,35 @@ namespace EchoesNorth.EditorTools
             world.bookClose = Kenney("bookClose");
             world.doorShut = Kenney("boards_2");
             Save(scene, "Camp");
+        }
+
+        /// <summary>One shot for each line of the narrator: lagoon, land, village, doors, patrol, camp, title.</summary>
+        private static OpeningFilm Film(Scenery scenery, GameObject trees)
+        {
+            var film = new GameObject("Opening film").AddComponent<OpeningFilm>();
+            film.wideLand = scenery.WideLand();
+            film.hidden = new[] { trees };
+            film.view = Shot("Film view", Vector3.up * 50, Vector3.zero, 45).GetComponent<CinemachineCamera>();
+            film.view.Priority = 20;
+            film.view.Lens.FarClipPlane = 2600;
+            film.patrol = scenery.Patrol();
+            film.patrol.rotation = Quaternion.Euler(0, 90, 0);
+            film.patrolFrom = new Vector3(54, 0.08f, -26.3f);
+            film.patrolWay = Vector3.right;
+            Source(film.patrol, Made("bus_drive_loop"), 0.5f, 1, true, 12, 130);
+            OpeningFilm.Shot At(Vector3 from, Vector3 to, Vector3 lookFrom, Vector3 lookTo, float angle, float light, bool patrol = false) =>
+                new OpeningFilm.Shot { from = from, to = to, lookFrom = lookFrom, lookTo = lookTo, angle = angle, light = light, patrol = patrol };
+            film.shots = new[]
+            {
+                At(new Vector3(-150, 62, 400), new Vector3(-105, 50, 325), new Vector3(-40, 0, 170), new Vector3(-10, 0, 120), 50, 0.95f),
+                At(new Vector3(-240, 40, 150), new Vector3(-150, 31, 60), new Vector3(-120, 0, 30), new Vector3(-40, 0, -50), 52, 0.9f),
+                At(new Vector3(190, 27, -170), new Vector3(120, 21, -118), new Vector3(105, 0, -100), new Vector3(20, 0, -50), 48, 0.75f),
+                At(new Vector3(-19, 3.4f, -21.5f), new Vector3(-4, 2.6f, -22.5f), new Vector3(-8, 1.2f, -37), new Vector3(5, 1.2f, -38), 46, 0.52f),
+                At(new Vector3(24, 19, -56), new Vector3(66, 9, -44), new Vector3(46, 0, -26), new Vector3(100, 0, -26), 46, 0.2f, true),
+                At(new Vector3(34, 26, -52), new Vector3(15, 8.5f, -13), new Vector3(2, 0, -2), new Vector3(8, 1, 7), 46, 0.0f),
+                At(new Vector3(0, 9, -47), new Vector3(0, 13, -52), new Vector3(0, 3.5f, 0), new Vector3(0, 4.5f, 0), 50, 0.0f)
+            };
+            return film;
         }
 
         /// <summary>

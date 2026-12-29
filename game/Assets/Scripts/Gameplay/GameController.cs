@@ -21,6 +21,7 @@ namespace EchoesNorth.Gameplay
 
         [SerializeField] private PlayerMovement player = null!;
         [SerializeField] private MissionWorld world = null!;
+        [SerializeField] private Voice voice = null!;
 
         private MissionAuthority _mission = null!;
         private GameInput _input = null!;
@@ -29,12 +30,18 @@ namespace EchoesNorth.Gameplay
         private GameSettings _settings = new GameSettings();
         private readonly HashSet<string> _steps = new HashSet<string>();
         private string _talk = "";
-        private float _resultsAt, _captionUntil;
+        private float _resultsAt, _captionUntil, _lineEnds;
 
         public event Action? Changed;
         public GameState State { get; private set; } = GameState.Menu;
         public Localizer Text { get; private set; } = null!;
         public DialogueRunner? Dialogue { get; private set; }
+        /// <summary>The answer that Nimal is saying aloud, until the conversation goes on.</summary>
+        public string? Said { get; private set; }
+        public bool InFilm => Dialogue != null && _talk == world.Film;
+        /// <summary>How long the line on the screen stays when it goes on by itself.</summary>
+        public float LineSeconds { get; private set; }
+        public Voice Voice => voice;
         public Thing? Nearby { get; private set; }
         public LoadStatus SaveStatus { get; private set; }
         public bool CanContinue { get; private set; }
@@ -70,6 +77,7 @@ namespace EchoesNorth.Gameplay
             _saves = new SaveStore(SaveFolder, 1, new JsonSaveCodec());
             _settings = JsonContent.LoadSettings(SettingsFile);
             AudioListener.volume = _settings.Volume / 10f;
+            Text.Language = _settings.Language;
             ReadSave();
             world.Attach(this);
         }
@@ -123,6 +131,8 @@ namespace EchoesNorth.Gameplay
         {
             Text.Language = language;
             _data.Language = language;
+            _settings.Language = language;
+            JsonContent.SaveSettings(SettingsFile, _settings);
             // A mission in progress is already in the save, so this never creates an empty one.
             if (_data.CurrentMission != null) Write();
             Changed?.Invoke();
@@ -144,6 +154,7 @@ namespace EchoesNorth.Gameplay
         public void ReturnToMenu()
         {
             if (State == GameState.Paused || State == GameState.Dialogue) Save();
+            Silence();
             Dialogue = null;
             ReadSave();
             world.Show(true);
@@ -152,16 +163,38 @@ namespace EchoesNorth.Gameplay
 
         public void AdvanceDialogue()
         {
-            if (Dialogue == null || Dialogue.Current!.Choices.Count > 0) return;
+            if (Dialogue == null) return;
+            if (Said != null)
+            {
+                Said = null;
+                AfterDialogueStep();
+                return;
+            }
+            if (Dialogue.Current!.Choices.Count > 0) return;
             Dialogue.Advance();
             AfterDialogueStep();
         }
 
         public void ChooseDialogue(int index)
         {
-            if (Dialogue == null) return;
+            if (Dialogue == null || Said != null) return;
+            var answer = Dialogue.Current!.Choices[index].Key;
             Dialogue.Choose(index);
-            AfterDialogueStep();
+            if (!voice.Has(answer))
+            {
+                AfterDialogueStep();
+                return;
+            }
+            Said = answer;
+            voice.Say(answer);
+            world.Speaking(new DialogueNode { Speaker = "nimal", Key = answer }, player.transform);
+            Changed?.Invoke();
+        }
+
+        /// <summary>Goes past the whole film at once.</summary>
+        public void SkipFilm()
+        {
+            while (InFilm) AdvanceDialogue();
         }
 
         /// <summary>Uses whatever is in reach. Also called by the interact control.</summary>
@@ -189,6 +222,7 @@ namespace EchoesNorth.Gameplay
             {
                 if (!_data.RememberedChoices.Contains(choice)) _data.RememberedChoices.Add(choice);
             };
+            SayLine();
             Set(GameState.Dialogue);
         }
 
@@ -213,13 +247,18 @@ namespace EchoesNorth.Gameplay
         public void Caption(string key, float seconds = 5)
         {
             CaptionKey = key;
-            _captionUntil = Time.time + seconds;
+            _captionUntil = Time.time + Mathf.Max(seconds, voice.Say(key) + 0.6f);
             Changed?.Invoke();
         }
 
         private void Update()
         {
             world.Tick(player.transform);
+            if (State == GameState.Dialogue && InFilm && Time.time >= _lineEnds)
+            {
+                AdvanceDialogue();
+                return;
+            }
             if (State == GameState.Paused && _input.PausePressed)
             {
                 Resume();
@@ -275,6 +314,7 @@ namespace EchoesNorth.Gameplay
             };
             SecondsWalked = DegreesTurned = 0;
             CaptionKey = null;
+            Silence();
             Dialogue = null;
             player.Place(world.start.position, world.start.eulerAngles.y);
             world.Show(false);
@@ -286,13 +326,28 @@ namespace EchoesNorth.Gameplay
         {
             if (!Dialogue!.IsFinished)
             {
+                SayLine();
                 world.Speaking(Dialogue.Current, player.transform);
                 Changed?.Invoke();
                 return;
             }
             Dialogue = null;
+            voice.Stop();
             Set(GameState.Playing);
             world.ConversationEnded(_talk);
+        }
+
+        private void SayLine()
+        {
+            var spoken = voice.Say(Dialogue!.Current!.Key);
+            LineSeconds = spoken > 0 ? spoken + 1.9f : 5;
+            _lineEnds = Time.time + LineSeconds;
+        }
+
+        private void Silence()
+        {
+            Said = null;
+            voice.Stop();
         }
 
         private void LookAround()
@@ -325,7 +380,6 @@ namespace EchoesNorth.Gameplay
             var result = _saves.Load();
             SaveStatus = result.Status;
             _data = result.Data ?? new SaveData { Language = Text.Language };
-            if (result.Data != null) Text.Language = result.Data.Language is "si" or "ta" ? result.Data.Language : "en";
             CanContinue = Campaign.Has(_data.CurrentMission) && !_data.CompletedMissions.Contains(_data.CurrentMission!);
             var here = CanContinue && _data.CurrentMission == Mission.Id;
             _mission = new MissionAuthority(Mission, here ? _data.CompletedObjectives : null);

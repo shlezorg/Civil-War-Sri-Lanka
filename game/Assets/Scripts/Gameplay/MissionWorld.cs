@@ -35,6 +35,8 @@ namespace EchoesNorth.Gameplay
 
         /// <summary>The conversation that opens the mission, if there is one.</summary>
         public virtual string? Opening => null;
+        /// <summary>The conversation that is shown as a film: no buttons for each line, and it goes on by itself.</summary>
+        public virtual string? Film => null;
         /// <summary>Called for every new line, and with null when nobody is speaking.</summary>
         public virtual void Speaking(DialogueNode? line, Transform player) { }
         public virtual void ConversationEnded(string dialogue) { }

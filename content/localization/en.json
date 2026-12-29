@@ -1486,6 +1486,38 @@
     "character.soldier": {
       "text": "A soldier",
       "status": "source"
+    },
+    "m01.i01": {
+      "text": "The northern edge of Sri Lanka. July 1983.",
+      "status": "source"
+    },
+    "m01.i02": {
+      "text": "Thirty-five years had passed since independence. But trust between Sinhala and Tamil people was breaking, little by little.",
+      "status": "source"
+    },
+    "m01.i03": {
+      "text": "Language. Land. Education. Work. Politics had not settled these questions, and some young people in the north had taken up arms.",
+      "status": "source"
+    },
+    "m01.i04": {
+      "text": "Behind every door in these villages was a family, waiting for the morning.",
+      "status": "source"
+    },
+    "m01.i05": {
+      "text": "On the night of 23 July, an army patrol went out on the road.",
+      "status": "source"
+    },
+    "m01.i06": {
+      "text": "This is the story of a young soldier who waited for them to come back.",
+      "status": "source"
+    },
+    "ui.film.skip": {
+      "text": "Skip",
+      "status": "source"
+    },
+    "ui.film.fiction": {
+      "text": "The camp and its people are invented. The time is real.",
+      "status": "source"
     }
   }
 }

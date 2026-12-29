@@ -72,6 +72,13 @@ namespace EchoesNorth.PlayTests
             Loaded();
         }
 
+        /// <summary>Gives an answer, and does not wait for Nimal to finish saying it.</summary>
+        protected void Choose(int index)
+        {
+            _game.ChooseDialogue(index);
+            if (_game.Said != null) _game.AdvanceDialogue();
+        }
+
         protected void Hold(params Key[] keys) => InputSystem.QueueStateEvent(_keyboard, new KeyboardState(keys));
 
         protected IEnumerator Tap(Key key)
