@@ -151,10 +151,10 @@ namespace EchoesNorth.EditorTools
                 Place(new Vector3(x, Height(x, z), z), Quaternion.Euler(Any(0, 360), Any(0, 360), Any(0, 360)),
                     () => With("stone").Box(Vector3.zero, new Vector3(size, size * Any(0.6f, 0.9f), size * Any(0.7f, 1.2f)), size * 0.26f, 3));
             }
-            // A low, dark line of land far away on both sides.
+            // A low, dark line of trees far away on both sides. The north is flat, so there are no hills.
             foreach (var side in new[] { -1, 1 })
                 With("shore").Sheet(200, 1, (u, v) => new Vector3(side * 150,
-                    -0.6f + v * Mathf.Max(1.6f, 3.2f + Rough(side * 5, u * 400, 0.09f) * 5f + Rough(side * 9, u * 400, 0.5f) * 1.6f), (0.5f - u) * 420 * side), (u, v) => Vector2.zero);
+                    -0.6f + v * (2.4f + Rough(side * 5, u * 400, 0.09f) * 0.9f + Rough(side * 9, u * 400, 0.9f) * 0.8f), (0.5f - u) * 420 * side), (u, v) => Vector2.zero);
             Finish("Ground");
             Solid("Ground to stand on", new Vector3(0, -0.5f, 0), new Vector3(40, 1, length));
 
