@@ -1126,6 +1126,18 @@
     "character.yogarani": {
       "text": "",
       "status": "untranslated"
+    },
+    "ui.settings.sound": {
+      "text": "ශබ්දය",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.next": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.history": {
+      "text": "",
+      "status": "untranslated"
     }
   }
 }

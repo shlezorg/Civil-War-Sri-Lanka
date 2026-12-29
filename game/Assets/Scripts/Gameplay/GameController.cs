@@ -5,6 +5,7 @@ using System.Linq;
 using EchoesNorth.Content;
 using EchoesNorth.Core;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace EchoesNorth.Gameplay
 {
@@ -15,62 +16,106 @@ namespace EchoesNorth.Gameplay
     {
         /// <summary>Set by automated tests so they never touch a real save.</summary>
         public static string? SaveFolderOverride;
+        // True while moving to the scene of another mission, so that it begins without showing the menu.
+        private static bool _entering;
 
         [SerializeField] private PlayerMovement player = null!;
-        [SerializeField] private CheckpointWorld world = null!;
+        [SerializeField] private MissionWorld world = null!;
 
-        private PlayableMission _content = null!;
         private MissionAuthority _mission = null!;
         private GameInput _input = null!;
         private SaveStore _saves = null!;
         private SaveData _data = new SaveData();
-        private float _resultsAt;
+        private GameSettings _settings = new GameSettings();
+        private readonly HashSet<string> _steps = new HashSet<string>();
+        private string _talk = "";
+        private float _resultsAt, _captionUntil;
 
         public event Action? Changed;
         public GameState State { get; private set; } = GameState.Menu;
         public Localizer Text { get; private set; } = null!;
         public DialogueRunner? Dialogue { get; private set; }
-        public Interaction Nearby { get; private set; }
+        public Thing? Nearby { get; private set; }
         public LoadStatus SaveStatus { get; private set; }
-        public bool PatientFollowing => world.PatientFollowing;
         public bool CanContinue { get; private set; }
-        public MissionDefinition Mission => _content.Mission;
+        public PlayableMission Content { get; private set; } = null!;
+        public MissionDefinition Mission => Content.Mission;
         public IReadOnlyList<string> CompletedObjectives => _mission.Completed;
         public ObjectiveDefinition? CurrentObjective => Mission.Objectives.FirstOrDefault(o => _mission.IsAvailable(o.Id));
-        public IReadOnlyList<string> RememberedChoices => _data.RememberedChoices;
+        public IEnumerable<string> RememberedChoices => _data.RememberedChoices.Where(c => c.StartsWith(Mission.Id + "."));
+        public string? HintKey { get; private set; }
+        public string? CaptionKey { get; private set; }
+        public (int Done, int Of)? Progress => world.Progress;
+        public IEnumerable<Vector3> Targets => State == GameState.Playing && !world.HoldsPlayer ? world.Targets : Enumerable.Empty<Vector3>();
+        public bool UsingGamepad => _input.UsingGamepad;
+        /// <summary>From 0 to 10.</summary>
+        public int Volume => _settings.Volume;
+        /// <summary>How long the player has walked, and how far they have looked around. The first mission teaches both.</summary>
+        public float SecondsWalked { get; private set; }
+        public float DegreesTurned { get; private set; }
 
         private static string ContentFolder => Application.isEditor
             ? Path.GetFullPath(Path.Combine(Application.dataPath, "..", "..", "content"))
             : Path.Combine(Application.streamingAssetsPath, "content");
 
+        private static string SaveFolder => SaveFolderOverride ?? Path.Combine(Application.persistentDataPath, "saves");
+        private static string SettingsFile => Path.Combine(SaveFolder, "settings.json");
+
         private void Awake()
         {
-            _content = JsonContent.LoadMission(Path.Combine(ContentFolder, "prototype", "checkpoint.json"));
+            Content = JsonContent.LoadMission(Path.Combine(ContentFolder, "prototype", Campaign.Find(world.missionId).File));
             Text = JsonContent.LoadLanguages(Path.Combine(ContentFolder, "localization"));
-            _mission = new MissionAuthority(Mission);
             _input = new GameInput();
-            _saves = new SaveStore(SaveFolderOverride ?? Path.Combine(Application.persistentDataPath, "saves"), 1, new JsonSaveCodec());
+            _saves = new SaveStore(SaveFolder, 1, new JsonSaveCodec());
+            _settings = JsonContent.LoadSettings(SettingsFile);
+            AudioListener.volume = _settings.Volume / 10f;
             ReadSave();
+            world.Attach(this);
         }
 
         private void Start()
         {
-            ShowWorld();
-            Set(GameState.Menu);
+            var begin = _entering;
+            _entering = false;
+            if (begin) Begin();
+            else
+            {
+                world.Show(true);
+                Set(GameState.Menu);
+            }
         }
 
         private void OnDestroy() => _input.Dispose();
 
+        /// <summary>Starts the whole story again and forgets everything in the save.</summary>
         public void NewGame()
         {
-            _data = new SaveData { Language = Text.Language, CurrentMission = Mission.Id };
-            Begin();
-            Save();
+            _data = new SaveData { Language = Text.Language };
+            StartMission(Campaign.First);
+        }
+
+        /// <summary>Starts one mission from its beginning. Other finished missions stay finished.</summary>
+        public void StartMission(string id)
+        {
+            _data.Language = Text.Language;
+            _data.CurrentMission = id;
+            _data.CompletedObjectives = new List<string>();
+            _data.SmallSteps = new List<string>();
+            _data.CompletedMissions.RemoveAll(m => m == id);
+            _data.RememberedChoices.RemoveAll(c => c.StartsWith(id + "."));
+            Write();
+            Enter(id);
         }
 
         public void ContinueGame()
         {
-            if (CanContinue) Begin();
+            if (CanContinue) Enter(_data.CurrentMission!);
+        }
+
+        /// <summary>Goes on from the results screen to the next mission.</summary>
+        public void PlayNext()
+        {
+            if (Campaign.After(Mission.Id) is { } next) StartMission(next);
         }
 
         public void SetLanguage(string language)
@@ -78,7 +123,15 @@ namespace EchoesNorth.Gameplay
             Text.Language = language;
             _data.Language = language;
             // A mission in progress is already in the save, so this never creates an empty one.
-            if (_data.CurrentMission != null) Save();
+            if (_data.CurrentMission != null) Write();
+            Changed?.Invoke();
+        }
+
+        public void SetVolume(int volume)
+        {
+            _settings.Volume = Mathf.Clamp(volume, 0, 10);
+            AudioListener.volume = _settings.Volume / 10f;
+            JsonContent.SaveSettings(SettingsFile, _settings);
             Changed?.Invoke();
         }
 
@@ -92,7 +145,7 @@ namespace EchoesNorth.Gameplay
             if (State == GameState.Paused || State == GameState.Dialogue) Save();
             Dialogue = null;
             ReadSave();
-            ShowWorld();
+            world.Show(true);
             Set(GameState.Menu);
         }
 
@@ -113,28 +166,58 @@ namespace EchoesNorth.Gameplay
         /// <summary>Uses whatever is in reach. Also called by the interact control.</summary>
         public void Interact()
         {
-            if (State != GameState.Playing) return;
-            switch (Nearby)
+            if (State != GameState.Playing || Nearby == null) return;
+            world.Use(Nearby.Id, player.transform);
+            if (State == GameState.Playing) LookAround();
+        }
+
+        // The mission's world uses the part below.
+
+        /// <summary>True when an objective or a small step is done.</summary>
+        public bool Done(string id) => _steps.Contains(id) || _mission.Completed.Contains(id);
+        public bool Available(string objective) => _mission.IsAvailable(objective);
+        public bool IsMissionComplete => _mission.IsComplete;
+
+        public void Talk(string dialogue)
+        {
+            _talk = dialogue;
+            Dialogue = new DialogueRunner(Content.Dialogues.Single(d => d.Id == dialogue));
+            Dialogue.ObjectiveReached += Complete;
+            Dialogue.ChoiceRemembered += choice =>
             {
-                case Interaction.Teacher:
-                    Dialogue = new DialogueRunner(_content.Dialogues.Single(d => d.Id == "teacher"));
-                    Dialogue.ObjectiveReached += Complete;
-                    Dialogue.ChoiceRemembered += choice => _data.RememberedChoices.Add(choice);
-                    Set(GameState.Dialogue);
-                    break;
-                case Interaction.Patient:
-                    world.LeadPatient(player.transform);
-                    Changed?.Invoke();
-                    break;
-                case Interaction.Barrier:
-                    Complete("barrier");
-                    break;
-            }
+                if (!_data.RememberedChoices.Contains(choice)) _data.RememberedChoices.Add(choice);
+            };
+            Set(GameState.Dialogue);
+        }
+
+        public void Complete(string objective)
+        {
+            if (_mission.CompleteObjective(objective) != CommandResult.Accepted) return;
+            world.ObjectiveDone(objective);
+            Save();
+            // During a conversation, AfterDialogueStep redraws once the conversation has moved on.
+            if (State == GameState.Playing) Changed?.Invoke();
+        }
+
+        /// <summary>Remembers a small part of an objective, such as one of thirteen boxes.</summary>
+        public void Step(string id)
+        {
+            if (!_steps.Add(id)) return;
+            Save();
+            if (State == GameState.Playing) Changed?.Invoke();
+        }
+
+        /// <summary>Shows a short line for a few seconds.</summary>
+        public void Caption(string key, float seconds = 5)
+        {
+            CaptionKey = key;
+            _captionUntil = Time.time + seconds;
+            Changed?.Invoke();
         }
 
         private void Update()
         {
-            world.Tick();
+            world.Tick(player.transform);
             if (State == GameState.Paused && _input.PausePressed)
             {
                 Resume();
@@ -146,67 +229,91 @@ namespace EchoesNorth.Gameplay
                 Set(GameState.Paused);
                 return;
             }
-            player.Tick(_input.Move, _input.Look);
-            if (world.PatientFollowing && world.PatientInShade) Complete("patient");
-            UpdateNearby();
+            if (_mission.IsComplete && Time.time >= _resultsAt)
+            {
+                Set(GameState.Results);
+                return;
+            }
+            if (CaptionKey != null && Time.time > _captionUntil)
+            {
+                CaptionKey = null;
+                Changed?.Invoke();
+            }
+            if (!world.HoldsPlayer)
+            {
+                if (_input.Move.magnitude > 0.3f) SecondsWalked += Time.deltaTime;
+                DegreesTurned += _input.Look.magnitude;
+                player.Tick(_input.Move, _input.Look);
+            }
+            LookAround();
             if (_input.InteractPressed) Interact();
-            if (_mission.IsComplete && Time.time >= _resultsAt) Set(GameState.Results);
+        }
+
+        private void Enter(string id)
+        {
+            if (id != Mission.Id)
+            {
+                _entering = true;
+                SceneManager.LoadScene(Campaign.Find(id).Scene);
+                return;
+            }
+            ReadSave();
+            Begin();
         }
 
         private void Begin()
         {
-            _mission = new MissionAuthority(Mission, _data.CompletedObjectives);
             _mission.Changed += e =>
             {
-                if (e.Kind == MissionEventKind.MissionCompleted)
-                {
-                    _data.CompletedMissions.Add(e.Id);
-                    _resultsAt = Time.time + 5f;
-                }
+                if (e.Kind != MissionEventKind.MissionCompleted) return;
+                _data.CompletedMissions.Add(e.Id);
+                // Continue leads to the next mission from now on.
+                _data.CurrentMission = Campaign.After(e.Id) ?? e.Id;
+                _resultsAt = Time.time + world.EndingSeconds;
             };
-            ShowWorld();
-            player.Place(world.start.position, world.start.eulerAngles.y);
+            SecondsWalked = DegreesTurned = 0;
+            CaptionKey = null;
             Dialogue = null;
-            Set(GameState.Playing);
-        }
-
-        private void Complete(string objective)
-        {
-            if (_mission.CompleteObjective(objective) != CommandResult.Accepted) return;
-            if (objective == "patient") world.SettlePatient();
-            if (objective == "barrier") world.OpenBarrier();
-            Save();
-            // During a conversation, AfterDialogueStep redraws once the conversation has moved on.
-            if (State == GameState.Playing) Changed?.Invoke();
+            player.Place(world.start.position, world.start.eulerAngles.y);
+            world.Show(false);
+            if (world.Opening != null && _mission.Completed.Count == 0 && _steps.Count == 0) Talk(world.Opening);
+            else Set(GameState.Playing);
         }
 
         private void AfterDialogueStep()
         {
-            if (Dialogue!.IsFinished)
+            if (!Dialogue!.IsFinished)
             {
-                Dialogue = null;
-                Set(GameState.Playing);
+                world.Speaking(Dialogue.Current, player.transform);
+                Changed?.Invoke();
+                return;
             }
-            else Changed?.Invoke();
+            Dialogue = null;
+            Set(GameState.Playing);
+            world.ConversationEnded(_talk);
         }
 
-        private void UpdateNearby()
+        private void LookAround()
         {
-            var who = player.transform;
-            var found = Interaction.None;
-            if (_mission.IsAvailable("talk") && world.InReach(who, world.teacher)) found = Interaction.Teacher;
-            else if (_mission.IsAvailable("patient") && !world.PatientFollowing && world.InReach(who, world.patient)) found = Interaction.Patient;
-            else if (_mission.IsAvailable("barrier") && world.InReach(who, world.crank)) found = Interaction.Barrier;
-            if (found == Nearby) return;
+            var found = world.HoldsPlayer ? null : world.Near(player.transform);
+            var hint = world.HoldsPlayer ? null : world.HintKey;
+            if (found?.Id == Nearby?.Id && hint == HintKey) return;
             Nearby = found;
+            HintKey = hint;
             Changed?.Invoke();
         }
 
-        private void ShowWorld() => world.Show(_mission.Completed.Contains("patient"), _mission.Completed.Contains("barrier"));
-
         private void Save()
         {
-            _data.CompletedObjectives = _mission.Completed.ToList();
+            // After the last objective the save already points to the next mission.
+            var here = _data.CurrentMission == Mission.Id;
+            _data.CompletedObjectives = here ? _mission.Completed.ToList() : new List<string>();
+            _data.SmallSteps = here ? _steps.ToList() : new List<string>();
+            Write();
+        }
+
+        private void Write()
+        {
             _data.SavedAtUtc = DateTime.UtcNow;
             _saves.Save(_data);
         }
@@ -217,16 +324,21 @@ namespace EchoesNorth.Gameplay
             SaveStatus = result.Status;
             _data = result.Data ?? new SaveData { Language = Text.Language };
             if (result.Data != null) Text.Language = result.Data.Language is "si" or "ta" ? result.Data.Language : "en";
-            CanContinue = _data.CurrentMission == Mission.Id && !_data.CompletedMissions.Contains(Mission.Id);
-            _mission = new MissionAuthority(Mission, CanContinue ? _data.CompletedObjectives : null);
+            CanContinue = Campaign.Has(_data.CurrentMission) && !_data.CompletedMissions.Contains(_data.CurrentMission!);
+            var here = CanContinue && _data.CurrentMission == Mission.Id;
+            _mission = new MissionAuthority(Mission, here ? _data.CompletedObjectives : null);
+            _steps.Clear();
+            if (here) _steps.UnionWith(_data.SmallSteps);
         }
 
         private void Set(GameState state)
         {
             State = state;
-            world.Talk(state == GameState.Dialogue, player.transform);
-            Nearby = Interaction.None;
+            world.Speaking(Dialogue?.Current, player.transform);
+            Nearby = null;
+            HintKey = null;
             Time.timeScale = state == GameState.Paused ? 0f : 1f;
+            AudioListener.pause = state == GameState.Paused;
             var playing = state == GameState.Playing;
             Cursor.lockState = playing ? CursorLockMode.Locked : CursorLockMode.None;
             Cursor.visible = !playing;

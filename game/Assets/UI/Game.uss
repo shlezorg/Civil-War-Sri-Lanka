@@ -6,13 +6,22 @@
 .button:hover { background-color: rgb(104, 84, 56); }
 .button:focus { border-color: rgb(238, 196, 110); }
 .button:disabled { opacity: 0.4; }
-.languages { flex-direction: row; margin-top: 28px; }
-.languages .button { min-width: 190px; }
+.row { flex-direction: row; align-items: center; margin-top: 18px; }
+.row .button { min-width: 100px; }
+.volume { min-width: 330px; -unity-text-align: middle-center; }
 .selected { background-color: rgb(120, 92, 48); }
 .message { max-width: 1000px; white-space: normal; -unity-text-align: middle-center; color: rgb(244, 190, 120); margin: 10px; }
 .objective { position: absolute; left: 48px; top: 40px; max-width: 900px; padding: 14px 24px; white-space: normal; background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
 .notice { position: absolute; right: 48px; top: 40px; padding: 10px 18px; font-size: 22px; background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
-.prompt { position: absolute; bottom: 150px; align-self: center; padding: 14px 28px; background-color: rgba(18, 16, 13, 0.82); border-radius: 6px; }
+.marker { position: absolute; width: 22px; height: 22px; margin-left: -11px; margin-top: -11px; border-radius: 11px; border-width: 4px; border-color: rgb(238, 196, 110); background-color: rgba(18, 16, 13, 0.5); }
+.low { position: absolute; bottom: 90px; left: 0; right: 0; align-items: center; }
+.caption { max-width: 1200px; white-space: normal; -unity-text-align: middle-center; padding: 12px 26px; margin-bottom: 14px; font-size: 32px; background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
+.hint { padding: 12px 26px; margin-bottom: 14px; color: rgb(238, 196, 110); background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
+.telling { font-size: 34px; white-space: normal; margin-bottom: 14px; -unity-font-style: italic; color: rgb(214, 204, 184); }
+.done { font-size: 30px; white-space: normal; margin-bottom: 8px; }
+.heading { margin-top: 22px; color: rgb(238, 196, 110); }
+.history { max-width: 1250px; font-size: 25px; white-space: normal; -unity-text-align: middle-center; color: rgb(214, 204, 184); margin: 5px; }
+.prompt { padding: 14px 28px; background-color: rgba(18, 16, 13, 0.82); border-radius: 6px; }
 .dialogue { position: absolute; bottom: 56px; align-self: center; width: 1300px; padding: 28px 40px; background-color: rgba(18, 16, 13, 0.9); border-radius: 8px; }
 .speaker { color: rgb(238, 196, 110); font-size: 26px; margin-bottom: 6px; }
 .line { font-size: 36px; white-space: normal; margin-bottom: 14px; }

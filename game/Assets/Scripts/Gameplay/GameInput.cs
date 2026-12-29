@@ -24,9 +24,12 @@ namespace EchoesNorth.Gameplay
             _interact.AddBinding("<Gamepad>/buttonWest");
             _pause = _map.AddAction("Pause", InputActionType.Button, "<Keyboard>/escape");
             _pause.AddBinding("<Gamepad>/start");
+            _map.actionTriggered += c => UsingGamepad = c.control.device is Gamepad;
             _map.Enable();
         }
 
+        /// <summary>True when the last control used was on a gamepad, so prompts can name the right button.</summary>
+        public bool UsingGamepad { get; private set; }
         public Vector2 Move => Vector2.ClampMagnitude(_move.ReadValue<Vector2>(), 1f);
         /// <summary>Degrees to turn this frame.</summary>
         public Vector2 Look => _mouse.ReadValue<Vector2>() * 0.12f + _stick.ReadValue<Vector2>() * (150f * Time.deltaTime);

@@ -13,6 +13,8 @@ namespace EchoesNorth.Core
         public string Language { get; set; } = "en";
         public string? CurrentMission { get; set; }
         public List<string> CompletedObjectives { get; set; } = new List<string>();
+        /// <summary>Small parts of the current mission, such as each box collected. Missing in older saves.</summary>
+        public List<string> SmallSteps { get; set; } = new List<string>();
         public List<string> CompletedMissions { get; set; } = new List<string>();
         public List<string> RememberedChoices { get; set; } = new List<string>();
     }

@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using EchoesNorth.Core;
 using EchoesNorth.Gameplay;
 using UnityEngine;
@@ -15,15 +16,17 @@ namespace EchoesNorth.UI
         [SerializeField] private GameController game = null!;
         [SerializeField] private StyleSheet style = null!;
         [SerializeField] private Font latin = null!, sinhala = null!, tamil = null!;
+        [SerializeField] private AudioSource sound = null!;
+        [SerializeField] private AudioClip press = null!, turnPage = null!;
 
-        private static readonly Dictionary<string, string> Speakers = new Dictionary<string, string>
-            { ["nimal"] = "character.nimal", ["yogarani"] = "character.yogarani" };
         private static readonly string[] Languages = { "si", "ta", "en" };
         private static readonly string[] LanguageNames = { "සිංහල", "தமிழ்", "English" };
 
-        private VisualElement _root = null!;
+        private VisualElement _root = null!, _markers = null!;
         private readonly Dictionary<string, FontAsset> _fonts = new Dictionary<string, FontAsset>();
-        private bool _confirmNew, _usedFallback;
+        private GameState _drawn;
+        private string? _confirm;
+        private bool _usedFallback;
 
         private void OnEnable()
         {
@@ -35,21 +38,51 @@ namespace EchoesNorth.UI
 
             var document = GetComponent<UIDocument>().rootVisualElement;
             document.styleSheets.Add(style);
-            _root = new VisualElement();
-            _root.AddToClassList("root");
-            _root.StretchToParentSize();
-            document.Add(_root);
+            foreach (var layer in new[] { _markers = new VisualElement { pickingMode = PickingMode.Ignore }, _root = new VisualElement() })
+            {
+                layer.AddToClassList("root");
+                layer.StretchToParentSize();
+                document.Add(layer);
+            }
             game.Changed += Redraw;
         }
 
         private void OnDisable() => game.Changed -= Redraw;
 
+        /// <summary>Keeps a small mark over each place the objective points to, or at the edge when it is out of view.</summary>
+        private void LateUpdate()
+        {
+            var camera = Camera.main;
+            var used = 0;
+            if (camera != null && _root.panel != null)
+                foreach (var place in game.Targets)
+                {
+                    if (used == _markers.childCount)
+                    {
+                        var fresh = new VisualElement();
+                        fresh.AddToClassList("marker");
+                        _markers.Add(fresh);
+                    }
+                    var mark = _markers[used++];
+                    var at = camera.WorldToViewportPoint(place + Vector3.up * 2.1f);
+                    // Behind the camera everything is mirrored.
+                    if (at.z < 0) at = new Vector3(at.x < 0.5f ? 1 : 0, 0.5f, 0);
+                    mark.style.display = DisplayStyle.Flex;
+                    mark.style.left = Length.Percent(Mathf.Clamp(at.x, 0.03f, 0.97f) * 100);
+                    mark.style.top = Length.Percent((1 - Mathf.Clamp(at.y, 0.08f, 0.88f)) * 100);
+                }
+            for (; used < _markers.childCount; used++) _markers[used].style.display = DisplayStyle.None;
+        }
+
         private void Redraw()
         {
+            // Changing the volume or the language must not move the keyboard back to the first button.
+            var selected = game.State == _drawn ? (_root.focusController?.focusedElement as VisualElement)?.name : null;
+            _drawn = game.State;
             _root.Clear();
             _usedFallback = false;
             _root.style.unityFontDefinition = new StyleFontDefinition(_fonts[game.Text.Language]);
-            if (game.State != GameState.Menu) _confirmNew = false;
+            if (game.State != GameState.Menu) _confirm = null;
             switch (game.State)
             {
                 case GameState.Menu: DrawMenu(); break;
@@ -60,8 +93,9 @@ namespace EchoesNorth.UI
             }
             if (_usedFallback && game.Text.Language != "en") Add(_root, "notice", T("ui.translation_pending"));
             // Keyboard and gamepad need something selected. Wait one frame until the buttons have a layout.
-            var first = _root.Query<Button>().Where(b => b.enabledSelf).First();
-            first?.schedule.Execute(() => first.Focus());
+            var buttons = _root.Query<Button>().Where(b => b.enabledSelf).ToList();
+            var focus = buttons.FirstOrDefault(b => b.name == selected) ?? buttons.FirstOrDefault();
+            focus?.schedule.Execute(() => focus.Focus());
         }
 
         private void DrawMenu()
@@ -76,32 +110,42 @@ namespace EchoesNorth.UI
             };
             if (problem != null) Add(screen, "message", T(problem));
             if (game.CanContinue) Press(screen, "ui.menu.continue", game.ContinueGame);
-            Press(screen, "ui.menu.new_game", () =>
+            PressTwice(screen, "ui.menu.new_game", game.NewGame);
+            // Later missions can be opened directly while the game is being made.
+            foreach (var mission in Campaign.Missions.Skip(1)) PressTwice(screen, mission.Id + ".title", () => game.StartMission(mission.Id));
+            Press(screen, "ui.menu.quit", Application.Quit);
+            DrawSettings(screen);
+        }
+
+        /// <summary>Asks for a second press when the first would replace a saved game.</summary>
+        private void PressTwice(VisualElement screen, string key, Action action)
+        {
+            Press(screen, key, () =>
             {
-                if ((game.CanContinue || game.SaveStatus == LoadStatus.FromNewerGame) && !_confirmNew)
+                if ((game.CanContinue || game.SaveStatus == LoadStatus.FromNewerGame) && _confirm != key)
                 {
-                    _confirmNew = true;
+                    _confirm = key;
                     Redraw();
                 }
-                else game.NewGame();
+                else action();
             });
-            if (_confirmNew) Add(screen, "message", T("ui.menu.replace_save"));
-            Press(screen, "ui.menu.quit", Application.Quit);
-            DrawLanguages(screen);
+            if (_confirm == key) Add(screen, "message", T("ui.menu.replace_save"));
         }
 
         private void DrawPlaying()
         {
             var objective = game.CurrentObjective;
-            if (objective != null) Add(_root, "objective", T(objective.Key));
-            var prompt = game.Nearby switch
+            if (objective != null)
             {
-                Interaction.Teacher => "ui.prompt.talk",
-                Interaction.Patient => "ui.prompt.help",
-                Interaction.Barrier => "ui.prompt.barrier",
-                _ => null
-            };
-            if (prompt != null) Add(_root, "prompt", $"[E]  {T(prompt)}");
+                var progress = game.Progress;
+                Add(_root, "objective", T(objective.Key) + (progress == null ? "" : $"   {progress.Value.Done} / {progress.Value.Of}"));
+            }
+            var low = new VisualElement();
+            low.AddToClassList("low");
+            _root.Add(low);
+            if (game.CaptionKey != null) Add(low, "caption", T(game.CaptionKey));
+            if (game.HintKey != null) Add(low, "hint", T(game.HintKey + (game.UsingGamepad ? ".gamepad" : ".keys")));
+            if (game.Nearby != null) Add(low, "prompt", $"[{(game.UsingGamepad ? "X" : "E")}]  {T(game.Nearby.PromptKey)}");
         }
 
         private void DrawDialogue()
@@ -110,13 +154,14 @@ namespace EchoesNorth.UI
             var box = new VisualElement();
             box.AddToClassList("dialogue");
             _root.Add(box);
-            Add(box, "speaker", T(Speakers[node.Speaker]));
-            Add(box, "line", T(node.Key));
-            if (node.Choices.Count == 0) Press(box, "ui.next", game.AdvanceDialogue);
+            // A line without a speaker tells what happens.
+            if (node.Speaker != "") Add(box, "speaker", T("character." + node.Speaker));
+            Add(box, node.Speaker != "" ? "line" : "telling", T(node.Key));
+            if (node.Choices.Count == 0) Press(box, "ui.next", game.AdvanceDialogue, turnPage);
             for (var i = 0; i < node.Choices.Count; i++)
             {
                 var index = i;
-                Press(box, node.Choices[i].Key, () => game.ChooseDialogue(index));
+                Press(box, node.Choices[i].Key, () => game.ChooseDialogue(index), turnPage);
             }
         }
 
@@ -125,30 +170,52 @@ namespace EchoesNorth.UI
             var screen = Screen("ui.pause.title", null);
             Press(screen, "ui.pause.resume", game.Resume);
             Press(screen, "ui.pause.to_menu", game.ReturnToMenu);
-            DrawLanguages(screen);
+            DrawSettings(screen);
         }
 
         private void DrawResults()
         {
-            var screen = Screen("ui.results.title", game.Mission.TitleKey);
-            foreach (var objective in game.Mission.Objectives) Add(screen, "line", "•  " + T(objective.Key));
-            if (game.RememberedChoices.Count > 0) Add(screen, "message", T("ui.results." + game.RememberedChoices[0]));
+            var screen = Screen(game.Content.ResultsTitleKey, game.Mission.TitleKey);
+            foreach (var objective in game.Mission.Objectives) Add(screen, "done", "•  " + T(objective.Key));
+            foreach (var choice in game.RememberedChoices) Add(screen, "message", T("ui.results." + choice));
+            if (game.Content.HistoryKeys.Count > 0)
+            {
+                Add(screen, "heading", T("ui.results.history"));
+                foreach (var key in game.Content.HistoryKeys) Add(screen, "history", T(key));
+            }
+            if (Campaign.After(game.Mission.Id) != null) Press(screen, "ui.results.next", game.PlayNext);
             Press(screen, "ui.pause.to_menu", game.ReturnToMenu);
         }
 
-        private void DrawLanguages(VisualElement parent)
+        private void DrawSettings(VisualElement parent)
         {
-            var row = new VisualElement();
-            row.AddToClassList("languages");
-            parent.Add(row);
+            var volume = Row(parent);
+            Choose(volume, "quieter", "−", false, () => game.SetVolume(game.Volume - 1)).SetEnabled(game.Volume > 0);
+            Add(volume, "volume", $"{T("ui.settings.sound")}  {game.Volume * 10}%");
+            Choose(volume, "louder", "+", false, () => game.SetVolume(game.Volume + 1)).SetEnabled(game.Volume < 10);
+            var row = Row(parent);
             for (var i = 0; i < Languages.Length; i++)
             {
                 var language = Languages[i];
-                var button = new Button(() => game.SetLanguage(language)) { text = LanguageNames[i] };
-                button.AddToClassList("button");
-                button.EnableInClassList("selected", language == game.Text.Language);
-                row.Add(button);
+                Choose(row, "language-" + language, LanguageNames[i], language == game.Text.Language, () => game.SetLanguage(language));
             }
+        }
+
+        private static VisualElement Row(VisualElement parent)
+        {
+            var row = new VisualElement();
+            row.AddToClassList("row");
+            parent.Add(row);
+            return row;
+        }
+
+        private Button Choose(VisualElement row, string name, string text, bool selected, Action action)
+        {
+            var button = new Button(() => Click(action, press)) { text = text, name = name };
+            button.AddToClassList("button");
+            button.EnableInClassList("selected", selected);
+            row.Add(button);
+            return button;
         }
 
         private VisualElement Screen(string titleKey, string? subtitleKey)
@@ -175,11 +242,17 @@ namespace EchoesNorth.UI
             parent.Add(label);
         }
 
-        private void Press(VisualElement parent, string key, Action action)
+        private void Press(VisualElement parent, string key, Action action, AudioClip? clip = null)
         {
-            var button = new Button(action) { text = T(key), name = key };
+            var button = new Button(() => Click(action, clip ?? press)) { text = T(key), name = key };
             button.AddToClassList("button");
             parent.Add(button);
+        }
+
+        private void Click(Action action, AudioClip clip)
+        {
+            sound.PlayOneShot(clip);
+            action();
         }
     }
 }

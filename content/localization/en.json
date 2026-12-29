@@ -1126,6 +1126,18 @@
     "character.yogarani": {
       "text": "Yogarani",
       "status": "source"
+    },
+    "ui.settings.sound": {
+      "text": "Sound",
+      "status": "source"
+    },
+    "ui.results.next": {
+      "text": "Next mission",
+      "status": "source"
+    },
+    "ui.results.history": {
+      "text": "What is known",
+      "status": "source"
     }
   }
 }

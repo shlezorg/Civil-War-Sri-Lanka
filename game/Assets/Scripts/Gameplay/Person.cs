@@ -13,6 +13,8 @@ namespace EchoesNorth.Gameplay
         private Vector3 _last;
         private float _speed;
 
+        /// <summary>Metres per second, smoothed.</summary>
+        public float Pace => _speed;
         public bool Talking { set => _animator.SetBool(TalkingId, value); }
         public bool Seated { set => _animator.SetBool(SeatedId, value); }
 

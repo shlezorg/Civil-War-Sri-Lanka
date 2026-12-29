@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace EchoesNorth.EditorTools
 {
-    /// <summary>Import settings for everything under Assets/Art, so nobody has to set them by hand.</summary>
+    /// <summary>Import settings for everything under Assets/Art and Assets/Audio, so nobody has to set them by hand.</summary>
     public sealed class ArtImport : AssetPostprocessor
     {
         private bool Is(string folder) => assetPath.StartsWith("Assets/Art/" + folder + "/");
@@ -40,6 +40,12 @@ namespace EchoesNorth.EditorTools
                 clip.keepOriginalPositionXZ = true;
             }
             model.clipAnimations = clips;
+        }
+
+        private void OnPreprocessAudio()
+        {
+            // A sound that comes from a place needs one channel. Unity places it left or right.
+            ((AudioImporter)assetImporter).forceToMono = true;
         }
 
         private void OnPreprocessTexture()

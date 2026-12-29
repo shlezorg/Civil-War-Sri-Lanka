@@ -24,7 +24,7 @@ namespace EchoesNorth.EditorTools
                 Copy(repo, "prototype");
                 AssetDatabase.Refresh();
                 PlayerSettings.SetScriptingBackend(NamedBuildTarget.Standalone, ScriptingImplementation.Mono2x);
-                var report = BuildPipeline.BuildPlayer(new[] { CheckpointSceneBuilder.ScenePath }, Output, BuildTarget.StandaloneWindows64, BuildOptions.None);
+                var report = BuildPipeline.BuildPlayer(Array.ConvertAll(EditorBuildSettings.scenes, s => s.path), Output, BuildTarget.StandaloneWindows64, BuildOptions.None);
                 if (report.summary.result != BuildResult.Succeeded) throw new BuildFailedException("The Windows build failed. See the log above.");
                 UnityEngine.Debug.Log($"Windows build finished: {Output}, {report.summary.totalSize / 1048576} MB");
             }

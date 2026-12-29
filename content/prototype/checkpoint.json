@@ -1,6 +1,7 @@
 {
   "Schema": 1,
   "Note": "Prototype scene. Fictional, set at the Mission 3 checkpoint, November 1984. Not one of the 30 missions.",
+  "ResultsTitleKey": "ui.results.title",
   "Mission": {
     "Id": "p01",
     "TitleKey": "p01.title",

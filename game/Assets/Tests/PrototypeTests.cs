@@ -22,10 +22,12 @@ namespace EchoesNorth.PlayTests
         private CheckpointWorld _world;
         private Transform _nimal;
         private Keyboard _keyboard;
+        private float _walked;
 
         [UnitySetUp]
         public IEnumerator SetUp()
         {
+            _walked = 0;
             _saves = Path.Combine(Path.GetTempPath(), "echoes-play-" + Guid.NewGuid());
             GameController.SaveFolderOverride = _saves;
             InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
@@ -70,6 +72,7 @@ namespace EchoesNorth.PlayTests
         private IEnumerator WalkTo(Vector3 place, float near)
         {
             var until = Time.time + 30;
+            var last = _nimal.position;
             while (Vector3.ProjectOnPlane(place - _nimal.position, Vector3.up).magnitude > near)
             {
                 Assert.Less(Time.time, until, $"Could not walk to {place}. Stopped at {_nimal.position}.");
@@ -77,6 +80,8 @@ namespace EchoesNorth.PlayTests
                 Hold(new[] { (way.z > 0.38f, Key.W), (way.z < -0.38f, Key.S), (way.x > 0.38f, Key.D), (way.x < -0.38f, Key.A) }
                     .Where(k => k.Item1).Select(k => k.Item2).ToArray());
                 yield return null;
+                _walked += (_nimal.position - last).magnitude;
+                last = _nimal.position;
             }
             Hold();
             yield return null;
@@ -117,13 +122,15 @@ namespace EchoesNorth.PlayTests
             Assert.AreEqual(GameState.Menu, _game.State);
             Assert.IsFalse(_game.CanContinue);
             yield return Picture("1-menu-en");
-            _game.NewGame();
+            _game.StartMission("p01");
             yield return Picture("2-start");
+            var steps = _nimal.GetComponent<Footsteps>();
+            var bus = _world.bus.GetComponent<EngineSound>();
 
             yield return WalkTo(_world.crank.position, 1.5f);
-            Assert.AreEqual(Interaction.None, _game.Nearby, "The barrier must wait for the other objectives.");
+            Assert.IsNull(_game.Nearby, "The barrier must wait for the other objectives.");
             yield return WalkTo(_world.teacher.position, 1.8f);
-            Assert.AreEqual(Interaction.Teacher, _game.Nearby);
+            Assert.AreEqual("teacher", _game.Nearby?.Id);
             yield return Picture("3-prompt");
             yield return Tap(Key.E);
             Assert.AreEqual(GameState.Dialogue, _game.State);
@@ -137,14 +144,14 @@ namespace EchoesNorth.PlayTests
 
             yield return WalkTo(_world.patient.position, 1.4f);
             yield return Tap(Key.E);
-            Assert.IsTrue(_game.PatientFollowing);
+            Assert.IsTrue(_world.PatientFollowing);
             // Around the queue and behind the bus, as a player would go.
             yield return WalkTo(new Vector3(5, 0, -1), 0.6f);
             yield return WalkTo(new Vector3(5, 0, -12), 1f);
             yield return WalkTo(new Vector3(-5, 0, -12), 1f);
             yield return WalkTo(_world.shade.position, 0.8f);
             // He walks more slowly than Nimal.
-            for (var until = Time.time + 25; _game.PatientFollowing && Time.time < until;) yield return null;
+            for (var until = Time.time + 25; _world.PatientFollowing && Time.time < until;) yield return null;
             CollectionAssert.AreEqual(new[] { "talk", "patient" }, _game.CompletedObjectives);
             // Time to sit down.
             yield return new WaitForSeconds(1f);
@@ -152,9 +159,13 @@ namespace EchoesNorth.PlayTests
 
             yield return WalkTo(new Vector3(-5, 0, 3.2f), 1f);
             yield return WalkTo(_world.crank.position, 1.2f);
-            Assert.AreEqual(Interaction.Barrier, _game.Nearby);
+            Assert.AreEqual("barrier", _game.Nearby?.Id);
+            Assert.That(_walked / steps.Count, Is.InRange(0.5f, 1.1f), $"Metres for each footstep heard, after {_walked:F0} metres.");
             yield return Tap(Key.E);
+            Assert.IsTrue(_world.barrierSound.isPlaying);
+            Assert.AreEqual(0, bus.drive.volume, 0.01f);
             yield return new WaitForSeconds(3f);
+            Assert.Greater(bus.drive.volume, 0.1f, "The engine must be heard working when the bus drives.");
             Assert.Greater(_world.barrierArm.Find("End").position.y, 5f, "The end of the barrier must be up in the air.");
             yield return Picture("6-barrier");
             yield return new WaitForSeconds(3f);
@@ -167,7 +178,7 @@ namespace EchoesNorth.PlayTests
         [UnityTest, Timeout(120000)]
         public IEnumerator A_half_finished_game_continues_after_restart()
         {
-            _game.NewGame();
+            _game.StartMission("p01");
             yield return WalkTo(_world.teacher.position, 1.8f);
             _game.Interact();
             _game.AdvanceDialogue();
@@ -185,7 +196,7 @@ namespace EchoesNorth.PlayTests
         [UnityTest]
         public IEnumerator Pausing_stops_the_game_and_escape_resumes_it()
         {
-            _game.NewGame();
+            _game.StartMission("p01");
             yield return null;
             yield return Tap(Key.Escape);
             Assert.AreEqual(GameState.Paused, _game.State);
@@ -193,10 +204,29 @@ namespace EchoesNorth.PlayTests
             Hold(Key.W);
             for (var i = 0; i < 20; i++) yield return null;
             Assert.AreEqual(before, _nimal.position);
+            Assert.IsTrue(AudioListener.pause);
             Hold();
             yield return Picture("8-pause");
             yield return Tap(Key.Escape);
             Assert.AreEqual(GameState.Playing, _game.State);
+            Assert.IsFalse(AudioListener.pause);
+        }
+
+        [UnityTest]
+        public IEnumerator The_volume_is_remembered_and_a_new_game_keeps_it()
+        {
+            Assert.AreEqual(8, _game.Volume);
+            for (var i = 0; i < 5; i++) _game.SetVolume(_game.Volume - 1);
+            Assert.AreEqual(0.3f, AudioListener.volume, 0.001f);
+            _game.StartMission("p01");
+            yield return Load();
+            Assert.AreEqual(3, _game.Volume);
+            Assert.AreEqual(0.3f, AudioListener.volume, 0.001f);
+            for (var i = 0; i < 5; i++) _game.SetVolume(_game.Volume - 1);
+            Assert.AreEqual(0, _game.Volume);
+            File.WriteAllText(Path.Combine(_saves, "settings.json"), "broken");
+            yield return Load();
+            Assert.AreEqual(8, _game.Volume, "Damaged settings must not stop the game.");
         }
 
         [UnityTest]
@@ -208,7 +238,7 @@ namespace EchoesNorth.PlayTests
             Assert.AreEqual(LoadStatus.Damaged, _game.SaveStatus);
             Assert.IsFalse(_game.CanContinue);
             yield return Picture("9-damaged-save");
-            _game.NewGame();
+            _game.StartMission("p01");
             Assert.AreEqual(GameState.Playing, _game.State);
         }
 

@@ -33,6 +33,9 @@ namespace EchoesNorth.EditorTools
         public static GameObject Prefab(string name) =>
             AssetDatabase.LoadAssetAtPath<GameObject>(Made + name + ".prefab") ?? throw new FileNotFoundException(name);
 
+        public static RuntimeAnimatorController Mood(string name) =>
+            AssetDatabase.LoadAssetAtPath<AnimatorController>(Made + name + ".controller") ?? throw new FileNotFoundException(name);
+
         /// <summary>Loads a made asset, or creates it. Reusing the file keeps references in the scene valid.</summary>
         public static T Keep<T>(string file, Func<T> create) where T : Object
         {
@@ -205,6 +208,8 @@ namespace EchoesNorth.EditorTools
             var animator = person.GetComponent<Animator>();
             animator.runtimeAnimatorController = controller;
             animator.applyRootMotion = false;
+            // Steps are heard from the movement of the feet, also when the person is behind the camera.
+            animator.cullingMode = AnimatorCullingMode.AlwaysAnimate;
             person.AddComponent<Person>();
             PrefabUtility.SaveAsPrefabAsset(person, Made + name + ".prefab");
             Object.DestroyImmediate(person);

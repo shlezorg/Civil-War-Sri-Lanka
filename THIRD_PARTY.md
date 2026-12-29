@@ -10,6 +10,7 @@
 | Microsoft Rocketbox: seven people and twelve animations | Everyone in the prototype | [microsoft/Microsoft-Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) | MIT | 29 December 2026 |
 | Ground067, Asphalt026C, CorrugatedSteel005, Planks012, Wood049, Fabric030, ThatchedRoof001A | Earth, road, roofs, wood and cloth | [ambientCG](https://ambientcg.com) | CC0 | 29 December 2026 |
 | Kloofendal 48d Partly Cloudy (Pure Sky) | Sky | [Poly Haven](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) | CC0 | 29 December 2026 |
+| Kenney Impact Sounds, RPG Audio and Interface Sounds: 28 of the sounds | Footsteps, wood, metal, cloth, books and buttons | [kenney.nl](https://kenney.nl/assets), downloaded from the copy at [ETdoFresh/kenney.nl](https://github.com/ETdoFresh/kenney.nl) | CC0 | 29 December 2026 |
 
 The Rocketbox licence is in `game/Assets/Art/Licences/`. We changed this material:
 
@@ -19,6 +20,8 @@ The Rocketbox licence is in `game/Assets/Art/Licences/`. We changed this materia
 - The sky was turned, and its sun was made less bright, by `assets-source/soften_sky.py`.
 
 The sarees, sarong, bus, buildings, barrier, palms, luggage and ground are our own work. They are made by code in `game/Assets/Editor/` and `assets-source/make_cloth.py`.
+
+Water, wind, birds, crows, insects, frogs, engines, the generator, radio noise and the pencil are our own work. `assets-source/make_sounds.py` calculates them, and no recording is used. The Kenney licence texts are beside the sounds in `game/Assets/Audio/Kenney/`, and some files were renamed.
 
 The font licences are beside the fonts in `game/Assets/Fonts/`. The fonts themselves are unmodified, but the files were renamed.
 
