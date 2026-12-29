@@ -1,0 +1,31 @@
+# Private: personal details awaiting consent. Never commit.
+/private/*
+!/private/README.md
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+
+# Unity
+/game/[Ll]ibrary/
+/game/[Tt]emp/
+/game/[Oo]bj/
+/game/[Bb]uild/
+/game/[Bb]uilds/
+/game/[Ll]ogs/
+/game/[Uu]ser[Ss]ettings/
+/game/[Mm]emoryCaptures/
+/game/*.csproj
+/game/*.sln
+/game/*.slnx
+
+# Tools and system
+.vs/
+.idea/
+__pycache__/
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,828 @@
+{
+  "schema": 1,
+  "chapter": 3,
+  "title": "Years of Division",
+  "years": "1990-2001",
+  "missions": [
+    {
+      "id": "m13",
+      "number": 13,
+      "chapter": 3,
+      "title": "Two Hours",
+      "date": "October to November 1990",
+      "location": "Roads south to Puttalam",
+      "environment": "A line of families on a dry road, a lagoon crossing, then a camp made of coconut leaves.",
+      "playable_lead": "nizam",
+      "cast": [
+        "nizam",
+        "rahima",
+        "chaminda",
+        "yogarani"
+      ],
+      "story_summary": "The LTTE orders Muslims out of the Northern Province with almost nothing. Nizam meets the column and searches it for his cousin Rahima and his uncle.",
+      "narrative_objective": "Centre a community that both armies' stories leave out.",
+      "civilian_perspective": "The mission belongs to Rahima, who carries a tailor's tape and the key to a house she will not see for years.",
+      "dialogue": [
+        {
+          "key": "m13.d01",
+          "speaker": "rahima",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m13.d02",
+          "speaker": "nizam",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m13.d03",
+          "speaker": "yogarani",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Keys laid on a mat, one for each house.",
+        "The first night in the camp, and a sewing machine starts."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m13.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m13.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m13.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m13.o04"
+        }
+      ],
+      "completion": "Rahima is found. Haniffa's outcome depends on how quickly water reached the end of the column.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The LTTE expelled the Muslim population of the Northern Province in October 1990.",
+          "sources": [
+            "S22",
+            "S23"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "The number expelled. Estimates are roughly 72,000 to 75,000, and community leaders put the earlier population at about 81,000.",
+          "sources": [
+            "S22"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "Many families settled in and around Puttalam and stayed displaced for decades.",
+          "sources": [
+            "S22",
+            "S23"
+          ],
+          "check": "corroborated"
+        }
+      ],
+      "fictional_elements": "Rahima, Haniffa, the key board and the army's contact with the column. Chaminda appears here as a civilian teenager on his father's bus.",
+      "assets": [
+        "Dry road and lagoon crossing",
+        "Coconut-leaf shelter kit",
+        "Key prop set",
+        "Column crowd system"
+      ],
+      "tests": [
+        "Crowd of sixty holds the frame-rate target",
+        "Reviewed by a northern Muslim reader",
+        "Haniffa's outcome saves correctly"
+      ],
+      "coop": "Players cover different parts of the column.",
+      "status": "specified"
+    },
+    {
+      "id": "m14",
+      "number": 14,
+      "chapter": 3,
+      "title": "Salt",
+      "date": "July to August 1991",
+      "location": "Fictional camp near Elephant Pass",
+      "environment": "White salt flats, glare, one water tank, no shade.",
+      "playable_lead": "nimal",
+      "cast": [
+        "nimal",
+        "ruwan",
+        "asela",
+        "nizam",
+        "kugan"
+      ],
+      "story_summary": "A surrounded camp counts its water by the cup. Between bombardments Nimal looks after a wounded LTTE prisoner who turns out to be Kugan, Yogarani's son.",
+      "narrative_objective": "Bring the enemy close enough to have a mother.",
+      "civilian_perspective": "Kugan's story of leaving school is told in full and is neither excused nor mocked.",
+      "dialogue": [
+        {
+          "key": "m14.d01",
+          "speaker": "kugan",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m14.d02",
+          "speaker": "nimal",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m14.d03",
+          "speaker": "ruwan",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Salt dries on a hand.",
+        "The relief column's dust, and nobody cheers."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m14.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m14.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m14.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m14.o04"
+        }
+      ],
+      "completion": "Relief arrives and Kugan has been transferred.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The LTTE besieged the Elephant Pass base from 10 July 1991. A relief operation reached it in early August.",
+          "sources": [
+            "S01",
+            "S24"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "Casualty figures on both sides.",
+          "sources": [
+            "S24"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "The camp, the prisoner and the handover. No assault is played.",
+      "assets": [
+        "Salt flat terrain",
+        "Water ration interface",
+        "Shelter interior",
+        "Heat haze effect"
+      ],
+      "tests": [
+        "Rationing cannot reach a dead end",
+        "Prisoner treatment follows the Geneva Conventions note in the archive",
+        "Camera shake can be turned off"
+      ],
+      "coop": "The group shares one ration pool and must agree each day.",
+      "status": "specified"
+    },
+    {
+      "id": "m15",
+      "number": 15,
+      "chapter": 3,
+      "title": "A Hundred Days",
+      "date": "January to April 1995",
+      "location": "Vavuniya and a fictional forward line",
+      "environment": "Lamps lit in windows on both sides of a road, then one window dark.",
+      "playable_lead": "arul",
+      "cast": [
+        "arul",
+        "asela",
+        "kamala",
+        "samanthi",
+        "kumaratunga"
+      ],
+      "story_summary": "A new president and the LTTE agree to stop fighting. Letters flow, trucks move, Asela plans to take his daughter to Jaffna. The truce lasts a little over three months.",
+      "narrative_objective": "Let the player fall in love with peace, then lose it.",
+      "civilian_perspective": "Traders, brides and patients cross the line while they can.",
+      "dialogue": [
+        {
+          "key": "m15.d01",
+          "speaker": "asela",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m15.d02",
+          "speaker": "kamala",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m15.d03",
+          "speaker": "arul",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "The oath-taking on a shop television, described by the newsreader.",
+        "A telephone rings before dawn on 19 April."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m15.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m15.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m15.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m15.o04"
+        }
+      ],
+      "completion": "The call has been answered.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "Chandrika Kumaratunga became President in November 1994.",
+          "sources": [
+            "S76"
+          ],
+          "check": "single_source"
+        },
+        {
+          "classification": "fact",
+          "text": "A cessation of hostilities was agreed in January 1995. The document is dated 5 January and is usually said to take effect on 8 January.",
+          "sources": [
+            "S26",
+            "S01"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "The LTTE ended it on 19 April 1995 by sinking two navy vessels at Trincomalee.",
+          "sources": [
+            "S27",
+            "S28"
+          ],
+          "check": "corroborated"
+        }
+      ],
+      "fictional_elements": "The crossing point and all private scenes. The President has no invented line.",
+      "assets": [
+        "Crossing point kit",
+        "1990s shop interior with television",
+        "Wedding cloth props",
+        "Telephone audio"
+      ],
+      "tests": [
+        "The date on screen matches the archive",
+        "The broadcast uses only the newsreader",
+        "The list returns in Mission 18"
+      ],
+      "coop": "Players run different counters at the crossing.",
+      "status": "specified"
+    },
+    {
+      "id": "m16",
+      "number": 16,
+      "chapter": 3,
+      "title": "The Empty City",
+      "date": "December 1995",
+      "location": "Jaffna town",
+      "environment": "A whole town with its doors open. Bicycles, school bags, a clock still running.",
+      "playable_lead": "nimal",
+      "cast": [
+        "nimal",
+        "arul",
+        "asela",
+        "yogarani",
+        "father_jerome"
+      ],
+      "story_summary": "The army enters Jaffna after most of its people have left in a single night. Nimal finds Yogarani's house, her diary and the old people who could not walk.",
+      "narrative_objective": "Treat a victory as a silence.",
+      "civilian_perspective": "The diary tells the exodus from inside. Hundreds of thousands walk in rain across one bridge.",
+      "dialogue": [
+        {
+          "key": "m16.d01",
+          "speaker": "nimal",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m16.d02",
+          "speaker": "yogarani",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m16.d03",
+          "speaker": "father_jerome",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "The clock strikes for no one.",
+        "Nimal puts the diary back and locks the door."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m16.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m16.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m16.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m16.o04"
+        }
+      ],
+      "completion": "The elderly are cared for and the house is locked.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "Most of the Jaffna peninsula's western population left from 30 October 1995 as the army advanced.",
+          "sources": [
+            "S29",
+            "S01"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "How far people fled by choice and how far under LTTE compulsion, and how many were displaced.",
+          "sources": [
+            "S29"
+          ],
+          "check": "needs_research"
+        },
+        {
+          "classification": "fact",
+          "text": "The army took Jaffna town in early December 1995.",
+          "sources": [
+            "S01",
+            "S30"
+          ],
+          "check": "corroborated"
+        }
+      ],
+      "fictional_elements": "Yogarani's house, the diary and the residents.",
+      "assets": [
+        "Jaffna street kit",
+        "Yogarani's house interior, reused in Mission 21",
+        "Diary interface",
+        "Empty-town ambience"
+      ],
+      "tests": [
+        "Taking household items is refused by the game, with a comment",
+        "The diary can be read by screen narration",
+        "House state is saved for Mission 21"
+      ],
+      "coop": "Players search separate houses. The diary is read together.",
+      "status": "specified"
+    },
+    {
+      "id": "m17",
+      "number": 17,
+      "chapter": 3,
+      "title": "Glass",
+      "date": "31 January 1996",
+      "location": "Fort, Colombo",
+      "environment": "An office district in mid-morning, then dust, paper and broken glass.",
+      "playable_lead": "nizam",
+      "cast": [
+        "nizam",
+        "kamala",
+        "nadeesha",
+        "ruwan"
+      ],
+      "story_summary": "A truck bomb devastates central Colombo. Nizam, in the city for a course, joins strangers carrying the injured, and Nadeesha Perera writes down their names.",
+      "narrative_objective": "Honour the people who ran towards the building.",
+      "civilian_perspective": "Clerks, tea sellers and passers-by of every community are both victims and rescuers.",
+      "dialogue": [
+        {
+          "key": "m17.d01",
+          "speaker": "nadeesha",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m17.d02",
+          "speaker": "nizam",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m17.d03",
+          "speaker": "kamala",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Black after the sound. The mission begins in the silence that follows.",
+        "Office paper falls like slow rain."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m17.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m17.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m17.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m17.o04"
+        }
+      ],
+      "completion": "All reachable survivors are at the ambulance point.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "A truck bomb exploded at the Central Bank in Colombo on 31 January 1996. The attack is attributed to the LTTE.",
+          "sources": [
+            "S31",
+            "S32"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "The death toll. Counts range from about 80 to 100, with around 1,400 injured.",
+          "sources": [
+            "S31",
+            "S32"
+          ],
+          "check": "corroborated"
+        }
+      ],
+      "fictional_elements": "All individuals. The attack and the attackers are not shown, and no method is described.",
+      "assets": [
+        "Office street kit, damaged",
+        "Dust and paper effects",
+        "Ambulances",
+        "Muffled audio treatment"
+      ],
+      "tests": [
+        "Injuries shown without gore",
+        "Content warning and skip option work",
+        "Voices can be followed by visual cue alone"
+      ],
+      "coop": "Players search different floors. One coordinates at the ambulance point.",
+      "status": "specified"
+    },
+    {
+      "id": "m18",
+      "number": 18,
+      "chapter": 3,
+      "title": "The List",
+      "date": "July 1996",
+      "location": "Kandy and a fictional regimental centre",
+      "environment": "A verandah of waiting families, a fan, a noticeboard that changes every hour.",
+      "playable_lead": "ruwan",
+      "cast": [
+        "ruwan",
+        "samanthi",
+        "nimal",
+        "nadeesha"
+      ],
+      "story_summary": "The Mullaitivu base has been overrun and Asela was there. Ruwan and Nimal handle the families' questions with information they do not have.",
+      "narrative_objective": "Show how a missing person keeps a war going inside a house.",
+      "civilian_perspective": "The families are the mission. Each wants one sentence that nobody will give.",
+      "dialogue": [
+        {
+          "key": "m18.d01",
+          "speaker": "samanthi",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m18.d02",
+          "speaker": "ruwan",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m18.d03",
+          "speaker": "nimal",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "The noticeboard, and one name between two others.",
+        "A kite stands in a hallway."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m18.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m18.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m18.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m18.o04"
+        }
+      ],
+      "completion": "Asela is recorded as missing. The player never learns more than that.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The LTTE overran the Mullaitivu base between 18 and 25 July 1996.",
+          "sources": [
+            "S33",
+            "S35"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "Losses. Early official statements confirmed few deaths and listed many as missing. The Army later commemorated 1,169 dead, and other totals reach about 1,500.",
+          "sources": [
+            "S33",
+            "S35",
+            "S36"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "What happened to soldiers who may have been captured or tried to surrender.",
+          "sources": [
+            "S34",
+            "S35"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "Asela, Samanthi and the regimental centre.",
+      "assets": [
+        "Regimental verandah kit",
+        "Noticeboard interface",
+        "Kite prop",
+        "Telephone audio"
+      ],
+      "tests": [
+        "The report choice from Mission 12 changes one exchange",
+        "Telephone answers never state false certainty",
+        "No real missing soldier is named"
+      ],
+      "coop": "Each player takes a family. The noticeboard is shared.",
+      "status": "specified"
+    },
+    {
+      "id": "m19",
+      "number": 19,
+      "chapter": 3,
+      "title": "Testimony",
+      "date": "July 1998",
+      "location": "Jaffna and a Colombo courtroom",
+      "environment": "A courthouse corridor with a slow fan and two benches facing each other.",
+      "playable_lead": "arul",
+      "cast": [
+        "arul",
+        "dilhani",
+        "yogarani",
+        "nadeesha",
+        "dr_sivapalan"
+      ],
+      "story_summary": "A real trial of soldiers for crimes in Jaffna is in the news. In a fictional parallel case, new signaller Dilhani finds a logbook page that contradicts a statement, and Arul must interpret for the witness.",
+      "narrative_objective": "Make conscience cost something.",
+      "civilian_perspective": "Families of the disappeared hold photographs in the corridor. Yogarani is among them, looking for a pupil.",
+      "dialogue": [
+        {
+          "key": "m19.d01",
+          "speaker": "dilhani",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m19.d02",
+          "speaker": "arul",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m19.d03",
+          "speaker": "yogarani",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Two benches, two silences.",
+        "Dilhani places the page on the table."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m19.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m19.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m19.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m19.o04"
+        }
+      ],
+      "completion": "The testimony has been heard. The verdict in the fictional case arrives by letter in Mission 21.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "In July 1998 a court convicted soldiers of the 1996 rape and murder of schoolgirl Krishanthi Kumaraswamy and the murder of three people who looked for her.",
+          "sources": [
+            "S37",
+            "S38"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "A convicted soldier said hundreds of bodies were buried at Chemmani. Fifteen sets of remains were exhumed in 1999, and new excavations began in 2025.",
+          "sources": [
+            "S37",
+            "S38",
+            "S77"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "interpretation",
+          "text": "The parallel case is fictional so that no words are put in real victims' or witnesses' mouths.",
+          "sources": [],
+          "check": "corroborated"
+        }
+      ],
+      "fictional_elements": "The parallel case, the logbook and every speaker.",
+      "assets": [
+        "Courthouse kit",
+        "Logbook interface",
+        "Photograph wall made with consented or generated faces",
+        "Corridor audio"
+      ],
+      "tests": [
+        "Legal and survivor-centred review done before release",
+        "The real case appears only in the archive",
+        "Both signature outcomes work"
+      ],
+      "coop": "One player interprets, others assemble evidence.",
+      "status": "specified"
+    },
+    {
+      "id": "m20",
+      "number": 20,
+      "chapter": 3,
+      "title": "The Road Back",
+      "date": "April to May 2000",
+      "location": "Fictional field hospital, Jaffna peninsula",
+      "environment": "A school turned hospital, a causeway at dusk, vehicles without lights.",
+      "playable_lead": "dilhani",
+      "cast": [
+        "dilhani",
+        "ruwan",
+        "chaminda",
+        "dr_sivapalan",
+        "fonseka"
+      ],
+      "story_summary": "Elephant Pass has fallen and the wounded come north to Jaffna. Dilhani keeps the lines open, Chaminda drives, and Ruwan is hurt pulling a man from a truck.",
+      "narrative_objective": "End the chapter with exhaustion on every side.",
+      "civilian_perspective": "Jaffna's civilians fear another exodus. Dr. Sivapalan treats soldiers and townspeople in one queue.",
+      "dialogue": [
+        {
+          "key": "m20.d01",
+          "speaker": "dilhani",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m20.d02",
+          "speaker": "chaminda",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m20.d03",
+          "speaker": "dr_sivapalan",
+          "spoken_language": "en",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Headlights off, a line of white cloths marking the road.",
+        "Ruwan's harmonica in a hospital window, badly played."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m20.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m20.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m20.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m20.o04"
+        }
+      ],
+      "completion": "All vehicles are accounted for and Ruwan is in the ward.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The LTTE captured the Elephant Pass base in April 2000.",
+          "sources": [
+            "S01",
+            "S25"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "Army records list Sarath Fonseka as commander in Jaffna from 21 April to 21 July 2000.",
+          "sources": [
+            "S39"
+          ],
+          "check": "single_source"
+        },
+        {
+          "classification": "disputed",
+          "text": "The number of casualties.",
+          "sources": [
+            "S25"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "The field hospital, the vehicles and all speakers. The commander appears only as a name on a posted order.",
+      "assets": [
+        "School hospital kit",
+        "Army lorry with interior",
+        "Causeway night lighting",
+        "Radio interface"
+      ],
+      "tests": [
+        "Driving has an assisted mode",
+        "The radio interface scales to small screens",
+        "Fonseka's rank on the notice is checked"
+      ],
+      "coop": "Radio, driving, triage and search run at the same time.",
+      "status": "specified"
+    }
+  ]
+}

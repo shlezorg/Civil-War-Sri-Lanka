@@ -1,0 +1,1011 @@
+{
+  "schema": 1,
+  "language": "en",
+  "name": "English",
+  "entries": {
+    "ui.menu.new_game": {
+      "text": "New Game",
+      "status": "source"
+    },
+    "ui.menu.continue": {
+      "text": "Continue",
+      "status": "source"
+    },
+    "ui.menu.settings": {
+      "text": "Settings",
+      "status": "source"
+    },
+    "ui.menu.quit": {
+      "text": "Quit",
+      "status": "source"
+    },
+    "ui.menu.archive": {
+      "text": "Historical Archive",
+      "status": "source"
+    },
+    "ui.lang.name": {
+      "text": "English",
+      "status": "source"
+    },
+    "m01.title": {
+      "text": "Thirteen Names",
+      "status": "source"
+    },
+    "m01.d01": {
+      "text": "Write the names slowly, Nimal. Somebody's mother will read your handwriting.",
+      "status": "source"
+    },
+    "m01.d02": {
+      "text": "They were laughing in the cookhouse yesterday. I still have his lighter.",
+      "status": "source"
+    },
+    "m01.d03": {
+      "text": "Sir, the men are talking about going out. Who is going to stop them?",
+      "status": "source"
+    },
+    "m01.o01": {
+      "text": "Learn to move and look around on the night round",
+      "status": "source"
+    },
+    "m01.o02": {
+      "text": "Take the unanswered radio log to Lieutenant Asela",
+      "status": "source"
+    },
+    "m01.o03": {
+      "text": "Collect the thirteen personal boxes with care",
+      "status": "source"
+    },
+    "m01.o04": {
+      "text": "Find Asela before the men at the gate leave",
+      "status": "source"
+    },
+    "m02.title": {
+      "text": "Black July",
+      "status": "source"
+    },
+    "m02.d01": {
+      "text": "Take the sewing machine? No. Take your father's photograph.",
+      "status": "source"
+    },
+    "m02.d02": {
+      "text": "There are eleven people in my back room and I have told everyone I live alone.",
+      "status": "source"
+    },
+    "m02.d03": {
+      "text": "I wear the same uniform as the men standing at that corner. Why are they only standing?",
+      "status": "source"
+    },
+    "m02.o01": {
+      "text": "Reach Kamala's house by the back lanes",
+      "status": "source"
+    },
+    "m02.o02": {
+      "text": "Persuade Gunapala to open his door",
+      "status": "source"
+    },
+    "m02.o03": {
+      "text": "Guide three families between hiding places",
+      "status": "source"
+    },
+    "m02.o04": {
+      "text": "Record who arrived at the shelter",
+      "status": "source"
+    },
+    "m03.title": {
+      "text": "Half a Word",
+      "status": "source"
+    },
+    "m03.d01": {
+      "text": "My pupils sit an examination at nine. Your barrier opens at nine.",
+      "status": "source"
+    },
+    "m03.d02": {
+      "text": "She said please, Nimal. Twice. You heard only the shouting.",
+      "status": "source"
+    },
+    "m03.d03": {
+      "text": "Teach me the word for 'wait'. No. Teach me the word for 'sorry'.",
+      "status": "source"
+    },
+    "m03.o01": {
+      "text": "Interpret three conversations correctly",
+      "status": "source"
+    },
+    "m03.o02": {
+      "text": "Move the patient to the front of the queue",
+      "status": "source"
+    },
+    "m03.o03": {
+      "text": "Settle the argument over the schoolbooks",
+      "status": "source"
+    },
+    "m03.o04": {
+      "text": "Learn five Tamil words from Yogarani",
+      "status": "source"
+    },
+    "m04.title": {
+      "text": "The Quiet Weeks",
+      "status": "source"
+    },
+    "m04.d01": {
+      "text": "They came to pray. What order do I give about that?",
+      "status": "source"
+    },
+    "m04.d02": {
+      "text": "The talks are on the radio. I have never prayed for a radio before.",
+      "status": "source"
+    },
+    "m04.d03": {
+      "text": "Listen. Frogs. I had forgotten there were frogs.",
+      "status": "source"
+    },
+    "m04.o01": {
+      "text": "Help three families find their relatives",
+      "status": "source"
+    },
+    "m04.o02": {
+      "text": "Walk the shopkeeper home",
+      "status": "source"
+    },
+    "m04.o03": {
+      "text": "Repair the camp radio",
+      "status": "source"
+    },
+    "m04.o04": {
+      "text": "Share the evening meal and hear each man's plan for peace",
+      "status": "source"
+    },
+    "m05.title": {
+      "text": "Letters Through the Wire",
+      "status": "source"
+    },
+    "m05.d01": {
+      "text": "Mother writes that Sunil came first in his class. Mother writes nothing about the price of rice.",
+      "status": "source"
+    },
+    "m05.d02": {
+      "text": "If you want to go home and we want you to go home, who is keeping you here?",
+      "status": "source"
+    },
+    "m05.d03": {
+      "text": "I carry insulin one way and letters the other. God does not ask me which is heavier.",
+      "status": "source"
+    },
+    "m05.o01": {
+      "text": "Sort the torn mail and match the pages",
+      "status": "source"
+    },
+    "m05.o02": {
+      "text": "Keep the radio schedule for one night",
+      "status": "source"
+    },
+    "m05.o03": {
+      "text": "Trade spare insulin through Father Jerome",
+      "status": "source"
+    },
+    "m05.o04": {
+      "text": "Write Ruwan's reply to Sunil",
+      "status": "source"
+    },
+    "m06.title": {
+      "text": "The Sky Over Vadamarachchi",
+      "status": "source"
+    },
+    "m06.d01": {
+      "text": "There are four hundred people inside. I will not ask them which side they are on, and neither will you.",
+      "status": "source"
+    },
+    "m06.d02": {
+      "text": "The map says 'objective'. The map does not say 'church'.",
+      "status": "source"
+    },
+    "m06.d03": {
+      "text": "Those are not our planes, sir.",
+      "status": "source"
+    },
+    "m06.o01": {
+      "text": "Carry water to the church",
+      "status": "source"
+    },
+    "m06.o02": {
+      "text": "Take injured civilians to the aid point",
+      "status": "source"
+    },
+    "m06.o03": {
+      "text": "Report the church so that it is marked on the map",
+      "status": "source"
+    },
+    "m06.o04": {
+      "text": "Bring everyone inside when aircraft are heard",
+      "status": "source"
+    },
+    "m07.title": {
+      "text": "The Accord",
+      "status": "source"
+    },
+    "m07.d01": {
+      "text": "They signed our country away and you are guarding the pen.",
+      "status": "source"
+    },
+    "m07.d02": {
+      "text": "I am guarding a nurse. Go home before I tell mother.",
+      "status": "source"
+    },
+    "m07.d03": {
+      "text": "Peace came by helicopter. Let us see whether it can walk.",
+      "status": "source"
+    },
+    "m07.o01": {
+      "text": "Escort the hospital van through three streets",
+      "status": "source"
+    },
+    "m07.o02": {
+      "text": "Calm the argument at the roadblock",
+      "status": "source"
+    },
+    "m07.o03": {
+      "text": "Find Sunil and speak with him",
+      "status": "source"
+    },
+    "m07.o04": {
+      "text": "Get Kamala's street through the curfew",
+      "status": "source"
+    },
+    "m08.title": {
+      "text": "One Pistol on a Table",
+      "status": "source"
+    },
+    "m08.d01": {
+      "text": "My orders say we will be home by the new year.",
+      "status": "source"
+    },
+    "m08.d02": {
+      "text": "We have given what we were asked to be seen giving.",
+      "status": "source"
+    },
+    "m08.d03": {
+      "text": "Count the weapons, Nimal. Then count the men.",
+      "status": "source"
+    },
+    "m08.o01": {
+      "text": "Prepare the handover inventory",
+      "status": "source"
+    },
+    "m08.o02": {
+      "text": "Show Captain Rathore the area map of schools and hospitals",
+      "status": "source"
+    },
+    "m08.o03": {
+      "text": "Speak with villagers greeting the soldiers",
+      "status": "source"
+    },
+    "m08.o04": {
+      "text": "Lower the camp's own flag at dusk",
+      "status": "source"
+    },
+    "m09.title": {
+      "text": "Behind the Gate",
+      "status": "source"
+    },
+    "m09.d01": {
+      "text": "I have one litre of saline and I am being asked who my patients voted for.",
+      "status": "source"
+    },
+    "m09.d02": {
+      "text": "We are three kilometres away. I could walk it with my eyes shut.",
+      "status": "source"
+    },
+    "m09.d03": {
+      "text": "They speak my mother's language, and they run when I open my mouth.",
+      "status": "source"
+    },
+    "m09.o01": {
+      "text": "Log the hospital's radio calls",
+      "status": "source"
+    },
+    "m09.o02": {
+      "text": "Win permission to release medical stores",
+      "status": "source"
+    },
+    "m09.o03": {
+      "text": "Pack supplies in the order the doctor needs them",
+      "status": "source"
+    },
+    "m09.o04": {
+      "text": "Copy the list of the missing for the Red Cross",
+      "status": "source"
+    },
+    "m10.title": {
+      "text": "The Other Fire",
+      "status": "source"
+    },
+    "m10.d01": {
+      "text": "One letter says you must resign. The other says anyone who resigns is a rebel. Which one shall I light the stove with?",
+      "status": "source"
+    },
+    "m10.d02": {
+      "text": "He is twenty. He writes bad poems. That is his whole crime.",
+      "status": "source"
+    },
+    "m10.d03": {
+      "text": "Write down the number of the jeep. Even if nobody ever asks us for it.",
+      "status": "source"
+    },
+    "m10.o01": {
+      "text": "Reach Malini's house without breaking the curfew",
+      "status": "source"
+    },
+    "m10.o02": {
+      "text": "Ask four people about Sunil and compare their stories",
+      "status": "source"
+    },
+    "m10.o03": {
+      "text": "Hide or destroy the threatening letter",
+      "status": "source"
+    },
+    "m10.o04": {
+      "text": "Register Sunil's name at the station",
+      "status": "source"
+    },
+    "m11.title": {
+      "text": "Last Ship from Trincomalee",
+      "status": "source"
+    },
+    "m11.d01": {
+      "text": "In Madurai they will ask me what we did here. I would like someone to tell me first.",
+      "status": "source"
+    },
+    "m11.d02": {
+      "text": "New year, I said. I did not say which.",
+      "status": "source"
+    },
+    "m11.d03": {
+      "text": "You are all leaving. We are the ones who live here.",
+      "status": "source"
+    },
+    "m11.o01": {
+      "text": "Help carry the wounded aboard",
+      "status": "source"
+    },
+    "m11.o02": {
+      "text": "Bring Yogarani to Captain Rathore",
+      "status": "source"
+    },
+    "m11.o03": {
+      "text": "Receive the undelivered letters",
+      "status": "source"
+    },
+    "m11.o04": {
+      "text": "Deliver one letter before sunset",
+      "status": "source"
+    },
+    "m12.title": {
+      "text": "June",
+      "status": "source"
+    },
+    "m12.d01": {
+      "text": "First the policemen's wives came to me. Then the fishermen's wives. I have one floor.",
+      "status": "source"
+    },
+    "m12.d02": {
+      "text": "If I write only the first page, the second page did not happen.",
+      "status": "source"
+    },
+    "m12.d03": {
+      "text": "Then write it, sir. I will translate it so nobody can say they misunderstood.",
+      "status": "source"
+    },
+    "m12.o01": {
+      "text": "Search the empty post for the duty roster",
+      "status": "source"
+    },
+    "m12.o02": {
+      "text": "Bring food to both groups of families",
+      "status": "source"
+    },
+    "m12.o03": {
+      "text": "Take statements from two witnesses",
+      "status": "source"
+    },
+    "m12.o04": {
+      "text": "Decide what the report contains",
+      "status": "source"
+    },
+    "m13.title": {
+      "text": "Two Hours",
+      "status": "source"
+    },
+    "m13.d01": {
+      "text": "They gave us two hours and took my earrings. I kept the key. Is that not foolish?",
+      "status": "source"
+    },
+    "m13.d02": {
+      "text": "Uncle taught me to swim in Jaffna. Tell me which road he took.",
+      "status": "source"
+    },
+    "m13.d03": {
+      "text": "I stood at my gate. I said nothing. I will remember that I said nothing.",
+      "status": "source"
+    },
+    "m13.o01": {
+      "text": "Hand out water along the column",
+      "status": "source"
+    },
+    "m13.o02": {
+      "text": "Ask travellers about Rahima and Uncle Haniffa",
+      "status": "source"
+    },
+    "m13.o03": {
+      "text": "Help build three shelters",
+      "status": "source"
+    },
+    "m13.o04": {
+      "text": "Hang the keys on the camp board",
+      "status": "source"
+    },
+    "m14.title": {
+      "text": "Salt",
+      "status": "source"
+    },
+    "m14.d01": {
+      "text": "You had the checkpoint. I had an examination. Do you remember me?",
+      "status": "source"
+    },
+    "m14.d02": {
+      "text": "Your mother taught me the word for 'sorry'. Drink.",
+      "status": "source"
+    },
+    "m14.d03": {
+      "text": "One cup each. He gets one cup. Do not look at me like that, I already poured it.",
+      "status": "source"
+    },
+    "m14.o01": {
+      "text": "Ration the water for three days",
+      "status": "source"
+    },
+    "m14.o02": {
+      "text": "Shelter with the section during bombardment",
+      "status": "source"
+    },
+    "m14.o03": {
+      "text": "Speak with the prisoner",
+      "status": "source"
+    },
+    "m14.o04": {
+      "text": "Hand him to the Red Cross",
+      "status": "source"
+    },
+    "m15.title": {
+      "text": "A Hundred Days",
+      "status": "source"
+    },
+    "m15.d01": {
+      "text": "Oshadi is five. She asked whether Jaffna is abroad.",
+      "status": "source"
+    },
+    "m15.d02": {
+      "text": "I have sewn thirteen wedding blouses this month. That is how you count a ceasefire.",
+      "status": "source"
+    },
+    "m15.d03": {
+      "text": "They have asked me to translate the word 'permanent'. I used a pencil.",
+      "status": "source"
+    },
+    "m15.o01": {
+      "text": "Interpret at the crossing point",
+      "status": "source"
+    },
+    "m15.o02": {
+      "text": "Help a patient travel to Colombo",
+      "status": "source"
+    },
+    "m15.o03": {
+      "text": "Write Asela's list for the Jaffna trip",
+      "status": "source"
+    },
+    "m15.o04": {
+      "text": "Take the telephone call",
+      "status": "source"
+    },
+    "m16.title": {
+      "text": "The Empty City",
+      "status": "source"
+    },
+    "m16.d01": {
+      "text": "Sir, the flag is up. There is nobody here to see it.",
+      "status": "source"
+    },
+    "m16.d02": {
+      "text": "Diary, 30 October. We are walking so slowly that the rain gets there first.",
+      "status": "source"
+    },
+    "m16.d03": {
+      "text": "I stayed with the ones who could not go. You may carry the water, if you like.",
+      "status": "source"
+    },
+    "m16.o01": {
+      "text": "Explore the street without taking anything",
+      "status": "source"
+    },
+    "m16.o02": {
+      "text": "Find the elderly residents with Father Jerome",
+      "status": "source"
+    },
+    "m16.o03": {
+      "text": "Read the diary, or choose not to",
+      "status": "source"
+    },
+    "m16.o04": {
+      "text": "Secure Yogarani's house",
+      "status": "source"
+    },
+    "m17.title": {
+      "text": "Glass",
+      "status": "source"
+    },
+    "m17.d01": {
+      "text": "Tell me your name first. Then tell me what hurts. I want the names right.",
+      "status": "source"
+    },
+    "m17.d02": {
+      "text": "Walk with me. Do not look at the windows, look at my shoulder.",
+      "status": "source"
+    },
+    "m17.d03": {
+      "text": "I sew. Give me something that needs sewing.",
+      "status": "source"
+    },
+    "m17.o01": {
+      "text": "Follow voices through the dust",
+      "status": "source"
+    },
+    "m17.o02": {
+      "text": "Bring the injured to the ambulance point",
+      "status": "source"
+    },
+    "m17.o03": {
+      "text": "Match people with those looking for them",
+      "status": "source"
+    },
+    "m17.o04": {
+      "text": "Give Nadeesha the list",
+      "status": "source"
+    },
+    "m18.title": {
+      "text": "The List",
+      "status": "source"
+    },
+    "m18.d01": {
+      "text": "Do not tell me 'missing' as if it were a place.",
+      "status": "source"
+    },
+    "m18.d02": {
+      "text": "My brother has been missing for seven years, madam. I know what the word weighs.",
+      "status": "source"
+    },
+    "m18.d03": {
+      "text": "He wrote me a list for Jaffna. Number four is 'buy Oshadi a kite'.",
+      "status": "source"
+    },
+    "m18.o01": {
+      "text": "Answer the telephone honestly",
+      "status": "source"
+    },
+    "m18.o02": {
+      "text": "Compare three versions of the list",
+      "status": "source"
+    },
+    "m18.o03": {
+      "text": "Sit with Samanthi",
+      "status": "source"
+    },
+    "m18.o04": {
+      "text": "Carry Asela's box to his house",
+      "status": "source"
+    },
+    "m19.title": {
+      "text": "Testimony",
+      "status": "source"
+    },
+    "m19.d01": {
+      "text": "The log says the vehicle went out. The statement says it did not. One of them is wearing my unit's badge.",
+      "status": "source"
+    },
+    "m19.d02": {
+      "text": "I will translate exactly. That is all I can give her, and it is everything.",
+      "status": "source"
+    },
+    "m19.d03": {
+      "text": "I am not here against an army. I am here for a boy who sat in the second row.",
+      "status": "source"
+    },
+    "m19.o01": {
+      "text": "Find the missing log entry",
+      "status": "source"
+    },
+    "m19.o02": {
+      "text": "Protect the page until the hearing",
+      "status": "source"
+    },
+    "m19.o03": {
+      "text": "Interpret the testimony accurately",
+      "status": "source"
+    },
+    "m19.o04": {
+      "text": "Decide whether Dilhani signs her own statement",
+      "status": "source"
+    },
+    "m20.title": {
+      "text": "The Road Back",
+      "status": "source"
+    },
+    "m20.d01": {
+      "text": "All stations, this is Jasmine. If you can hear me, you are not alone.",
+      "status": "source"
+    },
+    "m20.d02": {
+      "text": "This lorry has a bad heart and good manners. She will get you there.",
+      "status": "source"
+    },
+    "m20.d03": {
+      "text": "The queue is by wound. Not by uniform. Not by surname.",
+      "status": "source"
+    },
+    "m20.o01": {
+      "text": "Keep radio contact with six vehicles",
+      "status": "source"
+    },
+    "m20.o02": {
+      "text": "Drive the marked road with Chaminda",
+      "status": "source"
+    },
+    "m20.o03": {
+      "text": "Sort arrivals for Dr. Sivapalan",
+      "status": "source"
+    },
+    "m20.o04": {
+      "text": "Find Ruwan",
+      "status": "source"
+    },
+    "m21.title": {
+      "text": "The Road Opens",
+      "status": "source"
+    },
+    "m21.d01": {
+      "text": "Somebody locked my door. In six years nobody unlocked it. Who does that?",
+      "status": "source"
+    },
+    "m21.d02": {
+      "text": "The key fits. The family inside gave me tea. I did not know what to say, so I praised the tea.",
+      "status": "source"
+    },
+    "m21.d03": {
+      "text": "A road is not a settlement, driver. But I admit it is a road.",
+      "status": "source"
+    },
+    "m21.o01": {
+      "text": "Drive the bus north",
+      "status": "source"
+    },
+    "m21.o02": {
+      "text": "Help passengers through three checkpoints",
+      "status": "source"
+    },
+    "m21.o03": {
+      "text": "Bring Yogarani to her house",
+      "status": "source"
+    },
+    "m21.o04": {
+      "text": "Go with Rahima to hers",
+      "status": "source"
+    },
+    "m22.title": {
+      "text": "What the Ground Keeps",
+      "status": "source"
+    },
+    "m22.d01": {
+      "text": "Red means stop. What does red mean? Louder. The ground is a little deaf.",
+      "status": "source"
+    },
+    "m22.d02": {
+      "text": "I found nothing today. That is the best kind of day.",
+      "status": "source"
+    },
+    "m22.d03": {
+      "text": "I count violations. Nobody has asked me to count the fields.",
+      "status": "source"
+    },
+    "m22.o01": {
+      "text": "Mark safe paths with the village",
+      "status": "source"
+    },
+    "m22.o02": {
+      "text": "Run Thulasi's safety lesson",
+      "status": "source"
+    },
+    "m22.o03": {
+      "text": "Settle a boundary dispute",
+      "status": "source"
+    },
+    "m22.o04": {
+      "text": "Open the cleared field",
+      "status": "source"
+    },
+    "m23.title": {
+      "text": "The Wave",
+      "status": "source"
+    },
+    "m23.d01": {
+      "text": "I do not need to know who he is. I need to know his blood group.",
+      "status": "source"
+    },
+    "m23.d02": {
+      "text": "Three days ago I would not have got into your lorry. Move over.",
+      "status": "source"
+    },
+    "m23.d03": {
+      "text": "The sea did not ask for our identity cards.",
+      "status": "source"
+    },
+    "m23.o01": {
+      "text": "Set up the clinic bus",
+      "status": "source"
+    },
+    "m23.o02": {
+      "text": "Clear a path to the stranded families",
+      "status": "source"
+    },
+    "m23.o03": {
+      "text": "Reunite relatives using the notice wall",
+      "status": "source"
+    },
+    "m23.o04": {
+      "text": "Share out supplies between camps",
+      "status": "source"
+    },
+    "m24.title": {
+      "text": "The Empty Ballot Box",
+      "status": "source"
+    },
+    "m24.d01": {
+      "text": "I have taught civics for thirty years. Today the lesson is walking two hundred metres.",
+      "status": "source"
+    },
+    "m24.d02": {
+      "text": "Turnout, one. I will have to write that number down.",
+      "status": "source"
+    },
+    "m24.d03": {
+      "text": "Our orders are to keep the road safe. It is safe. It is just empty.",
+      "status": "source"
+    },
+    "m24.o01": {
+      "text": "Set up the hall with the election staff",
+      "status": "source"
+    },
+    "m24.o02": {
+      "text": "Walk the road and listen",
+      "status": "source"
+    },
+    "m24.o03": {
+      "text": "Talk with Yogarani, without pushing her",
+      "status": "source"
+    },
+    "m24.o04": {
+      "text": "Escort the sealed box",
+      "status": "source"
+    },
+    "m25.title": {
+      "text": "Fifteen School Bags",
+      "status": "source"
+    },
+    "m25.d01": {
+      "text": "My mother takes that bus on Fridays. This was a Thursday.",
+      "status": "source"
+    },
+    "m25.d02": {
+      "text": "Keep talking to him. It does not matter what you say. Tell him about cricket.",
+      "status": "source"
+    },
+    "m25.d03": {
+      "text": "My editor asked for a photograph. I sent him the timetable.",
+      "status": "source"
+    },
+    "m25.o01": {
+      "text": "Prepare the ward",
+      "status": "source"
+    },
+    "m25.o02": {
+      "text": "Speak to a frightened child until his aunt comes",
+      "status": "source"
+    },
+    "m25.o03": {
+      "text": "Return the school bags to families",
+      "status": "source"
+    },
+    "m25.o04": {
+      "text": "Help Tharindu telephone home",
+      "status": "source"
+    },
+    "m26.title": {
+      "text": "Water",
+      "status": "source"
+    },
+    "m26.d01": {
+      "text": "Sixteen years I have run a camp. Put the latrines downhill and the gossip in the middle.",
+      "status": "source"
+    },
+    "m26.d02": {
+      "text": "I will write what we found. Then I think they will ask us to leave.",
+      "status": "source"
+    },
+    "m26.d03": {
+      "text": "Water first. Blame can queue like everybody else.",
+      "status": "source"
+    },
+    "m26.o01": {
+      "text": "Repair the camp's pump",
+      "status": "source"
+    },
+    "m26.o02": {
+      "text": "Set a fair water rota with Rahima",
+      "status": "source"
+    },
+    "m26.o03": {
+      "text": "Find beds for new arrivals",
+      "status": "source"
+    },
+    "m26.o04": {
+      "text": "Carry Nadeesha's report past the roadblock",
+      "status": "source"
+    },
+    "m27.title": {
+      "text": "Going Home, They Said",
+      "status": "source"
+    },
+    "m27.d01": {
+      "text": "The banner says 'Welcome Home'. Uncle Arul, why is nobody reading it?",
+      "status": "source"
+    },
+    "m27.d02": {
+      "text": "Because it is in Sinhala and English, son.",
+      "status": "source"
+    },
+    "m27.d03": {
+      "text": "They were told to get on the bus. That is not the same as going home.",
+      "status": "source"
+    },
+    "m27.o01": {
+      "text": "Escort the buses",
+      "status": "source"
+    },
+    "m27.o02": {
+      "text": "Check which houses can be lived in",
+      "status": "source"
+    },
+    "m27.o03": {
+      "text": "Listen to three families",
+      "status": "source"
+    },
+    "m27.o04": {
+      "text": "Correct the banner",
+      "status": "source"
+    },
+    "m28.title": {
+      "text": "The Last Convoy",
+      "status": "source"
+    },
+    "m28.d01": {
+      "text": "If I leave, who writes the names?",
+      "status": "source"
+    },
+    "m28.d02": {
+      "text": "I can fit eleven. There are four hundred. Someone teach me that arithmetic.",
+      "status": "source"
+    },
+    "m28.d03": {
+      "text": "You brought rice. Bring your eyes back too, when you can.",
+      "status": "source"
+    },
+    "m28.o01": {
+      "text": "Load and count the convoy",
+      "status": "source"
+    },
+    "m28.o02": {
+      "text": "Pass the crossing",
+      "status": "source"
+    },
+    "m28.o03": {
+      "text": "Unload with the community",
+      "status": "source"
+    },
+    "m28.o04": {
+      "text": "Carry the letters out",
+      "status": "source"
+    },
+    "m29.title": {
+      "text": "No Fire Zone",
+      "status": "source"
+    },
+    "m29.d01": {
+      "text": "There were seven of us when we started walking. Please do not ask me to count.",
+      "status": "source"
+    },
+    "m29.d02": {
+      "text": "They said there would be hardly anyone. Father, there are thousands.",
+      "status": "source"
+    },
+    "m29.d03": {
+      "text": "The bulletin has a number. My log has a number. I am keeping my log.",
+      "status": "source"
+    },
+    "m29.o01": {
+      "text": "Carry people from the water",
+      "status": "source"
+    },
+    "m29.o02": {
+      "text": "Sort arrivals with Ishara",
+      "status": "source"
+    },
+    "m29.o03": {
+      "text": "Find Yogarani and Thulasi",
+      "status": "source"
+    },
+    "m29.o04": {
+      "text": "Protect Dilhani's log",
+      "status": "source"
+    },
+    "m30.title": {
+      "text": "Echoes",
+      "status": "source"
+    },
+    "m30.d01": {
+      "text": "Everyone is lighting firecrackers. You have not even lit the lamp.",
+      "status": "source"
+    },
+    "m30.d02": {
+      "text": "You came with a list, Nimal. Good. I have one too. Let us see whose is longer.",
+      "status": "source"
+    },
+    "m30.d03": {
+      "text": "I am sorry. I learned that word from you. I should have used it sooner.",
+      "status": "source"
+    },
+    "m30.o01": {
+      "text": "Walk home through the celebration",
+      "status": "source"
+    },
+    "m30.o02": {
+      "text": "Find Yogarani at the camp",
+      "status": "source"
+    },
+    "m30.o03": {
+      "text": "Return what you carried: letters, keys, bags",
+      "status": "source"
+    },
+    "m30.o04": {
+      "text": "Write the last page of the ledger",
+      "status": "source"
+    },
+    "chapter.1.title": {
+      "text": "The Beginning",
+      "status": "source"
+    },
+    "chapter.2.title": {
+      "text": "Three Flags",
+      "status": "source"
+    },
+    "chapter.3.title": {
+      "text": "Years of Division",
+      "status": "source"
+    },
+    "chapter.4.title": {
+      "text": "The Fragile Peace",
+      "status": "source"
+    },
+    "chapter.5.title": {
+      "text": "The Last Chapter",
+      "status": "source"
+    }
+  }
+}

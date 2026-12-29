@@ -1,0 +1,532 @@
+{
+  "schema": 1,
+  "chapter": 4,
+  "title": "The Fragile Peace",
+  "years": "2002-2006",
+  "missions": [
+    {
+      "id": "m21",
+      "number": 21,
+      "chapter": 4,
+      "title": "The Road Opens",
+      "date": "April 2002",
+      "location": "A9 highway and Jaffna town",
+      "environment": "A road closed for years, now full of buses. Checkpoints with flowers. Mine tape along the verge.",
+      "playable_lead": "chaminda",
+      "cast": [
+        "chaminda",
+        "arul",
+        "yogarani",
+        "thulasi",
+        "rahima",
+        "ilango",
+        "prabhakaran"
+      ],
+      "story_summary": "The ceasefire holds and the A9 reopens. Chaminda drives the first bus of returning families, Yogarani comes home, and Rahima comes to look at a house she still has the key to.",
+      "narrative_objective": "Give the player the war's happiest day and let it be complicated.",
+      "civilian_perspective": "Return means different things to a Tamil teacher and a Muslim tailor.",
+      "dialogue": [
+        {
+          "key": "m21.d01",
+          "speaker": "yogarani",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m21.d02",
+          "speaker": "rahima",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m21.d03",
+          "speaker": "ilango",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "The barrier lifts and nobody moves for a moment.",
+        "A television in a tea shop shows journalists at a press conference while the newsreader summarises it."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m21.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m21.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m21.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m21.o04"
+        }
+      ],
+      "completion": "Both women have stood at their own doors.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "A ceasefire agreement took effect in late February 2002, monitored by a Nordic mission.",
+          "sources": [
+            "S01",
+            "S42"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "The A9 highway reopened on 8 April 2002.",
+          "sources": [
+            "S41",
+            "S42"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "Velupillai Prabhakaran held a press conference near Kilinochchi on 10 April 2002, his first in about twelve years.",
+          "sources": [
+            "S43",
+            "S44"
+          ],
+          "check": "corroborated"
+        }
+      ],
+      "fictional_elements": "The bus, the passengers and both houses.",
+      "assets": [
+        "A9 road kit",
+        "Passenger bus with interior",
+        "Jaffna house reuse",
+        "Tea shop"
+      ],
+      "tests": [
+        "House state from Mission 16 is respected",
+        "Prabhakaran is only on the television, with no audible quotation",
+        "The bus stays usable at low frame rates"
+      ],
+      "coop": "Players act as driver, conductor and escorts.",
+      "status": "specified"
+    },
+    {
+      "id": "m22",
+      "number": 22,
+      "chapter": 4,
+      "title": "What the Ground Keeps",
+      "date": "March to April 2003",
+      "location": "Fictional village, Northern Province",
+      "environment": "Overgrown fields in soft light, red markers, a school with one classroom open.",
+      "playable_lead": "tharindu",
+      "cast": [
+        "tharindu",
+        "thulasi",
+        "yogarani",
+        "ilango",
+        "astrid"
+      ],
+      "story_summary": "Tharindu's clearance team works so that farmers can come home. Thulasi teaches children which signs to respect. Then the talks stop, and the work goes on in case peace does too.",
+      "narrative_objective": "Show patience as courage.",
+      "civilian_perspective": "Returnees plant right up to the tape because they are hungry.",
+      "dialogue": [
+        {
+          "key": "m22.d01",
+          "speaker": "thulasi",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m22.d02",
+          "speaker": "tharindu",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m22.d03",
+          "speaker": "astrid",
+          "spoken_language": "en",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "A child's drawing of the field with nothing buried in it.",
+        "A radio reports the suspended talks. Tharindu picks up his helmet."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m22.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m22.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m22.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m22.o04"
+        }
+      ],
+      "completion": "The field is open and the first row is planted.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "Large-scale mine clearance began in 2002, and returning families faced serious danger from mines.",
+          "sources": [
+            "S46",
+            "S47"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "The LTTE suspended its part in peace talks on 21 April 2003.",
+          "sources": [
+            "S45"
+          ],
+          "check": "single_source"
+        }
+      ],
+      "fictional_elements": "The village and the team. Clearance technique is not simulated. The player works with markers and people, not devices.",
+      "assets": [
+        "Overgrown field kit",
+        "Marker and tape props",
+        "Classroom",
+        "Morning ambience"
+      ],
+      "tests": [
+        "No device handling is shown or explained",
+        "The safety messages match real mine-risk education guidance",
+        "Colour cues also use shape"
+      ],
+      "coop": "Players run the lesson, the paths and the dispute separately.",
+      "status": "specified"
+    },
+    {
+      "id": "m23",
+      "number": 23,
+      "chapter": 4,
+      "title": "The Wave",
+      "date": "26 to 28 December 2004",
+      "location": "Fictional coastal town, Eastern Province",
+      "environment": "A shoreline without edges. Boats in trees, mud, a mosque and a temple still standing.",
+      "playable_lead": "ishara",
+      "cast": [
+        "ishara",
+        "nizam",
+        "thulasi",
+        "chaminda",
+        "ilango"
+      ],
+      "story_summary": "After the tsunami, soldiers, volunteers and people from LTTE areas lift the same roof beams. Dr. Ishara runs a clinic from a bus.",
+      "narrative_objective": "Offer the clearest view of what cooperation could have been.",
+      "civilian_perspective": "Everyone is a civilian for three days.",
+      "dialogue": [
+        {
+          "key": "m23.d01",
+          "speaker": "ishara",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m23.d02",
+          "speaker": "thulasi",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m23.d03",
+          "speaker": "ilango",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "The mission opens the morning after. The wave is never shown arriving.",
+        "Names are read aloud in three languages at dusk."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m23.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m23.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m23.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m23.o04"
+        }
+      ],
+      "completion": "The supplies are shared and the names have been read.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The tsunami of 26 December 2004 killed more than 30,000 people in Sri Lanka, with very heavy losses in the east.",
+          "sources": [
+            "S79",
+            "S49"
+          ],
+          "check": "single_source"
+        },
+        {
+          "classification": "disputed",
+          "text": "How much the army and LTTE cooperated locally. Accounts differ and need research.",
+          "sources": [],
+          "check": "needs_research"
+        },
+        {
+          "classification": "fact",
+          "text": "A joint relief structure was signed on 27 June 2005.",
+          "sources": [
+            "S48"
+          ],
+          "check": "single_source"
+        }
+      ],
+      "fictional_elements": "The town, the clinic and the cooperation shown.",
+      "assets": [
+        "Flood-damaged coastal kit",
+        "Clinic bus",
+        "Notice wall interface",
+        "Low sea ambience"
+      ],
+      "tests": [
+        "Bodies are never shown",
+        "Supply choices show their consequences plainly",
+        "Three-language name reading is in sync"
+      ],
+      "coop": "The strongest cooperative mission, with four jobs running in parallel.",
+      "status": "specified"
+    },
+    {
+      "id": "m24",
+      "number": 24,
+      "chapter": 4,
+      "title": "The Empty Ballot Box",
+      "date": "17 November 2005",
+      "location": "Fictional polling station near Jaffna",
+      "environment": "A school hall, a sealed box, twelve chairs, one voter.",
+      "playable_lead": "dilhani",
+      "cast": [
+        "dilhani",
+        "arul",
+        "yogarani",
+        "astrid",
+        "rajapaksa"
+      ],
+      "story_summary": "Dilhani guards the way to a polling station where almost nobody comes. Yogarani must decide whether to walk past the men watching the road.",
+      "narrative_objective": "Show a silence that shapes the future.",
+      "civilian_perspective": "People weigh a vote against a threat.",
+      "dialogue": [
+        {
+          "key": "m24.d01",
+          "speaker": "yogarani",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m24.d02",
+          "speaker": "astrid",
+          "spoken_language": "en",
+          "fictional": true
+        },
+        {
+          "key": "m24.d03",
+          "speaker": "dilhani",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "The clock, the box, the empty chairs.",
+        "Results on a radio in the south, described by the newsreader."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m24.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m24.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m24.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m24.o04"
+        }
+      ],
+      "completion": "The box is sealed and handed over. Yogarani's choice is her own.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "Mahinda Rajapaksa narrowly won the presidential election of 17 November 2005.",
+          "sources": [
+            "S51",
+            "S52"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "Turnout in Jaffna was around one per cent or lower amid an LTTE-enforced boycott.",
+          "sources": [
+            "S52"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "interpretation",
+          "text": "Whether the boycott decided the result is a common argument, not a proven fact.",
+          "sources": [
+            "S52"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "The station, the voter and the officials.",
+      "assets": [
+        "School hall kit",
+        "Period election props",
+        "Radio",
+        "Afternoon light set"
+      ],
+      "tests": [
+        "The game never pressures the player to make Yogarani vote",
+        "Rajapaksa has no invented line",
+        "Turnout text matches its source"
+      ],
+      "coop": "Players share station duties and the road walk.",
+      "status": "specified"
+    },
+    {
+      "id": "m25",
+      "number": 25,
+      "chapter": 4,
+      "title": "Fifteen School Bags",
+      "date": "April to June 2006",
+      "location": "Colombo and Anuradhapura hospital",
+      "environment": "A bright ward corridor. Outside, white flags along a road.",
+      "playable_lead": "ishara",
+      "cast": [
+        "ishara",
+        "nizam",
+        "tharindu",
+        "nadeesha",
+        "fonseka"
+      ],
+      "story_summary": "A bombing at Army Headquarters is followed weeks later by an attack on a village bus. Ishara works through the night, and Tharindu, whose mother lives nearby, collects the children's school bags.",
+      "narrative_objective": "Close the peace. Nobody in the ward calls it peace any more.",
+      "civilian_perspective": "Border villagers, many of them farmers, carry the cost.",
+      "dialogue": [
+        {
+          "key": "m25.d01",
+          "speaker": "tharindu",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m25.d02",
+          "speaker": "ishara",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m25.d03",
+          "speaker": "nadeesha",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Opening: a television in a canteen reports that the army commander has been wounded.",
+        "Fifteen school bags in a row on a bench."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m25.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m25.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m25.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m25.o04"
+        }
+      ],
+      "completion": "All bags are returned and Tharindu has heard his mother's voice.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The Army Commander, Sarath Fonseka, was seriously wounded by a suicide bomber at Army Headquarters on 25 April 2006. Around ten people died.",
+          "sources": [
+            "S53",
+            "S54"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "Mines hit a civilian bus at Kebithigollewa on 15 June 2006, killing more than sixty people including children.",
+          "sources": [
+            "S55",
+            "S56",
+            "S57"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "The number of children killed. One account seen so far gives fifteen, which the title uses. It must be confirmed before the title is final.",
+          "sources": [
+            "S57"
+          ],
+          "check": "needs_research"
+        },
+        {
+          "classification": "disputed",
+          "text": "The LTTE denied carrying out the bus attack. The government blamed it, and monitors and the United States are reported to have done the same.",
+          "sources": [
+            "S57"
+          ],
+          "check": "single_source"
+        }
+      ],
+      "fictional_elements": "The ward, the child and the bags. Neither attack is shown.",
+      "assets": [
+        "Hospital ward kit",
+        "School bag props",
+        "Canteen television",
+        "Soft ward audio"
+      ],
+      "tests": [
+        "Content warning and skip option work",
+        "No child is shown injured",
+        "The number of bags matches the archive note on its source"
+      ],
+      "coop": "Players look after separate families.",
+      "status": "specified"
+    }
+  ]
+}

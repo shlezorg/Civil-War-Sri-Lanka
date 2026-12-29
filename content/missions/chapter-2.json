@@ -1,0 +1,621 @@
+{
+  "schema": 1,
+  "chapter": 2,
+  "title": "Three Flags",
+  "years": "1987-1990",
+  "missions": [
+    {
+      "id": "m07",
+      "number": 7,
+      "chapter": 2,
+      "title": "The Accord",
+      "date": "29 July 1987",
+      "location": "Colombo",
+      "environment": "A capital under curfew: burning buses, shuttered shops, rain on hot tar.",
+      "playable_lead": "arul",
+      "cast": [
+        "arul",
+        "ruwan",
+        "kamala",
+        "sunil"
+      ],
+      "story_summary": "India and Sri Lanka sign an agreement while crowds protest outside. Arul and Ruwan escort hospital staff through the city, and Ruwan finds his brother Sunil among the protesters.",
+      "narrative_objective": "Show one agreement as hope, humiliation and threat at once.",
+      "civilian_perspective": "Nurses, a bus driver and a Tamil family who have just rebuilt their home all fear the night.",
+      "dialogue": [
+        {
+          "key": "m07.d01",
+          "speaker": "sunil",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m07.d02",
+          "speaker": "ruwan",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m07.d03",
+          "speaker": "kamala",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Radio announcement heard through six different doorways.",
+        "The brothers part on either side of a bus shelter."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m07.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m07.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m07.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m07.o04"
+        }
+      ],
+      "completion": "The staff reach the hospital and the conversation with Sunil is over.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The Indo-Sri Lanka Agreement was signed in Colombo on 29 July 1987.",
+          "sources": [
+            "S11",
+            "S12"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "The LTTE was not a signatory.",
+          "sources": [
+            "S11",
+            "S12"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "interpretation",
+          "text": "Whether the Accord was a fair settlement or an imposition is still argued.",
+          "sources": [
+            "S12"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "The escort, the brothers and the streets.",
+      "assets": [
+        "Colombo street kit, curfew variant",
+        "1980s hospital van",
+        "Rain effects",
+        "Protest crowd audio"
+      ],
+      "tests": [
+        "The crowd never becomes a target",
+        "Escort pathing recovers if the van is blocked",
+        "The agreement is summarised correctly in all three languages"
+      ],
+      "coop": "Players hold separate junctions and pass information by text chat.",
+      "status": "specified"
+    },
+    {
+      "id": "m08",
+      "number": 8,
+      "chapter": 2,
+      "title": "One Pistol on a Table",
+      "date": "August 1987",
+      "location": "Fictional airfield outskirts, Jaffna peninsula",
+      "environment": "White heat, flags, folding chairs, too many photographers.",
+      "playable_lead": "asela",
+      "cast": [
+        "asela",
+        "nimal",
+        "rathore",
+        "muthusamy",
+        "ilango",
+        "prabhakaran"
+      ],
+      "story_summary": "Asela's men are ordered to barracks as Indian troops take over. At a small ceremony weapons are handed in, far fewer than anyone expected.",
+      "narrative_objective": "Let the player watch a peace that nobody quite believes.",
+      "civilian_perspective": "Yogarani's neighbours bring garlands for the Indian soldiers and ask when the buses will run.",
+      "dialogue": [
+        {
+          "key": "m08.d01",
+          "speaker": "rathore",
+          "spoken_language": "en",
+          "fictional": true
+        },
+        {
+          "key": "m08.d02",
+          "speaker": "ilango",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m08.d03",
+          "speaker": "asela",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "A single weapon on a white tablecloth, seen between shoulders.",
+        "A distant loudspeaker carries a public speech. The newsreader summarises it."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m08.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m08.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m08.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m08.o04"
+        }
+      ],
+      "completion": "The inventory is signed and the section has returned to barracks.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The agreement required militants to surrender arms and Sri Lankan troops in the north and east to return to barracks.",
+          "sources": [
+            "S11"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "The date of the first token handover at Palaly. Sources seen so far do not agree on it.",
+          "sources": [
+            "S13",
+            "S14"
+          ],
+          "check": "needs_research"
+        },
+        {
+          "classification": "fact",
+          "text": "Velupillai Prabhakaran spoke publicly at Suthumalai in early August 1987. Sources give 4 or 5 August.",
+          "sources": [
+            "S13",
+            "S78"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "The ceremony shown is a composite and is labelled so in the archive.",
+      "assets": [
+        "Airfield edge kit",
+        "IPKF uniforms after research",
+        "Ceremony props",
+        "Loudspeaker audio treatment"
+      ],
+      "tests": [
+        "Prabhakaran has no invented line",
+        "The archive card states that the ceremony is a composite",
+        "The inventory interface works in three scripts"
+      ],
+      "coop": "Players share inventory, map and villager conversations.",
+      "status": "specified"
+    },
+    {
+      "id": "m09",
+      "number": 9,
+      "chapter": 2,
+      "title": "Behind the Gate",
+      "date": "October 1987",
+      "location": "Fictional barracks, Jaffna peninsula",
+      "environment": "A closed compound in monsoon rain. The war is audible and out of reach.",
+      "playable_lead": "nizam",
+      "cast": [
+        "nizam",
+        "nimal",
+        "dr_sivapalan",
+        "muthusamy",
+        "father_jerome"
+      ],
+      "story_summary": "The peacekeepers and the LTTE are now fighting. Confined to barracks, Nizam hears a hospital's calls for help on the radio and tries to get medicine through the gate.",
+      "narrative_objective": "Explore the guilt of the bystander.",
+      "civilian_perspective": "Dr. Sivapalan keeps a ward running with no power. His patients are the centre of the mission.",
+      "dialogue": [
+        {
+          "key": "m09.d01",
+          "speaker": "dr_sivapalan",
+          "spoken_language": "en",
+          "fictional": true
+        },
+        {
+          "key": "m09.d02",
+          "speaker": "nizam",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m09.d03",
+          "speaker": "muthusamy",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Candles along a hospital corridor, heard only through the radio.",
+        "At dawn Father Jerome comes to the gate with a list."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m09.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m09.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m09.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m09.o04"
+        }
+      ],
+      "completion": "The supplies leave and the list has been copied.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "Fighting between the Indian Peace Keeping Force and the LTTE began in October 1987.",
+          "sources": [
+            "S01",
+            "S12"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "Civilians, including staff and patients, were killed at Jaffna hospital around 21 to 22 October 1987. Survivors blame Indian troops, who denied it and said they were fired on.",
+          "sources": [
+            "S15",
+            "S16"
+          ],
+          "check": "corroborated"
+        }
+      ],
+      "fictional_elements": "The barracks, Dr. Sivapalan's ward and the supply run. The real hospital event is never recreated.",
+      "assets": [
+        "Barracks interior",
+        "Monsoon effects",
+        "Medical stores",
+        "Radio voice treatment"
+      ],
+      "tests": [
+        "The hospital killings appear only as an archive entry labelled disputed",
+        "Both accounts appear at equal length",
+        "Audio-only scenes have complete captions"
+      ],
+      "coop": "One player takes the radio while others pack and argue for permission.",
+      "status": "specified"
+    },
+    {
+      "id": "m10",
+      "number": 10,
+      "chapter": 2,
+      "title": "The Other Fire",
+      "date": "August 1989",
+      "location": "Villages near Kurunegala and Galle",
+      "environment": "Green southern country with empty roads, posters on walls, and lamps ordered out.",
+      "playable_lead": "ruwan",
+      "cast": [
+        "ruwan",
+        "nimal",
+        "malini",
+        "sunil",
+        "seelawathi"
+      ],
+      "story_summary": "The violence is now in the south. An insurrection threatens soldiers' families, and state forces and unofficial squads answer with killings. Ruwan goes home to look for Sunil, who has vanished.",
+      "narrative_objective": "Show that disappearance crosses every ethnic line.",
+      "civilian_perspective": "Malini hides her baby from one side and her neighbour's son from the other.",
+      "dialogue": [
+        {
+          "key": "m10.d01",
+          "speaker": "malini",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m10.d02",
+          "speaker": "ruwan",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m10.d03",
+          "speaker": "nimal",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Malini turns down the lamp as footsteps pass.",
+        "A bicycle lies beside the road with one wheel still turning."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m10.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m10.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m10.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m10.o04"
+        }
+      ],
+      "completion": "Sunil's name is on a complaint form. He is not found.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "A JVP insurrection and its suppression caused very large loss of life in the south between 1987 and 1990.",
+          "sources": [
+            "S17",
+            "S18"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "The number killed or disappeared. Estimates range from thousands to around sixty thousand.",
+          "sources": [
+            "S17",
+            "S18"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "A UN working group recorded thousands of reported disappearances for 1989 alone.",
+          "sources": [
+            "S18"
+          ],
+          "check": "single_source"
+        }
+      ],
+      "fictional_elements": "Sunil, the jeep and the village.",
+      "assets": [
+        "Southern village kit",
+        "Lamp-out lighting",
+        "Letter and complaint form props",
+        "Bicycle prop"
+      ],
+      "tests": [
+        "Testimony comparison is logged correctly",
+        "Violence stays off screen",
+        "The Mission 5 letter choice changes one line here"
+      ],
+      "coop": "Players question different villagers and compare notes in text chat.",
+      "status": "specified"
+    },
+    {
+      "id": "m11",
+      "number": 11,
+      "chapter": 2,
+      "title": "Last Ship from Trincomalee",
+      "date": "24 March 1990",
+      "location": "Harbour, Trincomalee",
+      "environment": "A deep blue harbour, grey ships, a band playing for a small crowd.",
+      "playable_lead": "nimal",
+      "cast": [
+        "nimal",
+        "asela",
+        "muthusamy",
+        "rathore",
+        "yogarani"
+      ],
+      "story_summary": "The last Indian troops leave. Muthusamy hands Nimal a bundle of letters he was never able to deliver, and three flags fly over one harbour for an hour.",
+      "narrative_objective": "Count what an intervention leaves behind.",
+      "civilian_perspective": "Yogarani has come to ask an Indian officer about a missing colleague before the ship sails.",
+      "dialogue": [
+        {
+          "key": "m11.d01",
+          "speaker": "muthusamy",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m11.d02",
+          "speaker": "rathore",
+          "spoken_language": "en",
+          "fictional": true
+        },
+        {
+          "key": "m11.d03",
+          "speaker": "yogarani",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Three flags on one quay.",
+        "The wake closes behind the last ship."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m11.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m11.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m11.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m11.o04"
+        }
+      ],
+      "completion": "The ship has sailed and one letter has been delivered.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The last IPKF contingent left on 24 March 1990.",
+          "sources": [
+            "S01",
+            "S12"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "India ordered the withdrawal after a change of government in December 1989.",
+          "sources": [
+            "S12"
+          ],
+          "check": "single_source"
+        }
+      ],
+      "fictional_elements": "The letters and every conversation.",
+      "assets": [
+        "Harbour quay kit",
+        "Transport ship",
+        "Period flags",
+        "Brass band recording made for the game"
+      ],
+      "tests": [
+        "Flags are period-accurate and respectfully shown",
+        "The delivery choice is saved for the archive",
+        "The mission runs at target frame rate with the ship in view"
+      ],
+      "coop": "Players carry stretchers in pairs and deliver different letters.",
+      "status": "specified"
+    },
+    {
+      "id": "m12",
+      "number": 12,
+      "chapter": 2,
+      "title": "June",
+      "date": "June 1990",
+      "location": "Fictional town, Eastern Province",
+      "environment": "A lagoon town with its police post standing open and empty.",
+      "playable_lead": "asela",
+      "cast": [
+        "asela",
+        "nimal",
+        "arul",
+        "nizam",
+        "father_jerome"
+      ],
+      "story_summary": "Peace talks collapse. Asela's convoy reaches a town where the police have been taken away. In the days that follow Tamil civilians are attacked too, and Asela must decide what to put in his report.",
+      "narrative_objective": "Refuse to let one atrocity excuse another.",
+      "civilian_perspective": "Police wives wait on one side of the road. Tamil families hide in a church on the other.",
+      "dialogue": [
+        {
+          "key": "m12.d01",
+          "speaker": "father_jerome",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m12.d02",
+          "speaker": "asela",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m12.d03",
+          "speaker": "arul",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "A row of police caps on hooks.",
+        "Asela's pen stops, then goes on."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m12.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m12.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m12.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m12.o04"
+        }
+      ],
+      "completion": "The report is filed. An incomplete one can be filed, and later chapters remember it.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The LTTE killed several hundred police officers who had surrendered in the Eastern Province in June 1990.",
+          "sources": [
+            "S19",
+            "S20"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "The number killed. Figures range from about 600 to 774.",
+          "sources": [
+            "S19",
+            "S20"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "Tamil civilians were killed at Kalmunai in the same month, attributed to the army and home guards. Estimates are 160 to 250.",
+          "sources": [
+            "S21"
+          ],
+          "check": "single_source"
+        }
+      ],
+      "fictional_elements": "The town, the report and all witnesses.",
+      "assets": [
+        "Lagoon town kit",
+        "Police post interior",
+        "Church interior reuse",
+        "Report interface"
+      ],
+      "tests": [
+        "Both report versions load correctly in Missions 18 and 19",
+        "No killing is shown",
+        "The archive entry cites sources for both events"
+      ],
+      "coop": "Players take different statements. The report is decided by vote, and the host breaks ties.",
+      "status": "specified"
+    }
+  ]
+}

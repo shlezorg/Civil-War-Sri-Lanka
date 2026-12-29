@@ -1,0 +1,608 @@
+{
+  "schema": 1,
+  "chapter": 1,
+  "title": "The Beginning",
+  "years": "1983-1987",
+  "missions": [
+    {
+      "id": "m01",
+      "number": 1,
+      "chapter": 1,
+      "title": "Thirteen Names",
+      "date": "24 July 1983",
+      "location": "Fictional army camp, Jaffna peninsula",
+      "environment": "Small camp before dawn: tin roofs, a radio hut, palmyra palms, one weak generator.",
+      "playable_lead": "nimal",
+      "cast": [
+        "nimal",
+        "asela",
+        "ruwan"
+      ],
+      "story_summary": "Nimal, three weeks out of training, is on night duty when a patrol does not come back. By morning he is copying thirteen names into a ledger while anger spreads through the barracks.",
+      "narrative_objective": "Show grief at the moment before it becomes revenge.",
+      "civilian_perspective": "From the gate Nimal sees the nearby village shut its doors, afraid of the soldiers he eats with.",
+      "dialogue": [
+        {
+          "key": "m01.d01",
+          "speaker": "asela",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m01.d02",
+          "speaker": "ruwan",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m01.d03",
+          "speaker": "nimal",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Opening: the lamp in the radio hut, a call sign repeated with no answer.",
+        "Closing: the ledger closes and the village lights go out one by one."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m01.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m01.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m01.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m01.o04"
+        }
+      ],
+      "completion": "All four objectives are done and the gate conversation has ended.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "Thirteen soldiers were killed in an LTTE ambush at Thirunelveli, near Jaffna, late on 23 July 1983.",
+          "sources": [
+            "S02",
+            "S04"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "Civilians were killed by soldiers in Thirunelveli after the ambush.",
+          "sources": [
+            "S05"
+          ],
+          "check": "single_source"
+        },
+        {
+          "classification": "interpretation",
+          "text": "The ambush is widely described as the trigger for the July violence. Many accounts also stress earlier causes and organisation.",
+          "sources": [
+            "S01",
+            "S04"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "The camp, the ledger and every speaking character. The ambush is neither shown nor playable, and no real casualty is named.",
+      "assets": [
+        "Army camp kit",
+        "Radio hut interior",
+        "Ledger prop",
+        "Night palmyra skybox",
+        "Generator and radio audio"
+      ],
+      "tests": [
+        "Tutorial works on keyboard and on gamepad",
+        "Ledger text fits in Sinhala, Tamil and English",
+        "No real casualty name appears anywhere"
+      ],
+      "coop": "Players two to ten join as section members. Each collects boxes, and the gate scene waits for everyone.",
+      "status": "specified"
+    },
+    {
+      "id": "m02",
+      "number": 2,
+      "chapter": 1,
+      "title": "Black July",
+      "date": "25 July 1983",
+      "location": "Wellawatte, Colombo",
+      "environment": "A dense street of shops and homes under smoke, with the railway line and the sea behind it.",
+      "playable_lead": "arul",
+      "cast": [
+        "arul",
+        "kamala",
+        "gunapala"
+      ],
+      "story_summary": "On leave, Arul reaches his mother's street as mobs move through it with lists of addresses. In a uniform that should mean safety, he helps neighbours hide families and walk them to a school being used as a shelter.",
+      "narrative_objective": "Make the player feel the state failing its own citizens.",
+      "civilian_perspective": "Tamil families lose homes in an hour. Some Sinhalese neighbours attack them, and others hide them.",
+      "dialogue": [
+        {
+          "key": "m02.d01",
+          "speaker": "kamala",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m02.d02",
+          "speaker": "gunapala",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m02.d03",
+          "speaker": "arul",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Kamala locks a door that will not exist by evening.",
+        "Dawn at the school: hundreds of people and a single tap."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m02.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m02.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m02.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m02.o04"
+        }
+      ],
+      "completion": "At least one family reaches the school. The ending notes who is still missing.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "Anti-Tamil violence spread through Colombo and other areas in the days after 23 July 1983.",
+          "sources": [
+            "S02",
+            "S04"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "The number killed. Reported estimates run from about 300 to more than 5,000.",
+          "sources": [
+            "S02",
+            "S04"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "How far the violence was organised, and why security forces often failed to stop it.",
+          "sources": [
+            "S04"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "All families, the street layout and the shelter school.",
+      "assets": [
+        "Colombo street kit",
+        "School shelter interior",
+        "Crowd audio without words",
+        "Smoke effects",
+        "Household props"
+      ],
+      "tests": [
+        "No slur is audible or subtitled",
+        "The player cannot attack anyone",
+        "Every path can be finished without the timer when timing assist is on"
+      ],
+      "coop": "Each player guides a family. The shelter register is shared.",
+      "status": "specified"
+    },
+    {
+      "id": "m03",
+      "number": 3,
+      "chapter": 1,
+      "title": "Half a Word",
+      "date": "November 1984",
+      "location": "Fictional road checkpoint, Northern Province",
+      "environment": "A barrier on a causeway road at midday: heat, buses, bicycles, one thin strip of shade.",
+      "playable_lead": "arul",
+      "cast": [
+        "arul",
+        "nimal",
+        "yogarani",
+        "kugan"
+      ],
+      "story_summary": "Nimal's checkpoint has rules but no shared language. Arul arrives as interpreter, and a schoolteacher named Yogarani explains what it costs to queue for three hours each day.",
+      "narrative_objective": "Show how ordinary procedure humiliates people.",
+      "civilian_perspective": "The scene belongs to the queue: a patient, a bride, a boy late for an exam.",
+      "dialogue": [
+        {
+          "key": "m03.d01",
+          "speaker": "yogarani",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m03.d02",
+          "speaker": "arul",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m03.d03",
+          "speaker": "nimal",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "The queue seen from Yogarani's place in it.",
+        "The barrier lifts and the bus drives on without looking back."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m03.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m03.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m03.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m03.o04"
+        }
+      ],
+      "completion": "The queue is cleared and Nimal has spoken to Yogarani in Tamil.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "Armed conflict between the state and Tamil militant groups grew through 1984.",
+          "sources": [
+            "S01"
+          ],
+          "check": "single_source"
+        },
+        {
+          "classification": "interpretation",
+          "text": "Checkpoint experience is drawn as a composite. It needs oral-history sources before final writing.",
+          "sources": [],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "The checkpoint and everyone at it.",
+      "assets": [
+        "Checkpoint and barrier kit",
+        "1980s bus and bicycles",
+        "Schoolbook props",
+        "Midday road audio"
+      ],
+      "tests": [
+        "Interpreter choices show the right subtitles in all three languages",
+        "A wrong translation can be repaired",
+        "The mission can be finished without reading Tamil script"
+      ],
+      "coop": "One player interprets while the others manage the queue.",
+      "status": "specified"
+    },
+    {
+      "id": "m04",
+      "number": 4,
+      "chapter": 1,
+      "title": "The Quiet Weeks",
+      "date": "June to August 1985",
+      "location": "Anuradhapura and a fictional northern camp",
+      "environment": "A sacred city in mourning, then a camp where nobody fires for the first time in months.",
+      "playable_lead": "asela",
+      "cast": [
+        "asela",
+        "nimal",
+        "nizam",
+        "seelawathi"
+      ],
+      "story_summary": "After the killings at Anuradhapura, Asela's section helps families at the hospital. Weeks later a ceasefire allows talks in Bhutan, and the soldiers learn how strange silence feels.",
+      "narrative_objective": "Set the loss of civilians beside the first hope of a settlement.",
+      "civilian_perspective": "Pilgrims' families wait for lists at the hospital. A Tamil shopkeeper nearby is frightened of blame.",
+      "dialogue": [
+        {
+          "key": "m04.d01",
+          "speaker": "asela",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m04.d02",
+          "speaker": "seelawathi",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m04.d03",
+          "speaker": "nizam",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Oil lamps at the hospital gate.",
+        "A radio on an ammunition box announces the talks."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m04.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m04.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m04.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m04.o04"
+        }
+      ],
+      "completion": "The radio broadcast has been heard by the whole section.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "LTTE gunmen killed about 146 civilians at Anuradhapura on 14 May 1985.",
+          "sources": [
+            "S06"
+          ],
+          "check": "single_source"
+        },
+        {
+          "classification": "disputed",
+          "text": "The LTTE said the attack answered army killings of civilians at Valvettiturai days earlier.",
+          "sources": [
+            "S06"
+          ],
+          "check": "single_source"
+        },
+        {
+          "classification": "fact",
+          "text": "A ceasefire on 18 June 1985 preceded talks at Thimphu, Bhutan, in July and August.",
+          "sources": [
+            "S07",
+            "S08"
+          ],
+          "check": "corroborated"
+        }
+      ],
+      "fictional_elements": "The section's part in the hospital, and the shopkeeper.",
+      "assets": [
+        "Provincial hospital kit",
+        "Oil lamp props",
+        "Camp evening lighting",
+        "Frog and insect ambience"
+      ],
+      "tests": [
+        "The attack itself is never shown",
+        "Casualty text matches the source register",
+        "The radio puzzle has a skip option"
+      ],
+      "coop": "Players split between hospital and escort, then gather for the meal.",
+      "status": "specified"
+    },
+    {
+      "id": "m05",
+      "number": 5,
+      "chapter": 1,
+      "title": "Letters Through the Wire",
+      "date": "1986",
+      "location": "Fictional isolated camp, Jaffna peninsula",
+      "environment": "A camp supplied only by air. Sandbags, a dry well, a mail sack that arrives torn.",
+      "playable_lead": "ruwan",
+      "cast": [
+        "ruwan",
+        "nimal",
+        "yogarani",
+        "kugan",
+        "father_jerome"
+      ],
+      "story_summary": "The camp is cut off and so is the town around it. Ruwan runs the radio and the mail, and through Father Jerome a small exchange of medicine and letters begins across the wire.",
+      "narrative_objective": "Two besieged communities discover the same shortages.",
+      "civilian_perspective": "Yogarani's school is short of paper, food and boys. Kugan, twelve, asks why the soldiers do not go home.",
+      "dialogue": [
+        {
+          "key": "m05.d01",
+          "speaker": "ruwan",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m05.d02",
+          "speaker": "kugan",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m05.d03",
+          "speaker": "father_jerome",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Letters read in voice-over as the wire casts its shadow.",
+        "Kugan throws a cricket ball back over the fence."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m05.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m05.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m05.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m05.o04"
+        }
+      ],
+      "completion": "The insulin has crossed and the letter is written.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "Security forces in the Jaffna peninsula were largely confined to camps by the mid-1980s.",
+          "sources": [
+            "S01"
+          ],
+          "check": "needs_research"
+        },
+        {
+          "classification": "interpretation",
+          "text": "Informal exchanges are imagined. Evidence from memoirs or interviews should be sought before release.",
+          "sources": [],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "The camp, the exchange and the letters.",
+      "assets": [
+        "Isolated camp variant",
+        "Letter interface",
+        "Cricket ball prop",
+        "Transport aircraft audio"
+      ],
+      "tests": [
+        "Letters fit the panel in all three scripts",
+        "The matching puzzle can be done with a gamepad",
+        "The choice of reply is saved and returns in Mission 10"
+      ],
+      "coop": "Players share the night roster and assemble letters together.",
+      "status": "specified"
+    },
+    {
+      "id": "m06",
+      "number": 6,
+      "chapter": 1,
+      "title": "The Sky Over Vadamarachchi",
+      "date": "26 May to 4 June 1987",
+      "location": "Fictional village, Vadamarachchi region",
+      "environment": "Red soil, limestone walls, a church full of families, distant thunder that is not weather.",
+      "playable_lead": "nimal",
+      "cast": [
+        "nimal",
+        "asela",
+        "father_jerome",
+        "yogarani"
+      ],
+      "story_summary": "During a large army operation, Nimal's section is told to keep a road open. They find a church crowded with civilians and spend two days moving water and wounded people. Then Indian aircraft pass overhead.",
+      "narrative_objective": "Close the chapter as the war becomes international.",
+      "civilian_perspective": "The mission is played almost entirely among sheltering families.",
+      "dialogue": [
+        {
+          "key": "m06.d01",
+          "speaker": "father_jerome",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m06.d02",
+          "speaker": "asela",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m06.d03",
+          "speaker": "nimal",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "Light through broken roof tiles, children counting seconds between explosions.",
+        "Everyone looks up. The section and the villagers share one shadow."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m06.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m06.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m06.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m06.o04"
+        }
+      ],
+      "completion": "The church is marked, the wounded are treated and the aircraft have passed.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The Vadamarachchi operation ran from 26 May 1987 into early June.",
+          "sources": [
+            "S01",
+            "S09"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "Indian aircraft dropped relief supplies over the Jaffna peninsula on 4 June 1987.",
+          "sources": [
+            "S10",
+            "S12"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "The number of civilians killed and the conduct of the operation.",
+          "sources": [
+            "S09"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "The village, the church and the section's task. The operation is background and its tactics are not depicted.",
+      "assets": [
+        "Village and church kit",
+        "Limestone wall set",
+        "Parachute supplies seen far away",
+        "Distant thunder mix"
+      ],
+      "tests": [
+        "No tactical information about the operation is given",
+        "Audio warnings have visual equivalents",
+        "The mission can be finished if one wounded person dies, and the ending reflects it"
+      ],
+      "coop": "Water, stretcher and radio roles need cooperation. Stretchers take two players or one with a helper.",
+      "status": "specified"
+    }
+  ]
+}

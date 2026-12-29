@@ -1,0 +1,1011 @@
+{
+  "schema": 1,
+  "language": "si",
+  "name": "සිංහල",
+  "entries": {
+    "ui.menu.new_game": {
+      "text": "නව ක්‍රීඩාව",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.menu.continue": {
+      "text": "දිගටම",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.menu.settings": {
+      "text": "සැකසුම්",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.menu.quit": {
+      "text": "ඉවත් වන්න",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.menu.archive": {
+      "text": "ඓතිහාසික ලේඛනාගාරය",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.lang.name": {
+      "text": "සිංහල",
+      "status": "machine_draft_unreviewed"
+    },
+    "m01.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m02.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m02.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m02.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m02.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m02.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m02.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m02.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m02.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m03.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m03.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m03.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m03.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m03.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m03.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m03.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m03.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m04.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m04.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m04.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m04.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m04.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m04.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m04.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m04.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m05.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m05.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m05.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m05.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m05.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m05.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m05.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m05.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m06.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m06.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m06.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m06.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m06.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m06.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m06.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m06.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m07.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m07.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m07.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m07.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m07.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m07.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m07.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m07.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m08.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m08.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m08.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m08.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m08.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m08.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m08.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m08.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m09.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m09.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m09.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m09.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m09.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m09.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m09.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m09.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m10.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m10.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m10.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m10.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m10.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m10.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m10.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m10.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m11.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m11.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m11.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m11.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m11.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m11.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m11.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m11.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m12.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m12.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m12.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m12.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m12.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m12.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m12.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m12.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m13.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m13.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m13.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m13.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m13.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m13.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m13.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m13.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m14.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m14.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m14.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m14.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m14.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m14.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m14.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m14.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m15.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m15.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m15.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m15.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m15.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m15.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m15.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m15.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m16.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m16.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m16.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m16.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m16.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m16.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m16.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m16.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m17.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m17.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m17.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m17.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m17.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m17.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m17.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m17.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m18.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m18.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m18.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m18.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m18.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m18.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m18.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m18.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m19.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m19.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m19.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m19.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m19.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m19.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m19.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m19.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m20.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m20.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m20.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m20.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m20.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m20.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m20.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m20.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m21.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m21.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m21.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m21.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m21.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m21.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m21.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m21.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m22.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m22.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m22.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m22.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m22.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m22.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m22.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m22.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m23.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m23.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m23.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m23.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m23.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m23.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m23.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m23.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m24.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m24.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m24.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m24.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m24.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m24.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m24.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m24.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m25.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m25.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m25.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m25.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m25.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m25.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m25.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m25.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m26.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m26.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m26.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m26.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m26.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m26.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m26.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m26.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m27.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m27.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m27.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m27.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m27.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m27.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m27.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m27.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m28.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m28.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m28.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m28.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m28.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m28.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m28.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m28.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m29.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m29.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m29.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m29.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m29.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m29.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m29.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m29.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m30.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m30.d01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m30.d02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m30.d03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m30.o01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m30.o02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m30.o03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m30.o04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "chapter.1.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "chapter.2.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "chapter.3.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "chapter.4.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "chapter.5.title": {
+      "text": "",
+      "status": "untranslated"
+    }
+  }
+}

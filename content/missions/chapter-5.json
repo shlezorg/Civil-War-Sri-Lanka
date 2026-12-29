@@ -1,0 +1,572 @@
+{
+  "schema": 1,
+  "chapter": 5,
+  "title": "The Last Chapter",
+  "years": "2006-2009",
+  "missions": [
+    {
+      "id": "m26",
+      "number": 26,
+      "chapter": 5,
+      "title": "Water",
+      "date": "July to August 2006",
+      "location": "Fictional village and relief camp near Trincomalee",
+      "environment": "Dry canals, cracked paddy, a school full of families from the other side of the bay.",
+      "playable_lead": "tharindu",
+      "cast": [
+        "tharindu",
+        "nizam",
+        "rahima",
+        "nadeesha",
+        "astrid"
+      ],
+      "story_summary": "A closed sluice leaves farmers without water and open war resumes. Tharindu and Nizam run a relief camp for families fleeing Muttur while news arrives of aid workers killed there.",
+      "narrative_objective": "Follow the return of war through the most ordinary need.",
+      "civilian_perspective": "Muslim, Tamil and Sinhalese families share one tank and argue over it.",
+      "dialogue": [
+        {
+          "key": "m26.d01",
+          "speaker": "rahima",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m26.d02",
+          "speaker": "astrid",
+          "spoken_language": "en",
+          "fictional": true
+        },
+        {
+          "key": "m26.d03",
+          "speaker": "nizam",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "A dry canal, then a child listening for water.",
+        "Seventeen lamps, with no commentary."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m26.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m26.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m26.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m26.o04"
+        }
+      ],
+      "completion": "The rota is agreed and the report has left the camp.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The LTTE closed the Mavil Aru sluice in July 2006, affecting about 15,000 families. Sources give 20, 21 or 26 July.",
+          "sources": [
+            "S58",
+            "S59"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "Seventeen local staff of Action Contre la Faim were killed in Muttur in early August 2006.",
+          "sources": [
+            "S60",
+            "S61"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "Responsibility for those killings. Ceasefire monitors blamed the security forces, and the government rejected the finding. Nobody has been convicted.",
+          "sources": [
+            "S60",
+            "S61"
+          ],
+          "check": "corroborated"
+        }
+      ],
+      "fictional_elements": "The camp and all characters in it.",
+      "assets": [
+        "Dry paddy and canal kit",
+        "Relief camp kit",
+        "Pump prop",
+        "Water audio"
+      ],
+      "tests": [
+        "Both positions on the killings appear in the archive",
+        "The rota puzzle has several fair solutions",
+        "The seventeen lamps scene is not skippable by accident"
+      ],
+      "coop": "The rota needs agreement between players, who each speak for a group of families.",
+      "status": "specified"
+    },
+    {
+      "id": "m27",
+      "number": 27,
+      "chapter": 5,
+      "title": "Going Home, They Said",
+      "date": "July to September 2007",
+      "location": "Fictional village, Batticaloa district",
+      "environment": "Roofless houses, tall grass, buses unloading people and tarpaulins.",
+      "playable_lead": "kasun",
+      "cast": [
+        "kasun",
+        "arul",
+        "thulasi",
+        "ishara"
+      ],
+      "story_summary": "The government declares the east cleared. Kasun, nineteen, escorts families home and discovers that 'home' is a well, two walls and a lot of questions.",
+      "narrative_objective": "Test the word 'liberated' against a place.",
+      "civilian_perspective": "Families want their sons, their land deeds and a roof, in that order.",
+      "dialogue": [
+        {
+          "key": "m27.d01",
+          "speaker": "kasun",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m27.d02",
+          "speaker": "arul",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m27.d03",
+          "speaker": "thulasi",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "A victory parade on a phone screen, a silent village around it.",
+        "Kasun repaints the banner by hand."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m27.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m27.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m27.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m27.o04"
+        }
+      ],
+      "completion": "Every family has shelter for the night and the banner has three languages.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The military announced the capture of Thoppigala, the LTTE's last eastern base, on 11 July 2007.",
+          "sources": [
+            "S62"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "Large numbers of people were displaced in Batticaloa district in 2007.",
+          "sources": [
+            "S63"
+          ],
+          "check": "needs_research"
+        },
+        {
+          "classification": "disputed",
+          "text": "Whether all returns were voluntary. Aid groups raised concerns.",
+          "sources": [
+            "S63"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "The village and the banner.",
+      "assets": [
+        "Overgrown village kit",
+        "Tarpaulin shelters",
+        "Banner in three scripts",
+        "Dry-season ambience"
+      ],
+      "tests": [
+        "Banner Tamil is professionally proofread",
+        "House checks work with colour-blind settings",
+        "Family choices are saved for Mission 30"
+      ],
+      "coop": "Players take different families and houses.",
+      "status": "specified"
+    },
+    {
+      "id": "m28",
+      "number": 28,
+      "chapter": 5,
+      "title": "The Last Convoy",
+      "date": "September 2008 to January 2009",
+      "location": "Omanthai crossing and a fictional Vanni road",
+      "environment": "A road narrowing to one lane, white vehicles leaving, rain.",
+      "playable_lead": "chaminda",
+      "cast": [
+        "chaminda",
+        "dilhani",
+        "kasun",
+        "thulasi",
+        "father_jerome"
+      ],
+      "story_summary": "Aid agencies are told to leave the Vanni. Chaminda drives a food convoy in as they drive out. Thulasi stays behind with Father Jerome and her mother.",
+      "narrative_objective": "Mark the moment the witnesses go.",
+      "civilian_perspective": "People beg the convoy to stay. Their reasons are the dialogue.",
+      "dialogue": [
+        {
+          "key": "m28.d01",
+          "speaker": "thulasi",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m28.d02",
+          "speaker": "chaminda",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m28.d03",
+          "speaker": "father_jerome",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "White vehicles pass in the opposite direction, one after another.",
+        "A town falls on the news. In the lorry, nobody turns up the volume."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m28.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m28.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m28.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m28.o04"
+        }
+      ],
+      "completion": "The food is delivered and the letters are out.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The government withdrew from the ceasefire agreement with effect from 16 January 2008.",
+          "sources": [
+            "S64",
+            "S65"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "The United Nations and most agencies left the LTTE-held Vanni in September 2008.",
+          "sources": [
+            "S71"
+          ],
+          "check": "needs_research"
+        },
+        {
+          "classification": "fact",
+          "text": "The army entered Kilinochchi on 2 January 2009.",
+          "sources": [
+            "S02",
+            "S66"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "How much food was needed and how much was sent.",
+          "sources": [
+            "S67",
+            "S68"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "The convoy, its cargo and the people it meets.",
+      "assets": [
+        "Omanthai crossing kit",
+        "Convoy vehicles",
+        "Vanni road in rain",
+        "Letter bundle"
+      ],
+      "tests": [
+        "Convoy pathing recovers from stops",
+        "The letter count carries into Mission 29",
+        "The UN withdrawal text is checked against the Internal Review Panel report"
+      ],
+      "coop": "Each player drives or escorts one vehicle.",
+      "status": "specified"
+    },
+    {
+      "id": "m29",
+      "number": 29,
+      "chapter": 5,
+      "title": "No Fire Zone",
+      "date": "April to May 2009",
+      "location": "Fictional army reception point and field hospital",
+      "environment": "A lagoon shore at first light. Thousands of people wading, a line of tents that is too short.",
+      "playable_lead": "ishara",
+      "cast": [
+        "ishara",
+        "kasun",
+        "dilhani",
+        "arul",
+        "yogarani",
+        "thulasi"
+      ],
+      "story_summary": "Civilians trapped between the armies come across the lagoon. Ishara's hospital is overwhelmed, Kasun carries strangers out of the water, and Dilhani keeps a log that does not agree with the news.",
+      "narrative_objective": "Look directly at the human cost without spectacle.",
+      "civilian_perspective": "This is the civilians' mission. Yogarani and Thulasi are in the water.",
+      "dialogue": [
+        {
+          "key": "m29.d01",
+          "speaker": "yogarani",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m29.d02",
+          "speaker": "kasun",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m29.d03",
+          "speaker": "dilhani",
+          "spoken_language": "si",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "No music. Water, breathing, names.",
+        "Nimal, watching television at home, stands up and leaves the room."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m29.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m29.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m29.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m29.o04"
+        }
+      ],
+      "completion": "Yogarani has been found. The log is safe, or has been handed over, and Mission 30 reflects which.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "Very large numbers of civilians were trapped in shrinking areas the government had declared No Fire Zones.",
+          "sources": [
+            "S67",
+            "S68"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "Civilian deaths. The UN panel wrote that credible sources pointed to as many as 40,000 while noting there was no authoritative figure. The government and others dispute this.",
+          "sources": [
+            "S68",
+            "S69"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "Shelling of the zones and of hospitals. UN investigators attributed much of it to government forces. The government's commission (LLRC) found civilians were not deliberately targeted.",
+          "sources": [
+            "S67",
+            "S68",
+            "S69",
+            "S70"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "UN investigators found that the LTTE stopped civilians from leaving and used them for protection.",
+          "sources": [
+            "S67",
+            "S68"
+          ],
+          "check": "corroborated"
+        }
+      ],
+      "fictional_elements": "The reception point, the hospital and all characters.",
+      "assets": [
+        "Lagoon shore kit",
+        "Tent hospital",
+        "Large crowd system",
+        "Breath and water audio, no score"
+      ],
+      "tests": [
+        "Reviewed by survivors or their representatives before release",
+        "No gore, no dying child on screen, content warning works",
+        "Archive shows the UN and LLRC findings side by side"
+      ],
+      "coop": "Up to ten players carry, sort, search and record. No score is shown.",
+      "status": "specified"
+    },
+    {
+      "id": "m30",
+      "number": 30,
+      "chapter": 5,
+      "title": "Echoes",
+      "date": "May 2009 and after",
+      "location": "Nimal's village, Menik Farm and Jaffna",
+      "environment": "Fireworks over a paddy village, then a camp fence, then an ordinary classroom.",
+      "playable_lead": "nimal",
+      "cast": [
+        "nimal",
+        "kasun",
+        "yogarani",
+        "arul",
+        "samanthi",
+        "malini",
+        "dilhani",
+        "rajapaksa",
+        "fonseka",
+        "prabhakaran"
+      ],
+      "story_summary": "The war ends on television. Nimal does not celebrate. He goes to the camp at Menik Farm to find Yogarani, and later they sit in her classroom with a ledger of names from all sides.",
+      "narrative_objective": "End on memory shared, not victory declared.",
+      "civilian_perspective": "Hundreds of thousands are behind a fence as the fireworks go up.",
+      "dialogue": [
+        {
+          "key": "m30.d01",
+          "speaker": "malini",
+          "spoken_language": "si",
+          "fictional": true
+        },
+        {
+          "key": "m30.d02",
+          "speaker": "yogarani",
+          "spoken_language": "ta",
+          "fictional": true
+        },
+        {
+          "key": "m30.d03",
+          "speaker": "nimal",
+          "spoken_language": "ta",
+          "fictional": true
+        }
+      ],
+      "cinematics": [
+        "News of the final days is given by the newsreader over ordinary faces.",
+        "The ledger from Mission 1, now holding every name the player recorded.",
+        "Credits, sources, then the dedication to living veterans once permission exists."
+      ],
+      "objectives": [
+        {
+          "id": "o01",
+          "key": "m30.o01"
+        },
+        {
+          "id": "o02",
+          "key": "m30.o02"
+        },
+        {
+          "id": "o03",
+          "key": "m30.o03"
+        },
+        {
+          "id": "o04",
+          "key": "m30.o04"
+        }
+      ],
+      "completion": "The ledger is complete. There is no win screen, only names and the source list.",
+      "history": [
+        {
+          "classification": "fact",
+          "text": "The LTTE's leader Velupillai Prabhakaran was reported killed on 18 May 2009. President Rajapaksa declared the war over in Parliament on 19 May, speaking partly in Tamil.",
+          "sources": [
+            "S01",
+            "S02",
+            "S74"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "Sarath Fonseka was Commander of the Army at the time.",
+          "sources": [
+            "S39",
+            "S40"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "fact",
+          "text": "Menik Farm held about 225,000 people at its peak and closed in September 2012.",
+          "sources": [
+            "S72",
+            "S73"
+          ],
+          "check": "corroborated"
+        },
+        {
+          "classification": "disputed",
+          "text": "The circumstances of some deaths and surrenders in the final days.",
+          "sources": [
+            "S67",
+            "S68"
+          ],
+          "check": "needs_research"
+        }
+      ],
+      "fictional_elements": "Nimal's journey, the classroom and the ledger.",
+      "assets": [
+        "Village celebration set",
+        "Camp fence kit",
+        "Classroom",
+        "Ledger with saved names",
+        "Credits and source screen"
+      ],
+      "tests": [
+        "Every earlier saved choice appears correctly",
+        "The body of any real person is never shown",
+        "The dedication stays hidden until consent is recorded",
+        "All sources are reachable from the credits"
+      ],
+      "coop": "All players write in the ledger together.",
+      "status": "specified"
+    }
+  ]
+}

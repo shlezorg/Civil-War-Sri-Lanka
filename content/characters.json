@@ -1,0 +1,528 @@
+{
+  "schema": 1,
+  "characters": [
+    {
+      "id": "nimal",
+      "name": "Nimal Jayasundara",
+      "kind": "fictional_playable",
+      "born": 1963,
+      "home": "A paddy village near Kurunegala",
+      "service": "Private in 1983, Warrant Officer by 2006. Length of service needs checking against Army rules.",
+      "family": "Mother Seelawathi, wife Malini, son Kasun (born 1988).",
+      "personality": "Patient, dry humour, notices small things.",
+      "motivation": "Joined for a steady wage, then stayed because he could not leave the people beside him.",
+      "flaw": "Keeps silent when he should speak, and knows it.",
+      "dialogue_style": "Plain rural Sinhala, short sentences, farming images. Learns halting Tamil from Yogarani.",
+      "arc": "From a frightened recruit who follows orders to an old soldier who writes down what he saw.",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "arul",
+      "name": "Arul Selvanathan",
+      "kind": "fictional_playable",
+      "born": 1962,
+      "home": "Wellawatte, Colombo",
+      "service": "Clerk, then interpreter. Private in 1983, Staff Sergeant by 2009.",
+      "family": "Mother Kamala. Their home is burned in July 1983.",
+      "personality": "Exact, private, quietly funny with friends.",
+      "motivation": "Believes someone has to stand between the two languages.",
+      "flaw": "Carries everyone's words and hides his own.",
+      "dialogue_style": "Colombo Tamil, fluent Sinhala and English, switches naturally between them.",
+      "arc": "A Tamil soldier distrusted by both sides who decides what loyalty means to him.",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "asela",
+      "name": "Asela Dharmasiri",
+      "kind": "fictional_playable",
+      "born": 1960,
+      "home": "Kandy",
+      "service": "Second Lieutenant in 1983, Major by 1996. Missing from July 1996.",
+      "family": "Wife Samanthi, daughter Oshadi (born 1990).",
+      "personality": "Idealistic, bookish, protective of his soldiers.",
+      "motivation": "Wants to prove an officer can be decent.",
+      "flaw": "Trusts institutions longer than they deserve.",
+      "dialogue_style": "Formal Sinhala with English phrases. Quotes poems badly.",
+      "arc": "His uncertain fate becomes the question the later chapters keep asking.",
+      "chapters": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ruwan",
+      "name": "Ruwan Abeysekara",
+      "kind": "fictional_playable",
+      "born": 1964,
+      "home": "A fishing town near Galle",
+      "service": "Signaller. Private in 1983, Sergeant by 2000. Discharged after an injury in 2001.",
+      "family": "Younger brother Sunil disappears in 1989.",
+      "personality": "Loud, musical, generous.",
+      "motivation": "Sends his pay home so Sunil can study.",
+      "flaw": "Turns grief into anger.",
+      "dialogue_style": "Southern Sinhala, jokes, song fragments written for the game.",
+      "arc": "Learns that Tamil mothers looking for sons are asking his own question.",
+      "chapters": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "nizam",
+      "name": "Farook Nizam",
+      "kind": "fictional_playable",
+      "born": 1966,
+      "home": "Puttalam, with cousins in Jaffna",
+      "service": "Medical orderly. Private in 1985, Sergeant by 2004.",
+      "family": "Cousin Rahima and uncle Haniffa, expelled from Jaffna in 1990.",
+      "personality": "Calm in a crisis, restless afterwards.",
+      "motivation": "Wants to be useful to whoever is in front of him.",
+      "flaw": "Cannot rest, and frightens those who love him.",
+      "dialogue_style": "Moves between Tamil at home and Sinhala at work.",
+      "arc": "Sees his own family become displaced people and refuses to rank suffering.",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "chaminda",
+      "name": "Chaminda Bandara",
+      "kind": "fictional_playable",
+      "born": 1973,
+      "home": "Welimada",
+      "service": "Driver. Private in 1992, Corporal by 2009.",
+      "family": "Two sisters and a father who drives a village bus.",
+      "personality": "Practical, superstitious, talks to his lorry.",
+      "motivation": "Loves engines and roads.",
+      "flaw": "Avoids any talk of the past.",
+      "dialogue_style": "Upcountry Sinhala, proverbs, running commentary.",
+      "arc": "The road north is his whole war. He becomes the one who drives families home.",
+      "chapters": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "dilhani",
+      "name": "Dilhani Ratnayake",
+      "kind": "fictional_playable",
+      "born": 1977,
+      "home": "Matale",
+      "service": "Army Women's Corps, signals. Private in 1997, Sergeant by 2009.",
+      "family": "Father among the disappeared of 1989.",
+      "personality": "Precise, observant, slow to trust.",
+      "motivation": "Joined for a wage and for answers.",
+      "flaw": "Collects facts to avoid feelings.",
+      "dialogue_style": "Clear standard Sinhala, careful radio voice.",
+      "arc": "Turns a habit of record keeping into an act of conscience.",
+      "chapters": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "tharindu",
+      "name": "Tharindu Wickrama",
+      "kind": "fictional_playable",
+      "born": 1980,
+      "home": "Polonnaruwa",
+      "service": "Engineer sapper, later in humanitarian demining. Private in 1999, Corporal by 2009.",
+      "family": "Mother a farmer in a border village.",
+      "personality": "Gentle, slow, stubborn.",
+      "motivation": "Wants to take danger out of the ground.",
+      "flaw": "Blames himself for what he cannot reach.",
+      "dialogue_style": "Few words. Border-village Sinhala with Tamil market words.",
+      "arc": "Finds the only job in the war that makes land safe again.",
+      "chapters": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ishara",
+      "name": "Ishara Senanayake",
+      "kind": "fictional_playable",
+      "born": 1976,
+      "home": "Negombo",
+      "service": "Army medical officer. Captain in 2004, Major by 2009.",
+      "family": "Mother a schoolteacher, twin brother abroad.",
+      "personality": "Brisk, warm, short of sleep.",
+      "motivation": "Believes a patient has no side.",
+      "flaw": "Pushes herself past safe limits.",
+      "dialogue_style": "Urban Sinhala and English, learning Tamil from patients.",
+      "arc": "Faces the limits of medicine when civilians arrive in thousands.",
+      "chapters": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "kasun",
+      "name": "Kasun Jayasundara",
+      "kind": "fictional_playable",
+      "born": 1988,
+      "home": "Kurunegala",
+      "service": "Private in 2006, Lance Corporal by 2009.",
+      "family": "Nimal and Malini's son.",
+      "personality": "Eager, media-savvy, tender under the bravado.",
+      "motivation": "Wants to finish his father's war.",
+      "flaw": "Thinks he already knows the story.",
+      "dialogue_style": "Young urbanised Sinhala, slang, phone messages.",
+      "arc": "Meets the war his father never described.",
+      "chapters": [
+        5
+      ]
+    },
+    {
+      "id": "yogarani",
+      "name": "Yogarani Nadarajah",
+      "kind": "fictional_npc",
+      "description": "Jaffna schoolteacher, born 1955. Speaks Tamil and careful Sinhala. The civilian conscience of the story. Belongs to no armed group and says so. Leaves Jaffna in October 1995, lives displaced in Vavuniya, returns home in April 2002, and moves to Kilinochchi in 2007 to teach beside Thulasi.",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "kugan",
+      "name": "Kugan Nadarajah",
+      "kind": "fictional_npc",
+      "description": "Yogarani's son, born 1974. Bright pupil, joins the LTTE as a teenager for reasons the story lets him explain. Later one of the missing.",
+      "chapters": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "thulasi",
+      "name": "Thulasi Nadarajah",
+      "kind": "fictional_npc",
+      "description": "Yogarani's daughter, born 1982. Grows up displaced and becomes a relief worker.",
+      "chapters": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "kamala",
+      "name": "Kamala Selvanathan",
+      "kind": "fictional_npc",
+      "description": "Arul's mother, a seamstress in Wellawatte.",
+      "chapters": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "gunapala",
+      "name": "Gunapala",
+      "kind": "fictional_npc",
+      "description": "Kamala's Sinhalese neighbour, a retired railway clerk who hides families in July 1983.",
+      "chapters": [
+        1
+      ]
+    },
+    {
+      "id": "malini",
+      "name": "Malini Jayasundara",
+      "kind": "fictional_npc",
+      "description": "Nimal's wife. Runs a village shop. Her letters frame the later chapters.",
+      "chapters": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "seelawathi",
+      "name": "Seelawathi",
+      "kind": "fictional_npc",
+      "description": "Nimal's mother.",
+      "chapters": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "sunil",
+      "name": "Sunil Abeysekara",
+      "kind": "fictional_npc",
+      "description": "Ruwan's younger brother, a student who disappears in 1989.",
+      "chapters": [
+        2
+      ]
+    },
+    {
+      "id": "samanthi",
+      "name": "Samanthi Dharmasiri",
+      "kind": "fictional_npc",
+      "description": "Asela's wife. Spends the years after 1996 asking for an answer.",
+      "chapters": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "rahima",
+      "name": "Rahima Haniffa",
+      "kind": "fictional_npc",
+      "description": "Nizam's cousin, a Jaffna tailor expelled in 1990, later a camp organiser in Puttalam and, in 2006, near Trincomalee.",
+      "chapters": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "father_jerome",
+      "name": "Father Jerome",
+      "kind": "fictional_npc",
+      "description": "Tamil Catholic priest who shelters people from every community. His order moves him between Jaffna, the east and the Vanni.",
+      "chapters": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "dr_sivapalan",
+      "name": "Dr. Sivapalan",
+      "kind": "fictional_npc",
+      "description": "Physician in Jaffna, exhausted and exacting.",
+      "chapters": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "nadeesha",
+      "name": "Nadeesha Perera",
+      "kind": "fictional_npc",
+      "description": "Colombo journalist whose reports become archive entries.",
+      "chapters": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "rathore",
+      "name": "Captain Vikram Rathore",
+      "kind": "fictional_npc_ipkf",
+      "description": "IPKF officer who arrives expecting to keep a peace.",
+      "chapters": [
+        2
+      ]
+    },
+    {
+      "id": "muthusamy",
+      "name": "Havildar Muthusamy",
+      "kind": "fictional_npc_ipkf",
+      "description": "IPKF soldier from Madurai who speaks Tamil and is caught between language and orders.",
+      "chapters": [
+        2
+      ]
+    },
+    {
+      "id": "ilango",
+      "name": "Ilango",
+      "kind": "fictional_npc_ltte",
+      "description": "LTTE political-wing representative. Intelligent and guarded. His arguments are heard, not endorsed.",
+      "chapters": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "astrid",
+      "name": "Astrid Lunde",
+      "kind": "fictional_npc",
+      "description": "Nordic ceasefire monitor, in the country until 2008.",
+      "chapters": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "newsreader",
+      "name": "Newsreader",
+      "kind": "fictional_npc",
+      "description": "Off-screen radio and television voice. Carries documented public events in neutral paraphrase, never as quotation.",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "fonseka",
+      "name": "General Sarath Fonseka",
+      "kind": "historical_figure",
+      "presentation_rules": [
+        "Non-playable. Seen only at a distance, on a screen, in print or in a radio report.",
+        "No invented dialogue, private scenes, thoughts, achievements or quotations.",
+        "No voice imitation. A newsreader paraphrases the public record.",
+        "Likeness and any archive footage need rights clearance and legal review.",
+        "Use the rank he held on the mission date. Confirm each rank before use."
+      ],
+      "appearances": [
+        {
+          "mission": 20,
+          "basis": "Army records list him as Commander, Security Forces Headquarters Jaffna, from 21 April to 21 July 2000.",
+          "sources": [
+            "S39"
+          ]
+        },
+        {
+          "mission": 25,
+          "basis": "Wounded in the 25 April 2006 attack at Army Headquarters. Reported on the news, attack not shown.",
+          "sources": [
+            "S53",
+            "S54"
+          ]
+        },
+        {
+          "mission": 30,
+          "basis": "Commander of the Army from 6 December 2005 to 15 July 2009.",
+          "sources": [
+            "S39",
+            "S40"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kumaratunga",
+      "name": "Chandrika Bandaranaike Kumaratunga",
+      "kind": "historical_figure",
+      "presentation_rules": [
+        "Non-playable. Seen only at a distance, on a screen, in print or in a radio report.",
+        "No invented dialogue, private scenes, thoughts, achievements or quotations.",
+        "No voice imitation. A newsreader paraphrases the public record.",
+        "Likeness and any archive footage need rights clearance and legal review."
+      ],
+      "appearances": [
+        {
+          "mission": 15,
+          "basis": "Became President in November 1994 and signed the January 1995 cessation of hostilities.",
+          "sources": [
+            "S26",
+            "S76"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rajapaksa",
+      "name": "Mahinda Rajapaksa",
+      "kind": "historical_figure",
+      "presentation_rules": [
+        "Non-playable. Seen only at a distance, on a screen, in print or in a radio report.",
+        "No invented dialogue, private scenes, thoughts, achievements or quotations.",
+        "No voice imitation. A newsreader paraphrases the public record.",
+        "Likeness and any archive footage need rights clearance and legal review."
+      ],
+      "appearances": [
+        {
+          "mission": 24,
+          "basis": "Won the 17 November 2005 presidential election.",
+          "sources": [
+            "S51",
+            "S52"
+          ]
+        },
+        {
+          "mission": 30,
+          "basis": "Addressed Parliament on 19 May 2009, partly in Tamil.",
+          "sources": [
+            "S74"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prabhakaran",
+      "name": "Velupillai Prabhakaran",
+      "kind": "historical_figure",
+      "presentation_rules": [
+        "Non-playable. Seen only at a distance, on a screen, in print or in a radio report.",
+        "No invented dialogue, private scenes, thoughts, achievements or quotations.",
+        "No voice imitation. A newsreader paraphrases the public record.",
+        "Likeness and any archive footage need rights clearance and legal review.",
+        "Never presented heroically and never caricatured."
+      ],
+      "appearances": [
+        {
+          "mission": 8,
+          "basis": "Public address at Suthumalai in August 1987. Sources give 4 or 5 August.",
+          "sources": [
+            "S13",
+            "S78"
+          ]
+        },
+        {
+          "mission": 21,
+          "basis": "Press conference near Kilinochchi on 10 April 2002.",
+          "sources": [
+            "S43",
+            "S44"
+          ]
+        },
+        {
+          "mission": 30,
+          "basis": "Death reported in May 2009. Shown only as a news report, with no image of the body.",
+          "sources": [
+            "S02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nero",
+      "name": "Nero",
+      "kind": "unverified_reference",
+      "status": "Identity and historical documentation pending verification",
+      "note": "No biography, rank, service record or action may be written until documents are supplied. Not used in any mission."
+    },
+    {
+      "id": "living_profile_01",
+      "name": "Name withheld until written consent is recorded",
+      "kind": "living_person_profile",
+      "status": "consent_pending",
+      "note": "Respectful profile and dedication of a living veteran. He is alive and must never be described as deceased, fallen, a martyr or posthumously honoured. Details stay in private/, which Git ignores, until he approves them. Not used as a mission character."
+    }
+  ]
+}
