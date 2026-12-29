@@ -7,6 +7,18 @@
 | Noto Sans | English text | [google/fonts](https://github.com/google/fonts/tree/main/ofl/notosans) | SIL OFL 1.1 | 29 December 2026 |
 | Noto Sans Sinhala | Sinhala text | [google/fonts](https://github.com/google/fonts/tree/main/ofl/notosanssinhala) | SIL OFL 1.1 | 29 December 2026 |
 | Noto Sans Tamil | Tamil text | [google/fonts](https://github.com/google/fonts/tree/main/ofl/notosanstamil) | SIL OFL 1.1 | 29 December 2026 |
+| Microsoft Rocketbox: seven people and twelve animations | Everyone in the prototype | [microsoft/Microsoft-Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) | MIT | 29 December 2026 |
+| Ground067, Asphalt026C, CorrugatedSteel005, Planks012, Wood049, Fabric030, ThatchedRoof001A | Earth, road, roofs, wood and cloth | [ambientCG](https://ambientcg.com) | CC0 | 29 December 2026 |
+| Kloofendal 48d Partly Cloudy (Pure Sky) | Sky | [Poly Haven](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) | CC0 | 29 December 2026 |
+
+The Rocketbox licence is in `game/Assets/Art/Licences/`. We changed this material:
+
+- The clothes, skin, eyes and hair were repainted by `assets-source/repaint_people.py`. Camouflage, flags, names and badges were removed.
+- The drinking tube of the soldier's water pack was removed, and the pack was made flatter and plain.
+- Legs hidden under a saree or sarong were left out.
+- The sky was turned, and its sun was made less bright, by `assets-source/soften_sky.py`.
+
+The sarees, sarong, bus, buildings, barrier, palms, luggage and ground are our own work. They are made by code in `game/Assets/Editor/` and `assets-source/make_cloth.py`.
 
 The font licences are beside the fonts in `game/Assets/Fonts/`. The fonts themselves are unmodified, but the files were renamed.
 

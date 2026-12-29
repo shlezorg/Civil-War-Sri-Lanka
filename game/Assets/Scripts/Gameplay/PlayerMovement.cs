@@ -7,7 +7,7 @@ namespace EchoesNorth.Gameplay
     public sealed class PlayerMovement : MonoBehaviour
     {
         [SerializeField] private Transform cameraTarget = null!;
-        [SerializeField] private float speed = 3.2f;
+        [SerializeField] private float speed = 2.6f;
 
         private CharacterController _body = null!;
         private float _yaw, _pitch = 12f, _fall;

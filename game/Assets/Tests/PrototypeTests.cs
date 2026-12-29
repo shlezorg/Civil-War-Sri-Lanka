@@ -69,7 +69,7 @@ namespace EchoesNorth.PlayTests
         /// <summary>Walks with the real keys, steering by the camera direction, until close to the place.</summary>
         private IEnumerator WalkTo(Vector3 place, float near)
         {
-            var until = Time.time + 25;
+            var until = Time.time + 30;
             while (Vector3.ProjectOnPlane(place - _nimal.position, Vector3.up).magnitude > near)
             {
                 Assert.Less(Time.time, until, $"Could not walk to {place}. Stopped at {_nimal.position}.");
@@ -144,8 +144,10 @@ namespace EchoesNorth.PlayTests
             yield return WalkTo(new Vector3(-5, 0, -12), 1f);
             yield return WalkTo(_world.shade.position, 0.8f);
             // He walks more slowly than Nimal.
-            for (var until = Time.time + 10; _game.PatientFollowing && Time.time < until;) yield return null;
+            for (var until = Time.time + 25; _game.PatientFollowing && Time.time < until;) yield return null;
             CollectionAssert.AreEqual(new[] { "talk", "patient" }, _game.CompletedObjectives);
+            // Time to sit down.
+            yield return new WaitForSeconds(1f);
             yield return Picture("5-shade");
 
             yield return WalkTo(new Vector3(-5, 0, 3.2f), 1f);
@@ -153,7 +155,7 @@ namespace EchoesNorth.PlayTests
             Assert.AreEqual(Interaction.Barrier, _game.Nearby);
             yield return Tap(Key.E);
             yield return new WaitForSeconds(3f);
-            Assert.Greater(_world.barrierArm.GetChild(7).position.y, 5f, "The end of the barrier must be up in the air.");
+            Assert.Greater(_world.barrierArm.Find("End").position.y, 5f, "The end of the barrier must be up in the air.");
             yield return Picture("6-barrier");
             yield return new WaitForSeconds(3f);
             Assert.AreEqual(GameState.Results, _game.State);

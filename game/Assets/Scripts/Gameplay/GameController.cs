@@ -224,6 +224,7 @@ namespace EchoesNorth.Gameplay
         private void Set(GameState state)
         {
             State = state;
+            world.Talk(state == GameState.Dialogue, player.transform);
             Nearby = Interaction.None;
             Time.timeScale = state == GameState.Paused ? 0f : 1f;
             var playing = state == GameState.Playing;

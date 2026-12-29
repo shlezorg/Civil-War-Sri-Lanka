@@ -1,0 +1,204 @@
+"""Repaint Microsoft Rocketbox textures (MIT) as people of northern Sri Lanka in 1984.
+
+Usage: python repaint_people.py <folder with one subfolder per avatar> <output folder>
+Needs Pillow and numpy. The originals are not stored in this repository. See THIRD_PARTY.md.
+Boxes are in 460ths of the texture: left, top, right, bottom.
+"""
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageFilter
+
+OLIVE, BLACK = (74, 80, 50), (30, 28, 27)
+SIZE = 2048
+
+
+def load(path):
+    return np.asarray(Image.open(path).convert("RGB").resize((SIZE, SIZE), Image.LANCZOS)).astype(np.float32)
+
+
+def cut(box):
+    l, t, r, b = (int(v * SIZE / 460) for v in box)
+    return slice(t, b), slice(l, r)
+
+
+def light(a):
+    return a @ np.array([0.3, 0.59, 0.11], np.float32)
+
+
+def blur(a, radius):
+    return np.asarray(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(radius))).astype(np.float32)
+
+
+def looks_like_skin(a):
+    r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    return (r > g + 12) & (g > b + 4) & (r - b > 38) & (r > 70)
+
+
+def tone(a, box, target, contrast=1.0):
+    """Shift an area so that its average becomes the target, keeping the detail."""
+    s = cut(box)
+    part = a[s]
+    m = looks_like_skin(part)
+    mean = part[m].mean(0)
+    out = mean * (part / mean) ** contrast * (np.array(target, np.float32) / mean)
+    a[s] = out
+
+
+def dye(a, mask, colour, keep=1.0, smooth=0):
+    """Dye cloth one colour. `smooth` removes the old print and leaves only the large folds."""
+    l = light(a)
+    if smooth:
+        l = blur(l, smooth)
+    used = l[mask & (light(a) > 40)]
+    shade = np.clip(1 + (l / max(np.median(used), 1) - 1) * keep, 0, 1.25)
+    a[mask] = (np.array(colour, np.float32) * shade[..., None])[mask]
+
+
+def area(*boxes):
+    m = np.zeros((SIZE, SIZE), bool)
+    for b in boxes:
+        m[cut(b)] = True
+    return m
+
+
+def weave(a, mask, amount=5):
+    noise = np.random.default_rng(1).normal(0, amount, (SIZE, SIZE, 1)).astype(np.float32)
+    a[mask] = (a + noise)[mask]
+
+
+# Mouth and eyeball. They keep their own colours, except that every iris becomes brown.
+EYES = [(0, 285, 78, 460), (90, 384, 162, 460)]
+FACE = (150, 100, 310, 230)
+
+
+def head(path, skin, hat=None, eyes_at=EYES):
+    a = load(path)
+    el, et, er, eb = eyes_at[1]
+    gy, gx = np.ogrid[:SIZE, :SIZE]
+    ball = (gy - (et + eb) / 2 * SIZE / 460) ** 2 + (gx - (el + er) / 2 * SIZE / 460) ** 2 < (33 * SIZE / 460) ** 2
+    inside = area(*eyes_at) & (ball | (a[..., 0] > a[..., 1] + 12))
+    hat_mask = area(*hat[0]) & ~looks_like_skin(a) & ~inside if hat else None
+    original = a.copy()
+    gain = np.array(skin, np.float32) / original[cut(FACE)][looks_like_skin(original[cut(FACE)])].mean(0)
+    a *= gain
+    # Hair: almost black, with some of its shine.
+    hair = ~looks_like_skin(original) & (light(original) < 95)
+    a[hair] = light(original)[hair][:, None] * np.array([0.30, 0.27, 0.25], np.float32)
+    eyes = area(*eyes_at)
+    if hat:
+        eyes &= inside
+    a[eyes] = original[eyes]
+    l, top, right, bottom = eyes_at[1]
+    y, x = np.ogrid[:SIZE, :SIZE]
+    middle = SIZE / 460 * np.array([(top + bottom) / 2 + 5, (l + right) / 2 - 5])
+    iris = (y - middle[0]) ** 2 + (x - middle[1]) ** 2 < (13 * SIZE / 460) ** 2
+    coloured = iris & (light(original) < 175)
+    a[coloured] = light(original)[coloured][:, None] * np.array([0.75, 0.48, 0.32], np.float32)
+    if hat:
+        a[hat_mask] = original[hat_mask]
+        dye(a, hat_mask, hat[1], 0.12, 30)
+        weave(a, hat_mask)
+    return a
+
+
+def main(src, out):
+    out.mkdir(parents=True, exist_ok=True)
+
+    def save(a, name):
+        Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(out / f"{name}.jpg", quality=92)
+
+    def normal(folder, stem, name, flat=None):
+        a = load(src / folder / f"{stem}_normal.tga")
+        if flat is not None:
+            a[flat] = (128, 128, 255)
+        Image.fromarray(a.astype(np.uint8)).resize((1024, 1024), Image.LANCZOS).save(out / f"{name}_normal.png")
+
+    def hands(a, boxes, skin):
+        for b in boxes:
+            tone(a, b, skin)
+
+    # Nimal: plain olive green, no camouflage, flags, names or unit badges.
+    f, skin = "Military_Male_02", (146, 98, 68)
+    a = load(src / f / "sm024_body_color_acu.tga")
+    boots = area((100, 320, 178, 460), (267, 320, 345, 460), (10, 175, 125, 212), (335, 175, 450, 212))
+    # The boots are cream, and the uniform around them is grey.
+    soft = blur(a, 6)
+    boots &= soft[..., 0] - soft[..., 2] > 17
+    boots |= area((112, 326, 139, 400), (102, 400, 150, 460), (150, 412, 165, 460), (165, 425, 192, 460),
+                  (321, 326, 347, 400), (310, 400, 361, 460), (295, 412, 310, 460), (268, 425, 295, 460))
+    hand_boxes = [(0, 385, 98, 460), (362, 385, 460, 460)]
+    skin_mask = area(*hand_boxes) & looks_like_skin(a)
+    cloth = ~boots & ~skin_mask & (light(a) > 6)
+    kept = a.copy()
+    hands(kept, hand_boxes, skin)
+    dye(a, cloth, OLIVE, 0.12, 30)
+    weave(a, cloth)
+    dye(a, boots, BLACK, 0.6)
+    a[skin_mask] = kept[skin_mask]
+    save(a, "nimal_body")
+    normal(f, "sm024_body", "nimal_body")
+    save(head(src / f / "sm024_head_color_acu.tga", skin, ([(0, 215, 460, 460)], OLIVE)), "nimal_head")
+    normal(f, "sm024_head", "nimal_head")
+
+    # Men in the queue: shirt colour, trouser colour, hand boxes.
+    men = [
+        ("Male_Adult_14", "m012", "sickman", (138, 92, 66), (205, 200, 186), (120, 104, 82), 0,
+         [(130, 60, 330, 400), (0, 195, 135, 390), (325, 195, 460, 390)], [(0, 0, 138, 208), (328, 0, 460, 208)], [(0, 383, 112, 460), (346, 383, 460, 460)]),
+        ("Male_Adult_08", "m014", "man1", (120, 78, 54), None, None, 0, [], [], [(0, 336, 110, 460), (346, 336, 460, 460)]),
+        ("Male_Adult_02", "m003", "man2", (156, 108, 78), (178, 150, 92), (72, 60, 50), 8,
+         [(145, 20, 310, 390), (0, 195, 145, 384), (315, 195, 460, 384)], [(0, 0, 142, 205), (322, 0, 460, 205)], [(0, 378, 115, 460), (345, 378, 460, 460)]),
+        ("Wood_Male_01", "m110", "man3", (128, 84, 58), (196, 186, 164), (98, 84, 66), 0,
+         [(145, 0, 312, 375), (0, 200, 148, 388), (312, 200, 460, 388)], [(0, 12, 142, 200), (318, 12, 460, 200)], [(0, 384, 108, 460), (350, 384, 460, 460)]),
+    ]
+    for f, stem, name, skin, shirt, trousers, smooth, shirt_boxes, trouser_boxes, hand_boxes in men:
+        a = load(src / f / f"{stem}_body_color.tga")
+        hand_mask = area(*hand_boxes) & looks_like_skin(a)
+        kept = a.copy()
+        hands(kept, hand_boxes, skin)
+        if shirt:
+            sleeves_and_body = area(*shirt_boxes)
+            dye(a, area(*trouser_boxes) & ~hand_mask & ~sleeves_and_body, trousers, 0.7)
+            dye(a, sleeves_and_body & ~hand_mask, shirt, 0.8, smooth)
+        a[hand_mask] = kept[hand_mask]
+        save(a, f"{name}_body")
+        normal(f, f"{stem}_body", f"{name}_body")
+        eyes_at = [(0, 285, 54, 460), (56, 288, 128, 366)] if name == "man3" else EYES
+        save(head(src / f / f"{stem}_head_color.tga", skin, None, eyes_at), f"{name}_head")
+        normal(f, f"{stem}_head", f"{name}_head")
+
+    # Women: a plain short-sleeved blouse. The saree itself is a separate mesh.
+    women = [
+        ("Female_Adult_02", "f002", "yogarani", (142, 95, 68), (112, 34, 58), (130, 0, 330, 400), (0, 125, 160, 240), (300, 125, 460, 240), 78),
+        ("Female_Adult_11", "f011", "woman2", (126, 82, 58), (40, 78, 74), (140, 0, 320, 460), (0, 160, 160, 275), (300, 160, 460, 275), 78),
+    ]
+    for f, stem, name, skin, blouse, torso, left, right, elbow in women:
+        a = load(src / f / f"{stem}_body_color.tga")
+        was_skin = looks_like_skin(a) & (light(a) > 105) & ~area(torso, left, right)
+        neck = area((torso[0] + 60, 160, torso[2] - 60, 290)) & looks_like_skin(a) & (light(a) > 105)
+        mean = a[was_skin].mean(0)
+        toned = a * (np.array(skin, np.float32) / mean)
+        cloth = area(torso, left, right) & ~neck
+        dye(a, cloth, blouse, 0.6, 10)
+        weave(a, cloth, 3)
+        arms = area((0, left[1], elbow, left[3]), (460 - elbow, right[1], 460, right[3]))
+        a[arms] = np.array(skin, np.float32)
+        weave(a, arms, 2)
+        a[was_skin | neck] = toned[was_skin | neck]
+        save(a, f"{name}_body")
+        normal(f, f"{stem}_body", f"{name}_body", cloth | arms)
+        save(head(src / f / f"{stem}_head_color.tga", skin), f"{name}_head")
+        normal(f, f"{stem}_head", f"{name}_head")
+        o = Image.open(src / f / f"{stem}_opacity_color.tga").convert("RGBA").resize((1024, 1024), Image.LANCZOS)
+        b = np.asarray(o).astype(np.float32).copy()
+        b[..., :3] = light(b[..., :3])[..., None] * np.array([0.30, 0.27, 0.25], np.float32)
+        Image.fromarray(b.astype(np.uint8)).save(out / f"{name}_hair.png")
+    for f, stem, name in [("Male_Adult_08", "m014", "man1"), ("Male_Adult_02", "m003", "man2")]:
+        o = np.asarray(Image.open(src / f / f"{stem}_opacity_color.tga").convert("RGBA").resize((1024, 1024), Image.LANCZOS)).astype(np.float32).copy()
+        o[..., :3] = light(o[..., :3])[..., None] * np.array([0.30, 0.27, 0.25], np.float32)
+        Image.fromarray(o.astype(np.uint8)).save(out / f"{name}_hair.png")
+
+
+if __name__ == "__main__":
+    main(Path(sys.argv[1]), Path(sys.argv[2]))

@@ -1,6 +1,6 @@
 # game/
 
-The Unity 6.7 LTS project (6000.7.1f1). It holds one short playable prototype mission, "The Queue". Simple shapes stand in for finished art, and there is no sound.
+The Unity 6.7 LTS project (6000.7.1f1). It holds one short playable prototype mission, "The Queue". The people and the place are detailed, but not yet checked against photographs of the period. There is no sound.
 
 ## Play
 
@@ -19,7 +19,8 @@ Run `Builds/Windows/EchoesOfTheNorth.exe`. Builds are not stored in Git. To make
 - `Assets/Scripts/Content/`: reads the JSON files in `content/`
 - `Assets/Scripts/Gameplay/`: controls, movement, the checkpoint scene and the game flow
 - `Assets/Scripts/UI/` and `Assets/UI/`: menus, dialogue and styles
-- `Assets/Editor/`: builds the checkpoint scene and the Windows version from code
+- `Assets/Editor/`: builds the people, the checkpoint scene and the Windows version from code
+- `Assets/Art/`: people, animations and surfaces. `Generated/` is written by the scene builder.
 - `Assets/Tests/`: plays the prototype automatically
 - `Assets/Fonts/`: Noto fonts for English, Sinhala and Tamil
 

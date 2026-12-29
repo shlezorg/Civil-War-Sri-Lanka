@@ -219,7 +219,7 @@ def render_assets(d):
         for a in m["assets"]:
             first.setdefault(a, []).append(m["number"])
     out = [HEADER, "# Asset register\n",
-           "Nothing in this list exists yet. Each asset gets an owner, a licence and a file path in this register before it enters the game.\n",
+           "This list covers the 30 campaign missions, and none of them is built yet. Material already used by the prototype is listed in [THIRD_PARTY.md](../THIRD_PARTY.md). Each asset gets an owner, a licence and a file path in this register before it enters the game.\n",
            "## Rules\n",
            bullets(["Record the creator, the licence, the download page and the date for every outside asset.",
                     "Do not use real people's faces or voices without written permission.",
@@ -231,7 +231,8 @@ def render_assets(d):
                     "Fonts that cover Sinhala, Tamil and Latin, for example the Noto families (check the licence when downloading)",
                     "Original score and a period ambience library"]) + "\n",
            "## Mission assets\n", "| Asset | Missions | Status |\n|---|---|---|"]
-    out += [f"| {a} | {', '.join(map(str, n))} | Not started |" for a, n in first.items()]
+    drafts = {"Checkpoint and barrier kit": "First version in the prototype", "1980s bus and bicycles": "First version of the bus in the prototype"}
+    out += [f"| {a} | {', '.join(map(str, n))} | {drafts.get(a, 'Not started')} |" for a, n in first.items()]
     return "\n".join(out) + "\n"
 
 

@@ -18,7 +18,9 @@ Last updated: 29 December 2026
 - [x] Openly licensed fonts for all three languages
 - [x] Unity 6.7 LTS installed and the project created
 - [x] Core rules compiled and run inside Unity
-- [x] Grey-box checkpoint scene with movement and camera
+- [x] Checkpoint scene with movement and camera
+- [x] Detailed people with walking, talking, coughing and sitting animations, in local dress
+- [x] Detailed bus, road, hut, shelter, barrier, palms, water and sky
 - [x] One short mission from menu to results, with dialogue, a choice, three objectives, pause and saving
 - [x] Six automated play tests, passed in a Windows build
 - [x] Windows build, started on the development laptop
@@ -31,10 +33,12 @@ Last updated: 29 December 2026
 - [ ] Consent for the living historical profile
 - [ ] Documentation for the entry "Nero"
 - [ ] A native reader's confirmation that Sinhala and Tamil display correctly. The six sample strings look correct in screenshots.
-- [ ] Prototype played by a person. So far only automated tests have played it.
+- [ ] Playthrough by three people who did not build it. The owner has played the first version, without the detailed art.
 - [ ] Gamepad test. The controls are written but no gamepad has been tried.
 - [ ] Build tried on a computer without Unity
 - [ ] Performance measurement
-- [ ] Finished models, animation, music, sound or voices
+- [ ] Check of the clothes, uniform, bus and buildings against photographs of the period. The uniform has a modern cut, and the women's blouses and shoes are not right for 1984.
+- [ ] Moving faces and lips
+- [ ] Music, sound or voices
 - [ ] Any of the 30 campaign missions
 - [ ] Multiplayer

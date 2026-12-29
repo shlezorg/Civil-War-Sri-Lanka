@@ -54,5 +54,8 @@ Each mission's own tests are in the [mission document](04-campaign-missions.md).
 | 29 December 2026 | No build | Core rules, 20 tests | 20 passed | Claude | .NET 10, outside Unity |
 | 29 December 2026 | Prototype test build | Unity play tests, 6 tests | 6 passed | Claude | Windows player on the development laptop |
 | 29 December 2026 | First Windows build, 105 MB | Starts without errors in the log | Passed | Claude | 20 seconds, without a window |
-| 29 December 2026 | First Windows build | Manual playthrough | Not run | | |
+| 29 December 2026 | First Windows build | Manual playthrough | Played | Project owner | "Totally good", but wanted more detail |
 | 29 December 2026 | First Windows build | Gamepad | Not run | | |
+| 29 December 2026 | Detailed scene, test build | Unity play tests, 6 tests | 6 passed | Claude | Windows player on the development laptop |
+| 29 December 2026 | Second Windows build, 217 MB | Starts without errors in the log | Passed | Claude | 25 seconds, without a window |
+| 29 December 2026 | Second Windows build | Manual playthrough, gamepad, frame rate | Not run | | |

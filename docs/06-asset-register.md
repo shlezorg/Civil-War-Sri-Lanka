@@ -3,7 +3,7 @@
 
 # Asset register
 
-Nothing in this list exists yet. Each asset gets an owner, a licence and a file path in this register before it enters the game.
+This list covers the 30 campaign missions, and none of them is built yet. Material already used by the prototype is listed in [THIRD_PARTY.md](../THIRD_PARTY.md). Each asset gets an owner, a licence and a file path in this register before it enters the game.
 
 ## Rules
 
@@ -35,8 +35,8 @@ Nothing in this list exists yet. Each asset gets an owner, a licence and a file 
 | Crowd audio without words | 2 | Not started |
 | Smoke effects | 2 | Not started |
 | Household props | 2 | Not started |
-| Checkpoint and barrier kit | 3 | Not started |
-| 1980s bus and bicycles | 3 | Not started |
+| Checkpoint and barrier kit | 3 | First version in the prototype |
+| 1980s bus and bicycles | 3 | First version of the bus in the prototype |
 | Schoolbook props | 3 | Not started |
 | Midday road audio | 3 | Not started |
 | Provincial hospital kit | 4 | Not started |

@@ -2,7 +2,7 @@
 
 A story-driven 3D historical drama set in Sri Lanka between 1983 and 2009, for 1 to 10 players. It is about people, memory and consequences. It is not a combat simulator.
 
-**Status: Phase 2. One short prototype mission can be played, with simple shapes in place of finished art. None of the 30 campaign missions is built yet.** See [STATUS.md](STATUS.md) for what is done and what is not.
+**Status: Phase 2. One short prototype mission can be played, with detailed people and scenery but no sound. None of the 30 campaign missions is built yet.** See [STATUS.md](STATUS.md) for what is done and what is not.
 
 ## Documents
 

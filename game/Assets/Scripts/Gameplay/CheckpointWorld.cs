@@ -21,6 +21,8 @@ namespace EchoesNorth.Gameplay
         private Vector3 _patientStart, _busStart;
         private Transform? _follow;
         private bool _open;
+        private Person _teacher = null!, _patient = null!;
+        private Transform? _listener;
 
         public bool PatientFollowing => _follow != null;
         public bool PatientInShade => Vector3.Distance(patient.position, shade.position) < 2.4f;
@@ -29,13 +31,20 @@ namespace EchoesNorth.Gameplay
         {
             _patientStart = patient.position;
             _busStart = bus.position;
+            _teacher = teacher.GetComponent<Person>();
+            _patient = patient.GetComponent<Person>();
         }
 
         public void Show(bool patientHelped, bool barrierOpen)
         {
             _follow = null;
             _open = barrierOpen;
-            patient.position = patientHelped ? shade.position : _patientStart;
+            if (patientHelped) SettlePatient();
+            else
+            {
+                patient.position = _patientStart;
+                _patient.Seated = false;
+            }
             bus.position = barrierOpen ? _busStart + Vector3.forward * 22f : _busStart;
             barrierArm.localRotation = barrierOpen ? Raised : Quaternion.identity;
         }
@@ -45,7 +54,15 @@ namespace EchoesNorth.Gameplay
         public void SettlePatient()
         {
             _follow = null;
-            patient.position = shade.position;
+            patient.SetPositionAndRotation(shade.position, shade.rotation);
+            _patient.Seated = true;
+        }
+
+        /// <summary>The teacher speaks, and turns to the person she is speaking to.</summary>
+        public void Talk(bool talking, Transform listener)
+        {
+            _teacher.Talking = talking;
+            _listener = talking ? listener : null;
         }
 
         public void OpenBarrier() => _open = true;
@@ -54,13 +71,15 @@ namespace EchoesNorth.Gameplay
 
         public void Tick()
         {
+            if (_listener != null)
+                teacher.rotation = Quaternion.RotateTowards(teacher.rotation, Quaternion.LookRotation(Flat(_listener.position - teacher.position)), 180f * Time.deltaTime);
             if (_follow != null)
             {
                 var gap = Flat(_follow.position - patient.position);
                 if (gap.magnitude > 1.3f)
                 {
-                    patient.position += gap.normalized * Mathf.Min(2.4f * Time.deltaTime, gap.magnitude - 1.3f);
-                    patient.rotation = Quaternion.LookRotation(gap);
+                    patient.position += gap.normalized * Mathf.Min(1.7f * Time.deltaTime, gap.magnitude - 1.3f);
+                    patient.rotation = Quaternion.RotateTowards(patient.rotation, Quaternion.LookRotation(gap), 240f * Time.deltaTime);
                 }
             }
             if (!_open) return;
