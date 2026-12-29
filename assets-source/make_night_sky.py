@@ -31,7 +31,8 @@ turn = np.linspace(-180, 180, W, endpoint=False)[None]
 up = np.clip(high / 90, 0, 1)
 sky = np.array([0.012, 0.022, 0.055]) * (1 - 0.55 * up[..., None] ** 0.6)
 # The pale band low in the east, warm at the bottom and blue above.
-near = np.exp(-((turn - 72) / 62) ** 2)
+# Measured around the circle, so that the left and right edges of the picture meet.
+near = np.exp(-(((turn - 72 + 180) % 360 - 180) / 62) ** 2)
 sky = sky + near[..., None] * (np.exp(-np.clip(high, 0, 90) / 7)[..., None] * np.array([0.16, 0.085, 0.05])
                                + np.exp(-np.clip(high, 0, 90) / 20)[..., None] * np.array([0.035, 0.055, 0.10]))
 sky = np.broadcast_to(sky, (H, W, 3)).copy()

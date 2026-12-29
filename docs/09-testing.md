@@ -65,3 +65,4 @@ Each mission's own tests are in the [mission document](04-campaign-missions.md).
 | 29 December 2026 | Third Windows build, 285 MB | Sound sent to Windows, first try | Failed | Claude | Windows could not open the Bluetooth headphones, so Unity ran without sound |
 | 29 December 2026 | Third Windows build, 285 MB | Sound sent to Windows, second try | Passed | Claude | Same build, after the headphones worked again. Measured, not listened to. |
 | 29 December 2026 | Third Windows build, 285 MB | Manual playthrough, real gamepad, frame rate | Not run | | |
+| 29 December 2026 | Fourth Windows build, lamps and dawn sky corrected | Sound sent to Windows | Passed | Claude | The 4 Mission 1 tests passed in the editor just before this build |

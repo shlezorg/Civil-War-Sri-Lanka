@@ -21,17 +21,20 @@ namespace EchoesNorth.EditorTools
             Paint("book", null, new Color(0.20f, 0.05f, 0.04f), 0.35f);
             Paint("page", null, new Color(0.80f, 0.75f, 0.62f), 0.1f);
             Glow("bulb", new Color(1f, 0.72f, 0.38f), 9);
-            Glow("doorway", new Color(1f, 0.58f, 0.22f), 1.9f);
-            Glow("dial", new Color(1f, 0.55f, 0.15f), 2.2f);
+            Glow("doorway", new Color(1f, 0.42f, 0.12f), 1.15f);
+            Glow("dial", new Color(1f, 0.42f, 0.10f), 1.2f);
         }
 
+        /// <summary>
+        /// A surface that shines by itself. It uses the unlit shader, because Unity can turn the glow of the
+        /// normal shader off again when it saves the material.
+        /// </summary>
         private void Glow(string name, Color colour, float strength)
         {
-            var m = Paint(name, null, colour, 0.2f);
-            m.EnableKeyword("_EMISSION");
-            m.SetColor("_EmissionColor", colour * strength);
-            // Without this flag, Unity turns the glow off again when it saves the material.
-            m.globalIlluminationFlags = MaterialGlobalIlluminationFlags.RealtimeEmissive;
+            var m = PeopleBuilder.Keep($"scene glow {name}.mat", () => new Material(Shader.Find("Universal Render Pipeline/Unlit")));
+            m.SetColor("_BaseColor", colour * strength);
+            UnityEditor.EditorUtility.SetDirty(m);
+            _paint[name] = m;
         }
 
         public void CampGround()
