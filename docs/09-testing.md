@@ -59,3 +59,5 @@ Each mission's own tests are in the [mission document](04-campaign-missions.md).
 | 29 December 2026 | Detailed scene, test build | Unity play tests, 6 tests | 6 passed | Claude | Windows player on the development laptop |
 | 29 December 2026 | Second Windows build, 217 MB | Starts without errors in the log | Passed | Claude | 25 seconds, without a window |
 | 29 December 2026 | Second Windows build | Manual playthrough, gamepad, frame rate | Not run | | |
+| 29 December 2026 | Mission 1 and sound | Core rules and text, 22 tests | 22 passed | Claude | One test checks that no real person is named |
+| 29 December 2026 | Mission 1 and sound, test build | Unity play tests, 10 tests | 10 passed | Claude | Windows player on the development laptop. The gamepad was simulated, and only for the first part of Mission 1. |

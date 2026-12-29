@@ -45,7 +45,8 @@ namespace EchoesNorth.Gameplay
         public IEnumerable<string> RememberedChoices => _data.RememberedChoices.Where(c => c.StartsWith(Mission.Id + "."));
         public string? HintKey { get; private set; }
         public string? CaptionKey { get; private set; }
-        public (int Done, int Of)? Progress => world.Progress;
+        public (int Done, int Of)? Progress => State == GameState.Playing ? world.Progress : null;
+        public float Darkness => State == GameState.Menu ? 0 : world.Darkness;
         public IEnumerable<Vector3> Targets => State == GameState.Playing && !world.HoldsPlayer ? world.Targets : Enumerable.Empty<Vector3>();
         public bool UsingGamepad => _input.UsingGamepad;
         /// <summary>From 0 to 10.</summary>
@@ -176,7 +177,8 @@ namespace EchoesNorth.Gameplay
         /// <summary>True when an objective or a small step is done.</summary>
         public bool Done(string id) => _steps.Contains(id) || _mission.Completed.Contains(id);
         public bool Available(string objective) => _mission.IsAvailable(objective);
-        public bool IsMissionComplete => _mission.IsComplete;
+        public Vector3 PlayerPosition => player.transform.position;
+        public void MovePlayer(Transform place) => player.Place(place.position, place.eulerAngles.y);
 
         public void Talk(string dialogue)
         {

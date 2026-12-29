@@ -8,6 +8,8 @@ namespace EchoesNorth.Gameplay
     {
         public static readonly (string Id, string Scene, string File)[] Missions =
         {
+            ("m01", "Camp", "mission-01.json"),
+            // A trial scene from the time of Mission 3. It is not one of the 30 missions.
             ("p01", "Checkpoint", "checkpoint.json")
         };
 

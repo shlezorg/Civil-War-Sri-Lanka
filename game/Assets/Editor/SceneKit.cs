@@ -21,6 +21,7 @@ namespace EchoesNorth.EditorTools
         public static void BuildAll()
         {
             PeopleBuilder.Build();
+            CampSceneBuilder.Build();
             CheckpointSceneBuilder.Build();
             // The first scene is the one the game starts with.
             EditorBuildSettings.scenes = Campaign.Missions.Select(m => new EditorBuildSettingsScene(ScenePath(m.Scene), true)).ToArray();
@@ -71,7 +72,7 @@ namespace EchoesNorth.EditorTools
             quality.renderPostProcessing = true;
             quality.antialiasing = AntialiasingMode.SubpixelMorphologicalAntiAliasing;
             camera.AddComponent<AudioListener>();
-            camera.AddComponent<CinemachineBrain>();
+            camera.AddComponent<CinemachineBrain>().DefaultBlend = new CinemachineBlendDefinition(CinemachineBlendDefinition.Styles.EaseInOut, 1.2f);
             var follow = View("Follow camera", 50);
             follow.Follow = target;
             var rig = follow.gameObject.AddComponent<CinemachineThirdPersonFollow>();
@@ -198,7 +199,7 @@ namespace EchoesNorth.EditorTools
         /// <summary>Gives everyone who can walk the sound of their own steps.</summary>
         public static void GiveSteps(string ground, params (Vector3 Middle, Vector3 Size, string Steps)[] floors)
         {
-            foreach (var person in Object.FindObjectsByType<Person>(FindObjectsSortMode.None))
+            foreach (var person in Object.FindObjectsByType<Person>())
             {
                 var feet = person.gameObject.AddComponent<Footsteps>();
                 feet.steps = Steps(ground);

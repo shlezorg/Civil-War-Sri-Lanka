@@ -1056,7 +1056,7 @@
       "status": "source"
     },
     "ui.prototype_note": {
-      "text": "Prototype. One mission so far.",
+      "text": "Early version. Two playable parts so far.",
       "status": "source"
     },
     "ui.translation_pending": {
@@ -1132,11 +1132,359 @@
       "status": "source"
     },
     "ui.results.next": {
-      "text": "Next mission",
+      "text": "Go on to the next part",
       "status": "source"
     },
     "ui.results.history": {
       "text": "What is known",
+      "status": "source"
+    },
+    "m01.n01": {
+      "text": "24 July 1983, before dawn. A small army camp in the Jaffna peninsula. Nimal has been a soldier for three weeks.",
+      "status": "source"
+    },
+    "m01.d04": {
+      "text": "Palm Two, this is Palm One. Answer, over.",
+      "status": "source"
+    },
+    "m01.n02": {
+      "text": "Only the hiss of the radio.",
+      "status": "source"
+    },
+    "m01.d05": {
+      "text": "Palm Two, this is Palm One. We are listening. Answer, over.",
+      "status": "source"
+    },
+    "m01.d06": {
+      "text": "Give me the handset, Nimal. Go and walk the round. Listening to nothing is harder than walking.",
+      "status": "source"
+    },
+    "m01.d07": {
+      "text": "They said they would be back by midnight.",
+      "status": "source"
+    },
+    "m01.d08": {
+      "text": "Then they are late, and I will shout at them when they come.",
+      "status": "source"
+    },
+    "m01.d09": {
+      "text": "Nineteen calls. I wrote down every one. Take the log to Lieutenant Asela. I do not want to be the one who carries it.",
+      "status": "source"
+    },
+    "m01.d10": {
+      "text": "Sir. The radio log. Nineteen calls, and no answer.",
+      "status": "source"
+    },
+    "m01.d11": {
+      "text": "I know. Headquarters telephoned. There was an ambush on the road.",
+      "status": "source"
+    },
+    "m01.d12": {
+      "text": "Thirteen of our men are dead.",
+      "status": "source"
+    },
+    "m01.d13": {
+      "text": "Thirteen, sir?",
+      "status": "source"
+    },
+    "m01.c01": {
+      "text": "What should I do, sir?",
+      "status": "source"
+    },
+    "m01.c02": {
+      "text": "Who did it, sir?",
+      "status": "source"
+    },
+    "m01.d14": {
+      "text": "Men with guns, in the dark. Not the people you can see from our gate. Hold on to that today, Nimal.",
+      "status": "source"
+    },
+    "m01.d15": {
+      "text": "Their things are in the barracks. Put each man's box on the long table, and be gentle. Their families will open them.",
+      "status": "source"
+    },
+    "m01.n03": {
+      "text": "An hour later.",
+      "status": "source"
+    },
+    "m01.d16": {
+      "text": "Ruwan. That is his box beside you.",
+      "status": "source"
+    },
+    "m01.c03": {
+      "text": "Put the lighter in. It should go home with him.",
+      "status": "source"
+    },
+    "m01.c04": {
+      "text": "Keep it. He would laugh at us for whispering.",
+      "status": "source"
+    },
+    "m01.d17": {
+      "text": "Yes. It belongs to his mother now.",
+      "status": "source"
+    },
+    "m01.d18": {
+      "text": "He would. I will take it to his mother myself, one day.",
+      "status": "source"
+    },
+    "m01.n04": {
+      "text": "Nimal writes the first name, and then the next. By the sixth, his hand has stopped shaking.",
+      "status": "source"
+    },
+    "m01.d19": {
+      "text": "When you have finished, count them. Then count them again. Nobody is to be left out.",
+      "status": "source"
+    },
+    "m01.n05": {
+      "text": "Thirteen names. Outside, men have begun to shout.",
+      "status": "source"
+    },
+    "m01.n06": {
+      "text": "First light.",
+      "status": "source"
+    },
+    "m01.d20": {
+      "text": "I am. What do they say they will do?",
+      "status": "source"
+    },
+    "m01.d21": {
+      "text": "They say somebody must pay for it, sir. They are looking at the village.",
+      "status": "source"
+    },
+    "m01.d22": {
+      "text": "And you, Nimal? What do you say?",
+      "status": "source"
+    },
+    "m01.c05": {
+      "text": "I want somebody to pay too, sir.",
+      "status": "source"
+    },
+    "m01.c06": {
+      "text": "I do not want to write any more names, sir.",
+      "status": "source"
+    },
+    "m01.d23": {
+      "text": "So do I. That is why neither of us should stand at that gate alone. Come with me.",
+      "status": "source"
+    },
+    "m01.d24": {
+      "text": "No. Nor do I. Come with me.",
+      "status": "source"
+    },
+    "m01.d25": {
+      "text": "Open the gate, sir. We know where to go.",
+      "status": "source"
+    },
+    "m01.d26": {
+      "text": "You know where a village is. You do not know who did this. There are children asleep in those houses.",
+      "status": "source"
+    },
+    "m01.d27": {
+      "text": "He was my friend, sir.",
+      "status": "source"
+    },
+    "m01.d28": {
+      "text": "He was mine too. If you go out now, it will not be for him. The gate stays shut.",
+      "status": "source"
+    },
+    "m01.n07": {
+      "text": "Nobody moves. Ruwan is looking at Nimal.",
+      "status": "source"
+    },
+    "m01.c07": {
+      "text": "Ruwan. Come and help me finish the book.",
+      "status": "source"
+    },
+    "m01.c08": {
+      "text": "Stand beside the lieutenant and say nothing",
+      "status": "source"
+    },
+    "m01.d29": {
+      "text": "My writing is worse than yours.",
+      "status": "source"
+    },
+    "m01.n08": {
+      "text": "Nimal stands beside the lieutenant. After a long time, Ruwan comes and stands there too.",
+      "status": "source"
+    },
+    "m01.n09": {
+      "text": "Across the road, the doors are closing. The village has been watching the soldiers at the gate, and it is afraid.",
+      "status": "source"
+    },
+    "m01.n10": {
+      "text": "The ledger closes on thirteen names.",
+      "status": "source"
+    },
+    "m01.r01": {
+      "text": "The generator coughs, but it runs.",
+      "status": "source"
+    },
+    "m01.r02": {
+      "text": "The water tank is half full.",
+      "status": "source"
+    },
+    "m01.r03": {
+      "text": "Across the road, the village is awake too. Lamps are burning behind the doors.",
+      "status": "source"
+    },
+    "m01.b01": {
+      "text": "A towel, folded in four.",
+      "status": "source"
+    },
+    "m01.b02": {
+      "text": "Letters, tied with string.",
+      "status": "source"
+    },
+    "m01.b03": {
+      "text": "A photograph, face down. Nimal leaves it that way.",
+      "status": "source"
+    },
+    "m01.b04": {
+      "text": "A new shirt, still in its paper.",
+      "status": "source"
+    },
+    "m01.b05": {
+      "text": "A tin of boot polish and half a comb.",
+      "status": "source"
+    },
+    "m01.b06": {
+      "text": "A letter that stops in the middle of a line.",
+      "status": "source"
+    },
+    "m01.b07": {
+      "text": "A cricket ball, worn smooth.",
+      "status": "source"
+    },
+    "m01.b08": {
+      "text": "A child's drawing of a house.",
+      "status": "source"
+    },
+    "m01.b09": {
+      "text": "A small mirror, wrapped in a sock.",
+      "status": "source"
+    },
+    "m01.b10": {
+      "text": "A bus ticket for a journey home on leave.",
+      "status": "source"
+    },
+    "m01.b11": {
+      "text": "Radio batteries, saved for the next match.",
+      "status": "source"
+    },
+    "m01.b12": {
+      "text": "A prayer book with a flower pressed in it.",
+      "status": "source"
+    },
+    "m01.h01": {
+      "text": "The camp, the ledger, the belongings and everyone who speaks in this mission are invented.",
+      "status": "source"
+    },
+    "m01.h02": {
+      "text": "Thirteen soldiers were killed in an LTTE ambush at Thirunelveli, near Jaffna, late on 23 July 1983.",
+      "status": "source"
+    },
+    "m01.h03": {
+      "text": "After the ambush, soldiers killed civilians in Thirunelveli.",
+      "status": "source"
+    },
+    "m01.h04": {
+      "text": "The ambush is widely described as the trigger for the violence against Tamil people that July. Many accounts also stress earlier causes and organisation.",
+      "status": "source"
+    },
+    "m01.h05": {
+      "text": "These notes are provisional. A historian has not reviewed them yet.",
+      "status": "source"
+    },
+    "ui.results.m01.title": {
+      "text": "The gate stayed shut",
+      "status": "source"
+    },
+    "ui.results.m01.asked_what_to_do": {
+      "text": "You asked what you could do. Asela will remember it.",
+      "status": "source"
+    },
+    "ui.results.m01.asked_who": {
+      "text": "You asked who did it. Asela had no name to give you.",
+      "status": "source"
+    },
+    "ui.results.m01.lighter_home": {
+      "text": "The lighter went home in its box.",
+      "status": "source"
+    },
+    "ui.results.m01.lighter_kept": {
+      "text": "Ruwan kept the lighter. He means to take it home himself.",
+      "status": "source"
+    },
+    "ui.results.m01.wanted_revenge": {
+      "text": "You told Asela the truth about your anger.",
+      "status": "source"
+    },
+    "ui.results.m01.no_more_names": {
+      "text": "You told Asela you did not want to write any more names.",
+      "status": "source"
+    },
+    "ui.results.m01.called_ruwan": {
+      "text": "You called Ruwan back to the book.",
+      "status": "source"
+    },
+    "ui.results.m01.stood_silent": {
+      "text": "You said nothing, and stood where it mattered.",
+      "status": "source"
+    },
+    "ui.prompt.generator": {
+      "text": "Check the generator",
+      "status": "source"
+    },
+    "ui.prompt.tank": {
+      "text": "Check the water tank",
+      "status": "source"
+    },
+    "ui.prompt.gate": {
+      "text": "Look through the gate",
+      "status": "source"
+    },
+    "ui.prompt.box": {
+      "text": "Carry the box to the table",
+      "status": "source"
+    },
+    "ui.prompt.write": {
+      "text": "Write the names",
+      "status": "source"
+    },
+    "ui.hint.walk.keys": {
+      "text": "Walk with W A S D or the arrow keys",
+      "status": "source"
+    },
+    "ui.hint.walk.gamepad": {
+      "text": "Walk with the left stick",
+      "status": "source"
+    },
+    "ui.hint.look.keys": {
+      "text": "Move the mouse to look around",
+      "status": "source"
+    },
+    "ui.hint.look.gamepad": {
+      "text": "Move the right stick to look around",
+      "status": "source"
+    },
+    "ui.hint.use.keys": {
+      "text": "Follow the mark, and press E when you are close",
+      "status": "source"
+    },
+    "ui.hint.use.gamepad": {
+      "text": "Follow the mark, and press X when you are close",
+      "status": "source"
+    },
+    "character.asela": {
+      "text": "Asela",
+      "status": "source"
+    },
+    "character.ruwan": {
+      "text": "Ruwan",
+      "status": "source"
+    },
+    "character.soldier": {
+      "text": "A soldier",
       "status": "source"
     }
   }

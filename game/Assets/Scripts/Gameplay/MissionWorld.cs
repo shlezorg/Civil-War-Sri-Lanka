@@ -41,6 +41,8 @@ namespace EchoesNorth.Gameplay
         public virtual void ObjectiveDone(string objective) { }
         /// <summary>True while a scene plays and the player cannot walk.</summary>
         public virtual bool HoldsPlayer => false;
+        /// <summary>How black the screen is, from 0 to 1, while time passes in the story.</summary>
+        public virtual float Darkness => 0;
         public virtual float EndingSeconds => 5;
         public virtual string? HintKey => null;
         public virtual (int Done, int Of)? Progress => null;

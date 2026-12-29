@@ -23,6 +23,8 @@ Last updated: 29 December 2026
 - [x] Detailed bus, road, hut, shelter, barrier, palms, water and sky
 - [x] One short mission from menu to results, with dialogue, a choice, three objectives, pause and saving
 - [x] Six automated play tests, passed in a Windows build
+- [x] Sound for walking, objects, vehicles and nature, with a volume setting
+- [x] First playable version of Mission 1, "Thirteen Names": a night camp, four objectives, four choices and provisional history notes
 - [x] Windows build, started on the development laptop
 
 ## Not done
@@ -34,11 +36,13 @@ Last updated: 29 December 2026
 - [ ] Documentation for the entry "Nero"
 - [ ] A native reader's confirmation that Sinhala and Tamil display correctly. The six sample strings look correct in screenshots.
 - [ ] Playthrough by three people who did not build it. The owner has played the first version, without the detailed art.
-- [ ] Gamepad test. The controls are written but no gamepad has been tried.
+- [ ] Gamepad test. A simulated gamepad passes the first part of Mission 1, but no real one has been tried.
 - [ ] Build tried on a computer without Unity
 - [ ] Performance measurement
 - [ ] Check of the clothes, uniform, bus and buildings against photographs of the period. The uniform has a modern cut, and the women's blouses and shoes are not right for 1984.
 - [ ] Moving faces and lips
-- [ ] Music, sound or voices
-- [ ] Any of the 30 campaign missions
+- [ ] A person's judgement of the sounds. They were measured, not listened to.
+- [ ] Music and voices
+- [ ] Mission 1 at final quality: subtitles for sounds, scene skip, translations, reviewed history
+- [ ] Missions 2 to 30
 - [ ] Multiplayer

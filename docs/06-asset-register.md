@@ -25,11 +25,11 @@ This list covers the 30 campaign missions, and none of them is built yet. Materi
 
 | Asset | Missions | Status |
 |---|---|---|
-| Army camp kit | 1 | Not started |
-| Radio hut interior | 1 | Not started |
-| Ledger prop | 1 | Not started |
-| Night palmyra skybox | 1 | Not started |
-| Generator and radio audio | 1 | Not started |
+| Army camp kit | 1 | First version in Mission 1 |
+| Radio hut interior | 1 | First version in Mission 1 |
+| Ledger prop | 1 | First version in Mission 1 |
+| Night palmyra skybox | 1 | First version in Mission 1 |
+| Generator and radio audio | 1 | First version in Mission 1 |
 | Colombo street kit | 2 | Not started |
 | School shelter interior | 2 | Not started |
 | Crowd audio without words | 2 | Not started |

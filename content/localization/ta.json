@@ -1138,6 +1138,354 @@
     "ui.results.history": {
       "text": "",
       "status": "untranslated"
+    },
+    "m01.n01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.n02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d05": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d06": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d07": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d08": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d09": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d10": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d11": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d12": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d13": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.c01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.c02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d14": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d15": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.n03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d16": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.c03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.c04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d17": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d18": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.n04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d19": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.n05": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.n06": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d20": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d21": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d22": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.c05": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.c06": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d23": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d24": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d25": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d26": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d27": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d28": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.n07": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.c07": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.c08": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.d29": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.n08": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.n09": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.n10": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.r01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.r02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.r03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b05": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b06": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b07": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b08": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b09": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b10": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b11": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.b12": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.h01": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.h02": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.h03": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.h04": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "m01.h05": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.m01.title": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.m01.asked_what_to_do": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.m01.asked_who": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.m01.lighter_home": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.m01.lighter_kept": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.m01.wanted_revenge": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.m01.no_more_names": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.m01.called_ruwan": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.results.m01.stood_silent": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.prompt.generator": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.prompt.tank": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.prompt.gate": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.prompt.box": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.prompt.write": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.hint.walk.keys": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.hint.walk.gamepad": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.hint.look.keys": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.hint.look.gamepad": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.hint.use.keys": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "ui.hint.use.gamepad": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "character.asela": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "character.ruwan": {
+      "text": "",
+      "status": "untranslated"
+    },
+    "character.soldier": {
+      "text": "",
+      "status": "untranslated"
     }
   }
 }

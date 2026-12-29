@@ -73,13 +73,16 @@ EYES = [(0, 285, 78, 460), (90, 384, 162, 460)]
 FACE = (150, 100, 310, 230)
 
 
-def head(path, skin, hat=None, eyes_at=EYES):
+def head(path, skin, hat=None, eyes_at=EYES, lift=1.0):
+    """`lift` brightens a picture that is too dark for its skin to be recognised."""
     a = load(path)
+    if lift != 1:
+        a[~area(*eyes_at)] *= lift
     el, et, er, eb = eyes_at[1]
     gy, gx = np.ogrid[:SIZE, :SIZE]
     ball = (gy - (et + eb) / 2 * SIZE / 460) ** 2 + (gx - (el + er) / 2 * SIZE / 460) ** 2 < (33 * SIZE / 460) ** 2
     inside = area(*eyes_at) & (ball | (a[..., 0] > a[..., 1] + 12))
-    hat_mask = area(*hat[0]) & ~looks_like_skin(a) & ~inside if hat else None
+    hat_mask = area(*hat[0]) & ~looks_like_skin(a if lift == 1 else blur(a, 6)) & ~inside if hat else None
     original = a.copy()
     gain = np.array(skin, np.float32) / original[cut(FACE)][looks_like_skin(original[cut(FACE)])].mean(0)
     a *= gain
@@ -119,28 +122,32 @@ def main(src, out):
         for b in boxes:
             tone(a, b, skin)
 
-    # Nimal: plain olive green, no camouflage, flags, names or unit badges.
-    f, skin = "Military_Male_02", (146, 98, 68)
-    a = load(src / f / "sm024_body_color_acu.tga")
-    boots = area((100, 320, 178, 460), (267, 320, 345, 460), (10, 175, 125, 212), (335, 175, 450, 212))
-    # The boots are cream, and the uniform around them is grey.
-    soft = blur(a, 6)
-    boots &= soft[..., 0] - soft[..., 2] > 17
-    boots |= area((112, 326, 139, 400), (102, 400, 150, 460), (150, 412, 165, 460), (165, 425, 192, 460),
-                  (321, 326, 347, 400), (310, 400, 361, 460), (295, 412, 310, 460), (268, 425, 295, 460))
-    hand_boxes = [(0, 385, 98, 460), (362, 385, 460, 460)]
-    skin_mask = area(*hand_boxes) & looks_like_skin(a)
-    cloth = ~boots & ~skin_mask & (light(a) > 6)
-    kept = a.copy()
-    hands(kept, hand_boxes, skin)
-    dye(a, cloth, OLIVE, 0.12, 30)
-    weave(a, cloth)
-    dye(a, boots, BLACK, 0.6)
-    a[skin_mask] = kept[skin_mask]
-    save(a, "nimal_body")
-    normal(f, "sm024_body", "nimal_body")
-    save(head(src / f / "sm024_head_color_acu.tga", skin, ([(0, 215, 460, 460)], OLIVE)), "nimal_head")
-    normal(f, "sm024_head", "nimal_head")
+    # Soldiers: plain olive green, no camouflage, flags, names or unit badges.
+    def soldier(f, stem, name, skin, green=OLIVE, lift=1.0):
+        a = load(src / f / f"{stem}_body_color_acu.tga")
+        boots = area((100, 320, 178, 460), (267, 320, 345, 460), (10, 175, 125, 212), (335, 175, 450, 212))
+        # The boots are cream, and the uniform around them is grey.
+        soft = blur(a, 6)
+        boots &= soft[..., 0] - soft[..., 2] > 17
+        boots |= area((112, 326, 139, 400), (102, 400, 150, 460), (150, 412, 165, 460), (165, 425, 192, 460),
+                      (321, 326, 347, 400), (310, 400, 361, 460), (295, 412, 310, 460), (268, 425, 295, 460))
+        hand_boxes = [(0, 385, 98, 460), (362, 385, 460, 460)]
+        skin_mask = area(*hand_boxes) & looks_like_skin(a * lift)
+        cloth = ~boots & ~skin_mask & (light(a) > 6)
+        kept = a * lift
+        hands(kept, hand_boxes, skin)
+        dye(a, cloth, green, 0.12, 30)
+        weave(a, cloth)
+        dye(a, boots, BLACK, 0.6)
+        a[skin_mask] = kept[skin_mask]
+        save(a, f"{name}_body")
+        normal(f, f"{stem}_body", f"{name}_body")
+        save(head(src / f / f"{stem}_head_color_acu.tga", skin, ([(0, 215, 460, 460)], green), lift=lift), f"{name}_head")
+        normal(f, f"{stem}_head", f"{name}_head")
+
+    soldier("Military_Male_02", "sm024", "nimal", (146, 98, 68))
+    soldier("Military_Male_05", "sm022", "asela", (140, 95, 68), (80, 86, 56))
+    soldier("Military_Male_06", "sm021", "ruwan", (122, 80, 57), (70, 78, 48), 1.9)
 
     # Men in the queue: shirt colour, trouser colour, hand boxes.
     men = [

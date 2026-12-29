@@ -9,7 +9,7 @@ using Random = System.Random;
 namespace EchoesNorth.EditorTools
 {
     /// <summary>Models the causeway, bus, hut, shelter, trees and small details from code.</summary>
-    public sealed class Scenery
+    public sealed partial class Scenery
     {
         private readonly Dictionary<string, Shapes> _shapes = new Dictionary<string, Shapes>();
         private readonly Dictionary<string, Material> _paint = new Dictionary<string, Material>();
@@ -379,7 +379,7 @@ namespace EchoesNorth.EditorTools
             }
         }
 
-        public void Palms(IEnumerable<Vector3> places)
+        public void Palms(IEnumerable<Vector3> places, string name = "Palmyra palms")
         {
             foreach (var place in places)
             {
@@ -406,7 +406,7 @@ namespace EchoesNorth.EditorTools
                 });
                 Solid("Palm trunk", place + Vector3.up * 2, new Vector3(0.5f, 4, 0.5f));
             }
-            Finish("Palmyra palms");
+            Finish(name);
         }
 
         /// <summary>One stiff, folded, fan-shaped palmyra leaf on its stalk.</summary>

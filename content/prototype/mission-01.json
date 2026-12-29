@@ -1,0 +1,342 @@
+{
+  "Schema": 1,
+  "Note": "Mission 1, first playable version. All dialogue and belongings are fictional. No real casualty is named.",
+  "ResultsTitleKey": "ui.results.m01.title",
+  "HistoryKeys": [
+    "m01.h01",
+    "m01.h02",
+    "m01.h03",
+    "m01.h04",
+    "m01.h05"
+  ],
+  "Mission": {
+    "Id": "m01",
+    "TitleKey": "m01.title",
+    "Objectives": [
+      {
+        "Id": "o01",
+        "Key": "m01.o01",
+        "Requires": []
+      },
+      {
+        "Id": "o02",
+        "Key": "m01.o02",
+        "Requires": [
+          "o01"
+        ]
+      },
+      {
+        "Id": "o03",
+        "Key": "m01.o03",
+        "Requires": [
+          "o02"
+        ]
+      },
+      {
+        "Id": "o04",
+        "Key": "m01.o04",
+        "Requires": [
+          "o03"
+        ]
+      }
+    ]
+  },
+  "Dialogues": [
+    {
+      "Id": "opening",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "",
+          "Key": "m01.n01",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "nimal",
+          "Key": "m01.d04",
+          "Next": "c"
+        },
+        {
+          "Id": "c",
+          "Speaker": "",
+          "Key": "m01.n02",
+          "Next": "d"
+        },
+        {
+          "Id": "d",
+          "Speaker": "nimal",
+          "Key": "m01.d05",
+          "Next": "e"
+        },
+        {
+          "Id": "e",
+          "Speaker": "ruwan",
+          "Key": "m01.d06",
+          "Next": "f"
+        },
+        {
+          "Id": "f",
+          "Speaker": "nimal",
+          "Key": "m01.d07",
+          "Next": "g"
+        },
+        {
+          "Id": "g",
+          "Speaker": "ruwan",
+          "Key": "m01.d08"
+        }
+      ]
+    },
+    {
+      "Id": "radio",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "ruwan",
+          "Key": "m01.d09"
+        }
+      ]
+    },
+    {
+      "Id": "asela",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "nimal",
+          "Key": "m01.d10",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "asela",
+          "Key": "m01.d11",
+          "Next": "c"
+        },
+        {
+          "Id": "c",
+          "Speaker": "asela",
+          "Key": "m01.d12",
+          "Next": "d"
+        },
+        {
+          "Id": "d",
+          "Speaker": "nimal",
+          "Key": "m01.d13",
+          "Choices": [
+            {
+              "Key": "m01.c01",
+              "Next": "f",
+              "Remember": "m01.asked_what_to_do"
+            },
+            {
+              "Key": "m01.c02",
+              "Next": "e",
+              "Remember": "m01.asked_who"
+            }
+          ]
+        },
+        {
+          "Id": "e",
+          "Speaker": "asela",
+          "Key": "m01.d14",
+          "Next": "f"
+        },
+        {
+          "Id": "f",
+          "Speaker": "asela",
+          "Key": "m01.d15",
+          "CompletesObjective": "o02"
+        }
+      ]
+    },
+    {
+      "Id": "ruwan",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "ruwan",
+          "Key": "m01.d02",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "nimal",
+          "Key": "m01.d16",
+          "Choices": [
+            {
+              "Key": "m01.c03",
+              "Next": "c",
+              "Remember": "m01.lighter_home"
+            },
+            {
+              "Key": "m01.c04",
+              "Next": "d",
+              "Remember": "m01.lighter_kept"
+            }
+          ]
+        },
+        {
+          "Id": "c",
+          "Speaker": "ruwan",
+          "Key": "m01.d17"
+        },
+        {
+          "Id": "d",
+          "Speaker": "ruwan",
+          "Key": "m01.d18"
+        }
+      ]
+    },
+    {
+      "Id": "ledger",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "asela",
+          "Key": "m01.d01",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "",
+          "Key": "m01.n04",
+          "Next": "c"
+        },
+        {
+          "Id": "c",
+          "Speaker": "asela",
+          "Key": "m01.d19",
+          "Next": "d"
+        },
+        {
+          "Id": "d",
+          "Speaker": "",
+          "Key": "m01.n05",
+          "CompletesObjective": "o03"
+        }
+      ]
+    },
+    {
+      "Id": "find",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "nimal",
+          "Key": "m01.d03",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "asela",
+          "Key": "m01.d20",
+          "Next": "c"
+        },
+        {
+          "Id": "c",
+          "Speaker": "nimal",
+          "Key": "m01.d21",
+          "Next": "d"
+        },
+        {
+          "Id": "d",
+          "Speaker": "asela",
+          "Key": "m01.d22",
+          "Choices": [
+            {
+              "Key": "m01.c05",
+              "Next": "e",
+              "Remember": "m01.wanted_revenge"
+            },
+            {
+              "Key": "m01.c06",
+              "Next": "f",
+              "Remember": "m01.no_more_names"
+            }
+          ]
+        },
+        {
+          "Id": "e",
+          "Speaker": "asela",
+          "Key": "m01.d23"
+        },
+        {
+          "Id": "f",
+          "Speaker": "asela",
+          "Key": "m01.d24"
+        }
+      ]
+    },
+    {
+      "Id": "gate",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "soldier",
+          "Key": "m01.d25",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "asela",
+          "Key": "m01.d26",
+          "Next": "c"
+        },
+        {
+          "Id": "c",
+          "Speaker": "ruwan",
+          "Key": "m01.d27",
+          "Next": "d"
+        },
+        {
+          "Id": "d",
+          "Speaker": "asela",
+          "Key": "m01.d28",
+          "Next": "e"
+        },
+        {
+          "Id": "e",
+          "Speaker": "",
+          "Key": "m01.n07",
+          "Choices": [
+            {
+              "Key": "m01.c07",
+              "Next": "f",
+              "Remember": "m01.called_ruwan"
+            },
+            {
+              "Key": "m01.c08",
+              "Next": "g",
+              "Remember": "m01.stood_silent"
+            }
+          ]
+        },
+        {
+          "Id": "f",
+          "Speaker": "ruwan",
+          "Key": "m01.d29",
+          "Next": "h"
+        },
+        {
+          "Id": "g",
+          "Speaker": "",
+          "Key": "m01.n08",
+          "Next": "h"
+        },
+        {
+          "Id": "h",
+          "Speaker": "",
+          "Key": "m01.n09",
+          "CompletesObjective": "o04"
+        }
+      ]
+    }
+  ]
+}

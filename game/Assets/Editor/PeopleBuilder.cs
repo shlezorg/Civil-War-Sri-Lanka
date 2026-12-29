@@ -19,9 +19,13 @@ namespace EchoesNorth.EditorTools
         {
             Directory.CreateDirectory(Made);
             var men = Controller("Men", "m_idle_neutral_02", "m_gestic_talk_neutral_01");
+            Controller("Sad", "m_gestic_listen_sad_01", "m_gestic_talk_sad_01", "m_sit_chair_gestic_thoughtful");
+            Controller("Angry", "m_idle_angry_01", "m_gestic_talk_nervous_01");
             var women = Controller("Women", "f_idle_neutral_01", "f_gestic_talk_neutral_01");
             var unwell = Controller("Unwell", "m_idle_cough_01", "m_gestic_talk_neutral_01");
             Character("nimal", men);
+            Character("asela", men);
+            Character("ruwan", men);
             Character("man1", men);
             Character("man2", men);
             Character("man3", men);
@@ -56,7 +60,7 @@ namespace EchoesNorth.EditorTools
             return kept;
         }
 
-        private static AnimatorController Controller(string name, string idle, string talk)
+        private static AnimatorController Controller(string name, string idle, string talk, string sit = "m_sit_chair_idle_neutral_01")
         {
             var path = Made + name + ".controller";
             AssetDatabase.DeleteAsset(path);
@@ -65,6 +69,7 @@ namespace EchoesNorth.EditorTools
             controller.AddParameter("Offset", AnimatorControllerParameterType.Float);
             controller.AddParameter("Talking", AnimatorControllerParameterType.Bool);
             controller.AddParameter("Seated", AnimatorControllerParameterType.Bool);
+            controller.AddParameter("Writing", AnimatorControllerParameterType.Bool);
             var machine = controller.layers[0].stateMachine;
 
             var move = controller.CreateBlendTreeInController("Move", out var tree);
@@ -87,9 +92,12 @@ namespace EchoesNorth.EditorTools
             var talking = machine.AddState("Talk");
             talking.motion = Clip(talk);
             var seated = machine.AddState("Seated");
-            seated.motion = Clip("m_sit_chair_idle_neutral_01");
+            seated.motion = Clip(sit);
+            var writing = machine.AddState("Writing");
+            writing.motion = Clip("m_documents_note");
             Link(move, talking, "Talking");
             Link(move, seated, "Seated");
+            Link(move, writing, "Writing");
             machine.defaultState = move;
             return controller;
         }

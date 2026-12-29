@@ -1,5 +1,5 @@
 .root { flex-grow: 1; color: rgb(240, 235, 222); font-size: 30px; }
-.screen { position: absolute; left: 0; right: 0; top: 0; bottom: 0; align-items: center; justify-content: center; background-color: rgba(18, 16, 13, 0.82); }
+.screen { position: absolute; left: 0; right: 0; top: 0; bottom: 0; align-items: center; justify-content: center; background-color: rgba(18, 16, 13, 0.7); }
 .title { font-size: 84px; margin-bottom: 8px; }
 .subtitle { font-size: 28px; color: rgb(200, 188, 164); margin-bottom: 44px; }
 .button { min-width: 520px; padding: 14px 32px; margin: 7px; font-size: 32px; color: rgb(240, 235, 222); background-color: rgba(70, 58, 42, 0.9); border-width: 3px; border-color: rgba(0, 0, 0, 0); border-radius: 6px; }
@@ -18,6 +18,7 @@
 .caption { max-width: 1200px; white-space: normal; -unity-text-align: middle-center; padding: 12px 26px; margin-bottom: 14px; font-size: 32px; background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
 .hint { padding: 12px 26px; margin-bottom: 14px; color: rgb(238, 196, 110); background-color: rgba(18, 16, 13, 0.7); border-radius: 6px; }
 .telling { font-size: 34px; white-space: normal; margin-bottom: 14px; -unity-font-style: italic; color: rgb(214, 204, 184); }
+.choice { font-size: 28px; white-space: normal; color: rgb(244, 190, 120); margin: 4px; }
 .done { font-size: 30px; white-space: normal; margin-bottom: 8px; }
 .heading { margin-top: 22px; color: rgb(238, 196, 110); }
 .history { max-width: 1250px; font-size: 25px; white-space: normal; -unity-text-align: middle-center; color: rgb(214, 204, 184); margin: 5px; }

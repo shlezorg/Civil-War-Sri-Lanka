@@ -7,7 +7,7 @@ namespace EchoesNorth.Gameplay
     public sealed class Person : MonoBehaviour
     {
         private static readonly int SpeedId = Animator.StringToHash("Speed"), TalkingId = Animator.StringToHash("Talking"),
-            SeatedId = Animator.StringToHash("Seated"), OffsetId = Animator.StringToHash("Offset");
+            SeatedId = Animator.StringToHash("Seated"), WritingId = Animator.StringToHash("Writing"), OffsetId = Animator.StringToHash("Offset");
 
         private Animator _animator = null!;
         private Vector3 _last;
@@ -16,6 +16,7 @@ namespace EchoesNorth.Gameplay
         /// <summary>Metres per second, smoothed.</summary>
         public float Pace => _speed;
         public bool Talking { set => _animator.SetBool(TalkingId, value); }
+        public bool Writing { set => _animator.SetBool(WritingId, value); }
         public bool Seated { set => _animator.SetBool(SeatedId, value); }
 
         private void Awake()

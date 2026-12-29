@@ -14,107 +14,14 @@ using UnityEngine.UIElements;
 
 namespace EchoesNorth.PlayTests
 {
-    /// <summary>Plays the prototype in the real scene. Pictures go to game/Logs/Screens for a person to look at.</summary>
-    public class PrototypeTests
+    /// <summary>Plays the checkpoint scene.</summary>
+    public class PrototypeTests : PlayTest
     {
-        private string _saves;
-        private GameController _game;
         private CheckpointWorld _world;
-        private Transform _nimal;
-        private Keyboard _keyboard;
-        private float _walked;
 
-        [UnitySetUp]
-        public IEnumerator SetUp()
-        {
-            _walked = 0;
-            _saves = Path.Combine(Path.GetTempPath(), "echoes-play-" + Guid.NewGuid());
-            GameController.SaveFolderOverride = _saves;
-            InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
-#if UNITY_EDITOR
-            InputSystem.settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
-#endif
-            _keyboard = InputSystem.AddDevice<Keyboard>("Test keyboard");
-            yield return Load();
-        }
+        protected override string SceneName => "Checkpoint";
 
-        [UnityTearDown]
-        public IEnumerator TearDown()
-        {
-            InputSystem.RemoveDevice(_keyboard);
-            Time.timeScale = 1;
-            GameController.SaveFolderOverride = null;
-            if (Directory.Exists(_saves)) Directory.Delete(_saves, true);
-            yield return null;
-        }
-
-        private IEnumerator Load()
-        {
-            yield return SceneManager.LoadSceneAsync("Checkpoint");
-            yield return null;
-            _game = UnityEngine.Object.FindAnyObjectByType<GameController>();
-            _world = UnityEngine.Object.FindAnyObjectByType<CheckpointWorld>();
-            _nimal = UnityEngine.Object.FindAnyObjectByType<PlayerMovement>().transform;
-        }
-
-        private void Hold(params Key[] keys) => InputSystem.QueueStateEvent(_keyboard, new KeyboardState(keys));
-
-        private IEnumerator Tap(Key key)
-        {
-            Hold(key);
-            yield return null;
-            yield return null;
-            Hold();
-            yield return null;
-        }
-
-        /// <summary>Walks with the real keys, steering by the camera direction, until close to the place.</summary>
-        private IEnumerator WalkTo(Vector3 place, float near)
-        {
-            var until = Time.time + 30;
-            var last = _nimal.position;
-            while (Vector3.ProjectOnPlane(place - _nimal.position, Vector3.up).magnitude > near)
-            {
-                Assert.Less(Time.time, until, $"Could not walk to {place}. Stopped at {_nimal.position}.");
-                var way = Quaternion.Inverse(Quaternion.Euler(0, Camera.main.transform.eulerAngles.y, 0)) * (place - _nimal.position).normalized;
-                Hold(new[] { (way.z > 0.38f, Key.W), (way.z < -0.38f, Key.S), (way.x > 0.38f, Key.D), (way.x < -0.38f, Key.A) }
-                    .Where(k => k.Item1).Select(k => k.Item2).ToArray());
-                yield return null;
-                _walked += (_nimal.position - last).magnitude;
-                last = _nimal.position;
-            }
-            Hold();
-            yield return null;
-            yield return null;
-        }
-
-        private IEnumerator Picture(string name)
-        {
-            for (var i = 0; i < 4; i++) yield return null;
-            var folder = Path.Combine(Application.dataPath, "..", "Logs", "Screens");
-            Directory.CreateDirectory(folder);
-            var panel = UnityEngine.Object.FindAnyObjectByType<UIDocument>().panelSettings;
-            var target = new RenderTexture(1920, 1080, 24);
-            var camera = Camera.main;
-            camera.targetTexture = target;
-            camera.Render();
-            camera.targetTexture = null;
-            panel.targetTexture = target;
-            panel.clearColor = false;
-            panel.clearDepthStencil = true;
-            yield return null;
-            // WaitForEndOfFrame never returns in batch mode, so wait for whole frames.
-            yield return null;
-            RenderTexture.active = target;
-            var image = new Texture2D(1920, 1080, TextureFormat.RGB24, false);
-            image.ReadPixels(new Rect(0, 0, 1920, 1080), 0, 0);
-            RenderTexture.active = null;
-            panel.targetTexture = null;
-            File.WriteAllBytes(Path.Combine(folder, name + ".png"), image.EncodeToPNG());
-            UnityEngine.Object.Destroy(image);
-            target.Release();
-            yield return null;
-        }
+        protected override void Loaded() => _world = UnityEngine.Object.FindAnyObjectByType<CheckpointWorld>();
 
         [UnityTest, Timeout(180000)]
         public IEnumerator The_mission_can_be_played_from_menu_to_results_with_the_keyboard()
@@ -249,8 +156,14 @@ namespace EchoesNorth.PlayTests
                 Assert.Ignore("Menus need a focused window. This test runs in the Windows build.");
             for (var i = 0; i < 5; i++) yield return null;
             yield return Tap(Key.Enter);
-            for (var i = 0; i < 5; i++) yield return null;
-            Assert.AreEqual(GameState.Playing, _game.State);
+            for (var until = Time.time + 20; SceneManager.GetActiveScene().name != "Camp" && Time.time < until;) yield return null;
+            yield return null;
+            yield return null;
+            Find();
+            Assert.AreEqual("m01", _game.Mission.Id);
+            Assert.AreEqual(GameState.Dialogue, _game.State, "A new game begins with the opening of Mission 1.");
+            yield return Tap(Key.Enter);
+            Assert.AreEqual("b", _game.Dialogue.Current.Id, "Enter must move the conversation on.");
         }
 
         [UnityTest]

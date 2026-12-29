@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Text.Json;
+using System.Text.RegularExpressions;
 using EchoesNorth.Content;
 using EchoesNorth.Core;
 using Xunit;
@@ -194,6 +196,43 @@ namespace EchoesNorth.Tests
         {
             Store.Save(new SaveData { Version = SaveData.CurrentVersion + 1 });
             Assert.Equal(LoadStatus.FromNewerGame, Store.Load().Status);
+        }
+    }
+
+    /// <summary>
+    /// Mission 1 follows the deaths of thirteen real soldiers. None of them may be named, and nobody else either,
+    /// except the three invented characters. A new word with a capital letter fails until a person has looked at it.
+    /// </summary>
+    public class MissionOneTextTests
+    {
+        private const string Known = @"
+            Nimal Asela Ruwan Lieutenant Sir July Jaffna Thirunelveli LTTE Tamil Palm One Two
+            Across After An And Answer By Collect Come Find First Give Go He Headquarters Hold If It Keep
+            Lamps Learn Letters Listening Many Men My Names Nineteen No Nobody Nor Not Only Open Outside Put
+            Radio So Somebody Stand Take That The Their Then There These They Thirteen We What When Who Write
+            Yes You";
+
+        [Fact]
+        public void Nobody_real_is_named()
+        {
+            var known = Known.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries).ToHashSet();
+            var file = JsonDocument.Parse(File.ReadAllText(Path.Combine(Repo.Content, "localization", "en.json")));
+            var unknown = file.RootElement.GetProperty("entries").EnumerateObject()
+                .Where(e => e.Name.StartsWith("m01.") || e.Name.StartsWith("ui.results.m01"))
+                .SelectMany(e => Regex.Matches(e.Value.GetProperty("text").GetString()!, @"\b[A-Z][A-Za-z]+").Select(m => m.Value))
+                .Where(w => !known.Contains(w));
+            Assert.Empty(unknown);
+        }
+
+        [Fact]
+        public void Every_line_of_the_mission_has_a_text()
+        {
+            var mission = JsonContent.LoadMission(Path.Combine(Repo.Content, "prototype", "mission-01.json"));
+            var keys = mission.Dialogues.SelectMany(d => d.Nodes).SelectMany(n => n.Choices.Select(c => c.Key).Append(n.Key))
+                .Concat(mission.Mission.Objectives.Select(o => o.Key))
+                .Concat(mission.Dialogues.SelectMany(d => d.Nodes).SelectMany(n => n.Choices).Select(c => "ui.results." + c.Remember));
+            var entries = JsonDocument.Parse(File.ReadAllText(Path.Combine(Repo.Content, "localization", "en.json"))).RootElement.GetProperty("entries");
+            Assert.All(keys, k => Assert.True(entries.TryGetProperty(k, out _), k));
         }
     }
 }

@@ -22,7 +22,7 @@ namespace EchoesNorth.UI
         private static readonly string[] Languages = { "si", "ta", "en" };
         private static readonly string[] LanguageNames = { "සිංහල", "தமிழ்", "English" };
 
-        private VisualElement _root = null!, _markers = null!;
+        private VisualElement _root = null!, _markers = null!, _dark = null!;
         private readonly Dictionary<string, FontAsset> _fonts = new Dictionary<string, FontAsset>();
         private GameState _drawn;
         private string? _confirm;
@@ -38,7 +38,7 @@ namespace EchoesNorth.UI
 
             var document = GetComponent<UIDocument>().rootVisualElement;
             document.styleSheets.Add(style);
-            foreach (var layer in new[] { _markers = new VisualElement { pickingMode = PickingMode.Ignore }, _root = new VisualElement() })
+            foreach (var layer in new[] { _dark = new VisualElement { pickingMode = PickingMode.Ignore }, _markers = new VisualElement { pickingMode = PickingMode.Ignore }, _root = new VisualElement() })
             {
                 layer.AddToClassList("root");
                 layer.StretchToParentSize();
@@ -52,6 +52,7 @@ namespace EchoesNorth.UI
         /// <summary>Keeps a small mark over each place the objective points to, or at the edge when it is out of view.</summary>
         private void LateUpdate()
         {
+            _dark.style.backgroundColor = new Color(0, 0, 0, game.Darkness);
             var camera = Camera.main;
             var used = 0;
             if (camera != null && _root.panel != null)
@@ -176,8 +177,10 @@ namespace EchoesNorth.UI
         private void DrawResults()
         {
             var screen = Screen(game.Content.ResultsTitleKey, game.Mission.TitleKey);
-            foreach (var objective in game.Mission.Objectives) Add(screen, "done", "•  " + T(objective.Key));
-            foreach (var choice in game.RememberedChoices) Add(screen, "message", T("ui.results." + choice));
+            var choices = game.RememberedChoices.ToList();
+            // What the player chose says more than a list of finished tasks.
+            if (choices.Count < 2) foreach (var objective in game.Mission.Objectives) Add(screen, "done", "•  " + T(objective.Key));
+            foreach (var choice in choices) Add(screen, "choice", T("ui.results." + choice));
             if (game.Content.HistoryKeys.Count > 0)
             {
                 Add(screen, "heading", T("ui.results.history"));
