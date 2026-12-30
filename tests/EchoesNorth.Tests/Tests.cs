@@ -132,7 +132,7 @@ namespace EchoesNorth.Tests
         {
             var l = Repo.Languages;
             var keys = JsonDocument.Parse(File.ReadAllText(Path.Combine(Repo.Content, "localization", "en.json"))).RootElement.GetProperty("entries")
-                .EnumerateObject().Select(e => e.Name).Where(k => k.StartsWith("m01.") || k.StartsWith("m02.") || k.StartsWith("p01.") || k.StartsWith("ui."));
+                .EnumerateObject().Select(e => e.Name).Where(k => k.StartsWith("m01.") || k.StartsWith("m02.") || k.StartsWith("m03.") || k.StartsWith("p01.") || k.StartsWith("ui."));
             l.Language = "si";
             Assert.All(keys, k => Assert.False(l.Get(k).IsFallback, k));
         }
@@ -238,9 +238,12 @@ namespace EchoesNorth.Tests
             Arul Kamala Gunapala Selvam Amma Mister Black Wellawatte Colombo Borella Monday Muslim Mother Gunapala Anti August
             A Groups Some Others For Go Is It Nor Two The Then Three Slowly Stay Yesterday Today People Nobody That Tell
             Witnesses Nothing Morning Of Leave Reports How In At Hundreds Hey Which Please Everyone Good Is Mother Papers Add Reach Persuade
-            Guide Record Whose Too Come Why By Sinhalese Reported I He";
+            Guide Record Whose Too Come Why By Sinhalese Reported I He
+            All Because Everybody Half Help Her His Interpret Kaathirungal Let Mannik Mannikkavum Maps Nandri Neither Newspapers
+            Northern November Now On Orders Pogalam Province Say Settle She Since Sinhala So Take Teach Thanneer There These
+            They Twice Water We What Hindu October When Word You Your";
 
-        [Theory, InlineData("m01"), InlineData("m02")]
+        [Theory, InlineData("m01"), InlineData("m02"), InlineData("m03")]
         public void Nobody_real_is_named(string mission)
         {
             var known = KnownIn(mission).Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries).ToHashSet();
@@ -252,24 +255,25 @@ namespace EchoesNorth.Tests
             Assert.Empty(unknown);
         }
 
-        [Theory, InlineData("mission-01.json"), InlineData("mission-02.json")]
+        [Theory, InlineData("mission-01.json"), InlineData("mission-02.json"), InlineData("mission-03.json")]
         public void Every_line_of_the_mission_has_a_text(string file)
         {
             var mission = JsonContent.LoadMission(Path.Combine(Repo.Content, "prototype", file));
             var keys = mission.Dialogues.SelectMany(d => d.Nodes).SelectMany(n => n.Choices.Select(c => c.Key).Append(n.Key))
                 .Concat(mission.Mission.Objectives.Select(o => o.Key))
-                .Concat(mission.Dialogues.SelectMany(d => d.Nodes).SelectMany(n => n.Choices).Select(c => "ui.results." + c.Remember));
+                .Concat(mission.Dialogues.SelectMany(d => d.Nodes).SelectMany(n => n.Choices).Where(c => c.Remember != null).Select(c => "ui.results." + c.Remember));
             var entries = JsonDocument.Parse(File.ReadAllText(Path.Combine(Repo.Content, "localization", "en.json"))).RootElement.GetProperty("entries");
             Assert.All(keys, k => Assert.True(entries.TryGetProperty(k, out _), k));
         }
 
-        [Fact]
-        public void A_line_that_is_spoken_in_Tamil_has_Tamil_words()
+        [Theory, InlineData("mission-02.json"), InlineData("mission-03.json")]
+        public void A_line_that_is_spoken_in_Tamil_has_Tamil_words(string file)
         {
             var tamil = JsonDocument.Parse(File.ReadAllText(Path.Combine(Repo.Content, "localization", "ta.json"))).RootElement.GetProperty("entries");
-            var mission = JsonContent.LoadMission(Path.Combine(Repo.Content, "prototype", "mission-02.json"));
+            var mission = JsonContent.LoadMission(Path.Combine(Repo.Content, "prototype", file));
             Assert.Equal("arul", mission.Hero);
-            var spoken = mission.Dialogues.SelectMany(d => d.Nodes).Where(n => n.Spoken == "ta").SelectMany(n => n.Choices.Select(c => c.Key).Append(n.Key)).ToList();
+            var spoken = mission.Dialogues.SelectMany(d => d.Nodes)
+                .SelectMany(n => n.Choices.Select(c => (c.Key, Spoken: c.Spoken ?? n.Spoken)).Append((n.Key, n.Spoken))).Where(l => l.Spoken == "ta").Select(l => l.Key).ToList();
             Assert.NotEmpty(spoken);
             Assert.All(spoken, k => Assert.Matches(@"[\u0B80-\u0BFF]", tamil.GetProperty(k).GetProperty("text").GetString()!));
         }

@@ -739,6 +739,15 @@
       "kind": "news",
       "note": "Later recollections of neighbours who sheltered Tamil families.",
       "read_status": "search_summary_only"
+    },
+    {
+      "id": "S83",
+      "title": "Jaffna Today, two parts, by S. Parthasarathy",
+      "publisher": "The Hindu, 16 and 18 October 1984, reprinted by Ilankai Tamil Sangam in 2004",
+      "url": "https://sangam.org/?p=23297",
+      "kind": "news",
+      "note": "The reporter saw identity cards checked on the train to the north. The reprint is on a partisan site, and the newspaper itself was not seen.",
+      "read_status": "search_summary_only"
     }
   ]
 }

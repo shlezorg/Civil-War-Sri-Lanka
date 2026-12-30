@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter
 
 OLIVE, BLACK = (74, 80, 50), (30, 28, 27)
 SIZE = 2048
@@ -104,6 +104,43 @@ def head(path, skin, hat=None, eyes_at=EYES, lift=1.0):
         dye(a, hat_mask, hat[1], 0.12, 30)
         weave(a, hat_mask)
     return a
+
+
+def boy(src, out):
+    """A schoolboy: plain white shirt and blue shorts. The number on the shirt goes."""
+    skin_gain = np.array([1.58, 1.52, 1.46], np.float32)
+
+    def lighter(a):
+        # Palms and nails are bright already, so they are lifted less.
+        much = np.clip((150 - light(a)) / 90, 0, 1)[..., None]
+        return a * (1 + (skin_gain - 1) * much)
+
+    body = load(src / "Male_Child_02" / "cm012_body_color.tga")
+    collar = area((190, 178, 270, 248)) & (blur(light(body), 3) < 70)
+    shorts = area((0, 0, 131, 107), (329, 0, 460, 107))
+    shirt = area((147, 0, 313, 412), (0, 197, 140, 279), (320, 197, 460, 279)) & ~collar
+    bare = ~shirt & ~shorts & ~area((108, 320, 150, 392), (310, 320, 352, 392))
+    body[bare] = lighter(body)[bare]
+    # The number and the dark edge of the shirt become as bright as the cloth around them.
+    printed = shirt & (blur((np.abs(light(body) - np.median(light(body)[shirt])) > 16) * 255.0, 6) > 25)
+    body[printed] = np.median(body[shirt], axis=0)
+    dye(body, shirt, (214, 212, 204), 0.30, 34)
+    dye(body, shorts, (44, 58, 104), 0.7)
+    weave(body, shirt | shorts, 3)
+
+    head = load(src / "Male_Child_02" / "cm012_head_color.tga")
+    line = [(0, 0), (460, 0), (460, 195), (385, 172), (374, 132), (338, 122), (322, 84), (308, 62), (232, 54), (152, 62), (138, 84), (122, 122), (86, 132), (75, 172), (0, 195)]
+    drawn = Image.new("L", (SIZE, SIZE))
+    ImageDraw.Draw(drawn).polygon([(x * SIZE / 460, y * SIZE / 460) for x, y in line], fill=255)
+    hair = np.asarray(drawn.filter(ImageFilter.GaussianBlur(26))).astype(np.float32)[..., None] / 255
+    dark = light(head)[..., None] * np.array([0.46, 0.41, 0.38], np.float32)
+    eyes = area((0, 282, 92, 460), (91, 386, 162, 460))
+    painted = lighter(head) * (1 - hair) + dark * hair
+    painted[eyes] = head[eyes]
+    for a, part in ((body, "body"), (painted, "head")):
+        Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(out / f"kugan_{part}.jpg", quality=92)
+        n = load(src / "Male_Child_02" / f"cm012_{part}_normal.tga")
+        Image.fromarray(n.astype(np.uint8)).resize((1024, 1024), Image.LANCZOS).save(out / f"kugan_{part}_normal.png")
 
 
 def main(src, out):
@@ -209,3 +246,4 @@ def main(src, out):
 
 if __name__ == "__main__":
     main(Path(sys.argv[1]), Path(sys.argv[2]))
+    boy(Path(sys.argv[1]), Path(sys.argv[2]))

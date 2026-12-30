@@ -23,6 +23,7 @@ namespace EchoesNorth.EditorTools
             PeopleBuilder.Build();
             CampSceneBuilder.Build();
             LaneSceneBuilder.Build();
+            CausewaySceneBuilder.Build();
             CheckpointSceneBuilder.Build();
             // The first scene is the one the game starts with.
             EditorBuildSettings.scenes = Campaign.Missions.Select(m => new EditorBuildSettingsScene(ScenePath(m.Scene), true)).ToArray();

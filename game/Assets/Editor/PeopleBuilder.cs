@@ -29,6 +29,7 @@ namespace EchoesNorth.EditorTools
             Character("man1", men);
             Character("man2", men);
             Character("man3", men);
+            Character("kugan", men);
             Character("sickman", unwell, "sarong_blue", false);
             Character("yogarani", women, "saree_rose", true);
             Character("woman2", women, "saree_gold", true);

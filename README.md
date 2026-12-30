@@ -2,7 +2,7 @@
 
 A story-driven 3D historical drama set in Sri Lanka between 1983 and 2009, for 1 to 10 players. It is about people, memory and consequences. It is not a combat simulator.
 
-**Status: early development. The first versions of Mission 1 and Mission 2 and one trial scene can be played, with Sinhala voices, Sinhala text and small English subtitles. The Sinhala is a draft that no reader has reviewed. The other 28 campaign missions are not built yet.** See [STATUS.md](STATUS.md) for what is done and what is not.
+**Status: early development. The first versions of Missions 1, 2 and 3 and one trial scene can be played, with Sinhala voices, Sinhala text and small English subtitles. The Sinhala is a draft that no reader has reviewed. The other 28 campaign missions are not built yet.** See [STATUS.md](STATUS.md) for what is done and what is not.
 
 ## Documents
 

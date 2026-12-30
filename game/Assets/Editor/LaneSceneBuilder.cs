@@ -164,7 +164,7 @@ namespace EchoesNorth.EditorTools
             CampSceneBuilder.Face(Person(model, name, at, yaw), head, shade).transform;
 
         /// <summary>Gives the cloth of a saree another colour.</summary>
-        private static void Tint(Transform person, string name, Color colour)
+        public static void Tint(Transform person, string name, Color colour)
         {
             foreach (var view in person.GetComponentsInChildren<SkinnedMeshRenderer>())
                 view.sharedMaterials = view.sharedMaterials.Select(m =>

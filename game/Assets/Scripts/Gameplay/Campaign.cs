@@ -10,6 +10,7 @@ namespace EchoesNorth.Gameplay
         {
             ("m01", "Camp", "mission-01.json"),
             ("m02", "Lane", "mission-02.json"),
+            ("m03", "Causeway", "mission-03.json"),
             // A trial scene from the time of Mission 3. It is not one of the 30 missions.
             ("p01", "Checkpoint", "checkpoint.json")
         };

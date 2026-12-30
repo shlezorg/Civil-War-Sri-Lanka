@@ -1,0 +1,403 @@
+{
+  "Schema": 1,
+  "Note": "Mission 3, first playable version. The checkpoint and everybody at it are fictional. Wrong translations can always be repaired.",
+  "Hero": "arul",
+  "ResultsTitleKey": "ui.results.m03.title",
+  "HistoryKeys": [
+    "m03.h01",
+    "m03.h02",
+    "m03.h03",
+    "m03.h04",
+    "m03.h05"
+  ],
+  "Mission": {
+    "Id": "m03",
+    "TitleKey": "m03.title",
+    "Objectives": [
+      {
+        "Id": "o01",
+        "Key": "m03.o01",
+        "Requires": []
+      },
+      {
+        "Id": "o02",
+        "Key": "m03.o02",
+        "Requires": [
+          "o01"
+        ]
+      },
+      {
+        "Id": "o03",
+        "Key": "m03.o03",
+        "Requires": [
+          "o02"
+        ]
+      },
+      {
+        "Id": "o04",
+        "Key": "m03.o04",
+        "Requires": [
+          "o03"
+        ]
+      }
+    ]
+  },
+  "Dialogues": [
+    {
+      "Id": "film",
+      "Start": "f1",
+      "Nodes": [
+        {
+          "Id": "f1",
+          "Speaker": "",
+          "Key": "m03.i01",
+          "Next": "f2"
+        },
+        {
+          "Id": "f2",
+          "Speaker": "",
+          "Key": "m03.i02",
+          "Next": "f3"
+        },
+        {
+          "Id": "f3",
+          "Speaker": "",
+          "Key": "m03.i03",
+          "Next": "f4"
+        },
+        {
+          "Id": "f4",
+          "Speaker": "",
+          "Key": "m03.i04",
+          "Next": "f5"
+        },
+        {
+          "Id": "f5",
+          "Speaker": "",
+          "Key": "m03.i05",
+          "Next": "f6"
+        },
+        {
+          "Id": "f6",
+          "Speaker": "",
+          "Key": "m03.i06",
+          "Next": "f7"
+        },
+        {
+          "Id": "f7",
+          "Speaker": "",
+          "Key": "m03.title"
+        }
+      ]
+    },
+    {
+      "Id": "opening",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "",
+          "Key": "m03.n01",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "nimal",
+          "Key": "m03.d04",
+          "Next": "c"
+        },
+        {
+          "Id": "c",
+          "Speaker": "arul",
+          "Key": "m03.d05"
+        }
+      ]
+    },
+    {
+      "Id": "fish",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "fish",
+          "Key": "m03.d06",
+          "Spoken": "ta",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "nimal",
+          "Key": "m03.d07",
+          "Choices": [
+            {
+              "Key": "m03.c01",
+              "Next": "e",
+              "Remember": "m03.fish_all"
+            },
+            {
+              "Key": "m03.c02",
+              "Next": "c",
+              "Remember": "m03.fish_short"
+            }
+          ]
+        },
+        {
+          "Id": "c",
+          "Speaker": "nimal",
+          "Key": "m03.d08",
+          "Next": "d"
+        },
+        {
+          "Id": "d",
+          "Speaker": "fish",
+          "Key": "m03.d09",
+          "Spoken": "ta",
+          "Next": "f"
+        },
+        {
+          "Id": "f",
+          "Speaker": "arul",
+          "Key": "m03.c01",
+          "Next": "e"
+        },
+        {
+          "Id": "e",
+          "Speaker": "nimal",
+          "Key": "m03.d10"
+        }
+      ]
+    },
+    {
+      "Id": "bride",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "nimal",
+          "Key": "m03.d11",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "bride",
+          "Key": "m03.d12",
+          "Spoken": "ta",
+          "Choices": [
+            {
+              "Key": "m03.c03",
+              "Next": "e",
+              "Remember": "m03.bride_told",
+              "Spoken": "si"
+            },
+            {
+              "Key": "m03.c04",
+              "Next": "c",
+              "Remember": "m03.bride_order"
+            }
+          ]
+        },
+        {
+          "Id": "c",
+          "Speaker": "bride",
+          "Key": "m03.d13",
+          "Spoken": "ta",
+          "Next": "d"
+        },
+        {
+          "Id": "d",
+          "Speaker": "arul",
+          "Key": "m03.d14",
+          "Next": "e"
+        },
+        {
+          "Id": "e",
+          "Speaker": "nimal",
+          "Key": "m03.d15"
+        }
+      ]
+    },
+    {
+      "Id": "wife",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "wife",
+          "Key": "m03.d16",
+          "Spoken": "ta",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "nimal",
+          "Key": "m03.d17",
+          "Choices": [
+            {
+              "Key": "m03.c05",
+              "Next": "e",
+              "Remember": "m03.sick_all"
+            },
+            {
+              "Key": "m03.c06",
+              "Next": "c",
+              "Remember": "m03.sick_short"
+            }
+          ]
+        },
+        {
+          "Id": "c",
+          "Speaker": "nimal",
+          "Key": "m03.d18",
+          "Next": "d"
+        },
+        {
+          "Id": "d",
+          "Speaker": "arul",
+          "Key": "m03.d19",
+          "Next": "e"
+        },
+        {
+          "Id": "e",
+          "Speaker": "nimal",
+          "Key": "m03.d20",
+          "Next": "f"
+        },
+        {
+          "Id": "f",
+          "Speaker": "arul",
+          "Key": "m03.d21"
+        }
+      ]
+    },
+    {
+      "Id": "books",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "soldier",
+          "Key": "m03.d22",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "kugan",
+          "Key": "m03.d23",
+          "Spoken": "ta",
+          "Next": "c"
+        },
+        {
+          "Id": "c",
+          "Speaker": "yogarani",
+          "Key": "m03.d01",
+          "Spoken": "ta",
+          "Choices": [
+            {
+              "Key": "m03.c07",
+              "Next": "d",
+              "Remember": "m03.book_world",
+              "Spoken": "si"
+            },
+            {
+              "Key": "m03.c08",
+              "Next": "d",
+              "Remember": "m03.book_read",
+              "Spoken": "si"
+            }
+          ]
+        },
+        {
+          "Id": "d",
+          "Speaker": "soldier",
+          "Key": "m03.d24",
+          "Next": "e"
+        },
+        {
+          "Id": "e",
+          "Speaker": "arul",
+          "Key": "m03.d02",
+          "CompletesObjective": "o03"
+        }
+      ]
+    },
+    {
+      "Id": "words",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "nimal",
+          "Key": "m03.d03",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "yogarani",
+          "Key": "m03.d25",
+          "Spoken": "ta",
+          "Next": "c"
+        },
+        {
+          "Id": "c",
+          "Speaker": "nimal",
+          "Key": "m03.d26",
+          "Choices": [
+            {
+              "Key": "m03.c09",
+              "Next": "e",
+              "Spoken": "ta"
+            },
+            {
+              "Key": "m03.c10",
+              "Next": "d",
+              "Spoken": "ta"
+            }
+          ]
+        },
+        {
+          "Id": "d",
+          "Speaker": "arul",
+          "Key": "m03.d27",
+          "Next": "e"
+        },
+        {
+          "Id": "e",
+          "Speaker": "nimal",
+          "Key": "m03.d28",
+          "Choices": [
+            {
+              "Key": "m03.c11",
+              "Next": "g",
+              "Spoken": "ta"
+            },
+            {
+              "Key": "m03.c12",
+              "Next": "f",
+              "Spoken": "ta"
+            }
+          ]
+        },
+        {
+          "Id": "f",
+          "Speaker": "arul",
+          "Key": "m03.d29",
+          "Next": "g"
+        },
+        {
+          "Id": "g",
+          "Speaker": "nimal",
+          "Key": "m03.d30",
+          "Spoken": "ta",
+          "Next": "h"
+        },
+        {
+          "Id": "h",
+          "Speaker": "yogarani",
+          "Key": "m03.d31",
+          "Spoken": "ta",
+          "CompletesObjective": "o04"
+        }
+      ]
+    }
+  ]
+}

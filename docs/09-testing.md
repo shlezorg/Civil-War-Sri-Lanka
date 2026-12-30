@@ -78,3 +78,7 @@ Each mission's own tests are in the [mission document](04-campaign-missions.md).
 | 30 December 2026 | Mission 2, test build | Unity play tests, 18 tests | 17 passed, 1 failed | Claude | Windows player on the development laptop. The menu keyboard test failed. |
 | 30 December 2026 | Same code, second test build | The 8 menu and trial scene tests | 8 passed | Claude | The menu keyboard test passed. The first failure was probably the test window losing focus. This was not proven. |
 | 30 December 2026 | Sixth Windows build, 351 MB, with Mission 2 | Starts, and sound is sent to Windows | Passed | Claude | At the menu only. The first start took most of 15 seconds before a sound came. |
+| 30 December 2026 | The 37 Sinhala lines of Mission 3 | Best of several takes, heard by a Sinhala speech recogniser | Mostly understood | Claude | About 5% of the letters wrong on average, and at most 19% in one line. The 15 Tamil lines were not checked. No person has judged them. |
+| 30 December 2026 | Mission 3, in the Unity editor | Played from start to results by a test, with pictures | Passed | Claude | Earlier runs found the sick man walking back and forth, Arul stuck behind the table, and answers too long for their buttons. All were corrected. |
+| 30 December 2026 | Missions 1 to 3, test build | Unity play tests, 22 tests | 22 passed | Claude | Windows player on the development laptop |
+| 30 December 2026 | Seventh Windows build, 364 MB, with Mission 3 | Starts, and sound is sent to Windows | Passed | Claude | At the menu only |

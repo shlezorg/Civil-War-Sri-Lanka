@@ -22,18 +22,7 @@ namespace EchoesNorth.EditorTools
             Light();
 
             var scenery = new Scenery();
-            scenery.Ground();
-            scenery.Hut();
-            scenery.Shelter();
-            scenery.SmallThings();
-            scenery.Palms(new[]
-            {
-                new Vector3(-11.4f, 0, 13), new Vector3(10.8f, 0, 12), new Vector3(-11.3f, 0, -14), new Vector3(11.4f, 0, -8.5f), new Vector3(-10.5f, 0, 28),
-                new Vector3(11.5f, 0, 30), new Vector3(-12, 0, 19), new Vector3(-9.8f, 0, 41), new Vector3(11.2f, 0, 44), new Vector3(-11.6f, 0, -31),
-                new Vector3(11.7f, 0, -24), new Vector3(10.9f, 0, -40), new Vector3(-10.2f, 0, -46), new Vector3(-11.8f, 0, 6.2f)
-            });
-            var arm = scenery.Barrier(new Vector3(4.2f, 0, 5));
-            var bus = scenery.Bus(new Vector3(-1.2f, 0, -2.5f));
+            var (arm, bus) = Place(scenery);
             Wall(new Vector3(-12f, 1, 0), new Vector3(1, 4, 60));
             Wall(new Vector3(12.2f, 1, 0), new Vector3(1, 4, 60));
             Wall(new Vector3(0, 1, -26), new Vector3(26, 4, 1));
@@ -58,6 +47,30 @@ namespace EchoesNorth.EditorTools
             world.barrierSound = Source(world.crank, Kenney("creak2"), 0.8f, 1, false, 3, 30);
             var game = Game(player, world, "p01");
 
+            Sound(game, bus);
+            Save(scene, "Checkpoint");
+        }
+
+        /// <summary>The causeway with its buildings. Mission 3 uses the same place, so its shapes must be made in the same order.</summary>
+        public static (Transform Arm, Transform Bus) Place(Scenery scenery)
+        {
+            scenery.Ground();
+            scenery.Hut();
+            scenery.Shelter();
+            scenery.SmallThings();
+            scenery.Palms(new[]
+            {
+                new Vector3(-11.4f, 0, 13), new Vector3(10.8f, 0, 12), new Vector3(-11.3f, 0, -14), new Vector3(11.4f, 0, -8.5f), new Vector3(-10.5f, 0, 28),
+                new Vector3(11.5f, 0, 30), new Vector3(-12, 0, 19), new Vector3(-9.8f, 0, 41), new Vector3(11.2f, 0, 44), new Vector3(-11.6f, 0, -31),
+                new Vector3(11.7f, 0, -24), new Vector3(10.9f, 0, -40), new Vector3(-10.2f, 0, -46), new Vector3(-11.8f, 0, 6.2f)
+            });
+            var arm = scenery.Barrier(new Vector3(4.2f, 0, 5));
+            var bus = scenery.Bus(new Vector3(-1.2f, 0, -2.5f));
+            return (arm, bus);
+        }
+
+        public static void Sound(GameController game, Transform bus)
+        {
             // Sound: water on both sides, wind in the palms, birds and crows, and the waiting bus.
             GiveSteps("earth", (Vector3.zero, new Vector3(6.6f, 2, 160), "road"));
             Background(game, new Vector2(4, 11), new[] { Made("bird_0"), Made("bird_1"), Made("bird_2"), Made("crow_0"), Made("crow_1"), Made("crow_0") },
@@ -67,10 +80,9 @@ namespace EchoesNorth.EditorTools
             engine.idle = Source(bus, Made("bus_idle_loop"), 0, 1, true, 4, 45);
             engine.drive = Source(bus, Made("bus_drive_loop"), 0, 1, true, 5, 70);
             engine.idle.transform.localPosition = engine.drive.transform.localPosition = new Vector3(0, 1, 3.6f);
-            Save(scene, "Checkpoint");
         }
 
-        private static void Light()
+        public static void Light()
         {
             var sky = PeopleBuilder.Keep("scene sky.mat", () => new Material(Shader.Find("Skybox/Cubemap")));
             var picture = Asset<Cubemap>("Assets/Art/Surfaces/sky.hdr");

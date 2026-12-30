@@ -108,19 +108,19 @@
       "status": "source"
     },
     "m03.o01": {
-      "text": "Interpret three conversations correctly",
+      "text": "Interpret three conversations",
       "status": "source"
     },
     "m03.o02": {
-      "text": "Move the patient to the front of the queue",
+      "text": "Take the sick man to the shade at the front",
       "status": "source"
     },
     "m03.o03": {
-      "text": "Settle the argument over the schoolbooks",
+      "text": "Settle the argument about the schoolbooks",
       "status": "source"
     },
     "m03.o04": {
-      "text": "Learn five Tamil words from Yogarani",
+      "text": "Help Nimal learn five Tamil words",
       "status": "source"
     },
     "m04.title": {
@@ -1056,7 +1056,7 @@
       "status": "source"
     },
     "ui.prototype_note": {
-      "text": "Early version. Two playable parts so far.",
+      "text": "Early version. Three missions so far.",
       "status": "source"
     },
     "ui.translation_pending": {
@@ -1516,7 +1516,7 @@
       "status": "source"
     },
     "ui.film.fiction": {
-      "text": "The camp and its people are invented. The time is real.",
+      "text": "The place and its people are invented. The time is real.",
       "status": "source"
     },
     "m02.i01": {
@@ -1825,6 +1825,278 @@
     },
     "character.teacher": {
       "text": "A teacher",
+      "status": "source"
+    },
+    "m03.i01": {
+      "text": "Northern Province. November 1984.",
+      "status": "source"
+    },
+    "m03.i02": {
+      "text": "A road between two lagoons. The bus used to cross it in four minutes.",
+      "status": "source"
+    },
+    "m03.i03": {
+      "text": "Now there is a barrier. The four minutes have become three hours.",
+      "status": "source"
+    },
+    "m03.i04": {
+      "text": "The soldiers speak Sinhala. The people in the queue speak Tamil. Neither side understands the other.",
+      "status": "source"
+    },
+    "m03.i05": {
+      "text": "In the queue are a sick man, a bride, and a boy who is late for an examination.",
+      "status": "source"
+    },
+    "m03.i06": {
+      "text": "That morning, the army sent one man who knew both languages.",
+      "status": "source"
+    },
+    "m03.n01": {
+      "text": "Arul has come as interpreter. Nimal has been at the barrier since six.",
+      "status": "source"
+    },
+    "m03.d04": {
+      "text": "Arul. Good that you came. They have been shouting all morning, and I do not understand one word.",
+      "status": "source"
+    },
+    "m03.d05": {
+      "text": "They are not shouting at you, Nimal. They are asking you.",
+      "status": "source"
+    },
+    "m03.d06": {
+      "text": "My fish is spoiling in the sun. The ice has melted. When will you let us go?",
+      "status": "source"
+    },
+    "m03.d07": {
+      "text": "What is he saying? He sounds angry.",
+      "status": "source"
+    },
+    "m03.c01": {
+      "text": "His fish is spoiling, and the ice has melted. He asks when he may go.",
+      "status": "source"
+    },
+    "m03.c02": {
+      "text": "He is in a hurry.",
+      "status": "source"
+    },
+    "m03.d08": {
+      "text": "Everybody is in a hurry. Tell him to wait.",
+      "status": "source"
+    },
+    "m03.d09": {
+      "text": "I said ten words. You gave him one. Tell him about the fish.",
+      "status": "source"
+    },
+    "m03.d10": {
+      "text": "You could have said so. I will look at his two boxes first.",
+      "status": "source"
+    },
+    "m03.d11": {
+      "text": "Tell her to open that box and put everything on the ground.",
+      "status": "source"
+    },
+    "m03.d12": {
+      "text": "Today is my wedding. My wedding saree is in this box.",
+      "status": "source"
+    },
+    "m03.c03": {
+      "text": "It is her wedding saree, Nimal. She is getting married today.",
+      "status": "source"
+    },
+    "m03.c04": {
+      "text": "Orders. Put everything on the ground, please.",
+      "status": "source"
+    },
+    "m03.d13": {
+      "text": "On the ground? You know what this is. He does not.",
+      "status": "source"
+    },
+    "m03.d14": {
+      "text": "She is right. It is her wedding saree, Nimal. I should have told you.",
+      "status": "source"
+    },
+    "m03.d15": {
+      "text": "Then use the table. Let her open it with her own hands.",
+      "status": "source"
+    },
+    "m03.d16": {
+      "text": "My husband has a pain in his chest. He has been standing since seven. He must go to the hospital.",
+      "status": "source"
+    },
+    "m03.d17": {
+      "text": "Her too? What is it now?",
+      "status": "source"
+    },
+    "m03.c05": {
+      "text": "Her husband has a pain in his chest. He needs a hospital, now.",
+      "status": "source"
+    },
+    "m03.c06": {
+      "text": "Her husband wants to sit down.",
+      "status": "source"
+    },
+    "m03.d18": {
+      "text": "So let him sit. Why does she cry about it?",
+      "status": "source"
+    },
+    "m03.d19": {
+      "text": "Because I left out the worst part. It is his chest. He needs a hospital.",
+      "status": "source"
+    },
+    "m03.d20": {
+      "text": "Since seven? Why did nobody tell me?",
+      "status": "source"
+    },
+    "m03.d21": {
+      "text": "She told you many times. You did not have the words.",
+      "status": "source"
+    },
+    "m03.n02": {
+      "text": "The sick man sits down in the shade. The bus driver is told that he goes first.",
+      "status": "source"
+    },
+    "m03.d22": {
+      "text": "There are maps in this book. Maps are not allowed.",
+      "status": "source"
+    },
+    "m03.d23": {
+      "text": "It is my geography book. The whole world is in it.",
+      "status": "source"
+    },
+    "m03.c07": {
+      "text": "It is a schoolbook. The whole world is in it, but not our camp.",
+      "status": "source"
+    },
+    "m03.c08": {
+      "text": "Let the boy read you a page. Then you will know what it is.",
+      "status": "source"
+    },
+    "m03.d24": {
+      "text": "All right. Give him the book. Give him all of them.",
+      "status": "source"
+    },
+    "m03.d25": {
+      "text": "Mannikkavum. That is sorry. Thanneer is water. Nandri is thank you. Kaathirungal is please wait. Pogalam is you may go.",
+      "status": "source"
+    },
+    "m03.d26": {
+      "text": "A child is thirsty. Which word is it?",
+      "status": "source"
+    },
+    "m03.c09": {
+      "text": "Thanneer.",
+      "status": "source"
+    },
+    "m03.c10": {
+      "text": "Nandri.",
+      "status": "source"
+    },
+    "m03.d27": {
+      "text": "That is thank you, Nimal. Water is thanneer.",
+      "status": "source"
+    },
+    "m03.d28": {
+      "text": "And when the barrier opens?",
+      "status": "source"
+    },
+    "m03.c11": {
+      "text": "Pogalam.",
+      "status": "source"
+    },
+    "m03.c12": {
+      "text": "Kaathirungal.",
+      "status": "source"
+    },
+    "m03.d29": {
+      "text": "They have waited enough. Say pogalam.",
+      "status": "source"
+    },
+    "m03.d30": {
+      "text": "Mannik...",
+      "status": "source"
+    },
+    "m03.d31": {
+      "text": "Mannikkavum. Half a word is a beginning.",
+      "status": "source"
+    },
+    "m03.n03": {
+      "text": "The barrier lifts. The bus drives on, and nobody looks back.",
+      "status": "source"
+    },
+    "m03.h01": {
+      "text": "The checkpoint and everybody at it are fictional.",
+      "status": "source"
+    },
+    "m03.h02": {
+      "text": "The conflict between the state and Tamil armed groups grew through 1984.",
+      "status": "source"
+    },
+    "m03.h03": {
+      "text": "In October 1984 the newspaper The Hindu printed a reporter's journey to Jaffna. He writes that uniformed men on the train asked passengers for identity cards.",
+      "status": "source"
+    },
+    "m03.h04": {
+      "text": "We have found no written record yet of how soldiers and travellers understood each other at such places. That part is our own interpretation.",
+      "status": "source"
+    },
+    "m03.h05": {
+      "text": "These notes are provisional. A historian has not checked them yet.",
+      "status": "source"
+    },
+    "ui.results.m03.title": {
+      "text": "One word was enough to begin",
+      "status": "source"
+    },
+    "ui.results.m03.fish_all": {
+      "text": "You gave Nimal every word of the fish seller.",
+      "status": "source"
+    },
+    "ui.results.m03.fish_short": {
+      "text": "You made ten words into one, and then put it right.",
+      "status": "source"
+    },
+    "ui.results.m03.bride_told": {
+      "text": "The saree never touched the ground.",
+      "status": "source"
+    },
+    "ui.results.m03.bride_order": {
+      "text": "You passed on an order before you explained it. The bride remembers.",
+      "status": "source"
+    },
+    "ui.results.m03.sick_all": {
+      "text": "You said chest and hospital, and Nimal moved at once.",
+      "status": "source"
+    },
+    "ui.results.m03.sick_short": {
+      "text": "You left out the worst part, and then you said it.",
+      "status": "source"
+    },
+    "ui.results.m03.book_world": {
+      "text": "You told them the book holds the world, but not the camp.",
+      "status": "source"
+    },
+    "ui.results.m03.book_read": {
+      "text": "You asked the soldier to listen to the boy.",
+      "status": "source"
+    },
+    "ui.prompt.listen": {
+      "text": "Listen",
+      "status": "source"
+    },
+    "character.fish": {
+      "text": "Fish seller",
+      "status": "source"
+    },
+    "character.bride": {
+      "text": "Bride",
+      "status": "source"
+    },
+    "character.wife": {
+      "text": "Wife of the sick man",
+      "status": "source"
+    },
+    "character.kugan": {
+      "text": "Kugan",
       "status": "source"
     }
   }

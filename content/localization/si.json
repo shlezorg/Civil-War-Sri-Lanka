@@ -92,36 +92,36 @@
       "status": "machine_draft_unreviewed"
     },
     "m03.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "වචනෙකින් බාගයක්",
+      "status": "machine_draft_unreviewed"
     },
     "m03.d01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මගේ ළමයින්ට නමයට විභාගයක් තියෙනවා. ඔයාලගේ බාධකය අරින්නෙත් නමයට.",
+      "status": "machine_draft_unreviewed"
     },
     "m03.d02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "එයා කරුණාකරලා කියලා කිව්වා, නිමල්. දෙපාරක්. ඔයාට ඇහුණේ කෑගැහිල්ල විතරයි.",
+      "status": "machine_draft_unreviewed"
     },
     "m03.d03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "'ඉන්න' කියන එකට වචනේ මට කියලා දෙන්න. නෑ. 'සමාවෙන්න' කියන එකට වචනේ කියලා දෙන්න.",
+      "status": "machine_draft_unreviewed"
     },
     "m03.o01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "සංවාද තුනක් පරිවර්තනය කරන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m03.o02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "අසනීප මනුස්සයාව ඉස්සරහ සෙවණට එක්කගෙන යන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m03.o03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ඉස්කෝලේ පොත් ගැන රණ්ඩුව බේරන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m03.o04": {
-      "text": "",
-      "status": "untranslated"
+      "text": "දෙමළ වචන පහක් ඉගෙන ගන්න නිමල්ට උදව් කරන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m04.title": {
       "text": "",
@@ -1056,7 +1056,7 @@
       "status": "machine_draft_unreviewed"
     },
     "ui.prototype_note": {
-      "text": "මුල් අනුවාදය. දැනට කොටස් තුනයි.",
+      "text": "මුල් අනුවාදය. දැනට මෙහෙයුම් තුනයි.",
       "status": "machine_draft_unreviewed"
     },
     "ui.translation_pending": {
@@ -1516,7 +1516,7 @@
       "status": "machine_draft_unreviewed"
     },
     "ui.film.fiction": {
-      "text": "කඳවුරත් එහි මිනිසුනුත් මනඃකල්පිතයි. කාලය සත්‍යයි.",
+      "text": "මේ තැනත් මෙහි මිනිසුනුත් මනඃකල්පිතයි. කාලය සත්‍යයි.",
       "status": "machine_draft_unreviewed"
     },
     "m02.i01": {
@@ -1825,6 +1825,278 @@
     },
     "character.teacher": {
       "text": "ගුරුතුමිය",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.i01": {
+      "text": "උතුරු පළාත. 1984 නොවැම්බර්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.i02": {
+      "text": "කලපු දෙකක් මැදින් යන පාරක්. ඉස්සර බස් එක මේක පහු කළේ මිනිත්තු හතරකින්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.i03": {
+      "text": "දැන් මෙතන බාධකයක් තියෙනවා. ඒ මිනිත්තු හතර දැන් පැය තුනක්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.i04": {
+      "text": "සොල්දාදුවෝ කතා කරන්නේ සිංහල. පෝලිමේ මිනිස්සු කතා කරන්නේ දෙමළ. එක පැත්තකටවත් අනිත් පැත්ත තේරෙන්නේ නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.i05": {
+      "text": "පෝලිමේ අසනීප මනුස්සයෙක් ඉන්නවා. මනමාලියක් ඉන්නවා. විභාගෙට පරක්කු වෙන ළමයෙක් ඉන්නවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.i06": {
+      "text": "එදා උදේ, භාෂා දෙකම දන්න එක මනුස්සයෙක්ව හමුදාව එව්වා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.n01": {
+      "text": "අරුල් ආවේ පරිවර්තකයෙක් විදියට. නිමල් උදේ හයේ ඉඳන් බාධකේ ළඟ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d04": {
+      "text": "අරුල්. ආපු එක හොඳයි. උදේ ඉඳන් එයාලා කෑගහනවා. මට එක වචනයක්වත් තේරෙන්නේ නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d05": {
+      "text": "එයාලා ඔයාට කෑගහනවා නෙවෙයි, නිමල්. එයාලා ඔයාගෙන් අහනවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d06": {
+      "text": "මගේ මාළු අව්වේ නරක් වෙනවා. අයිස් දියවෙලා. කොයි වෙලාවෙද අපිට යන්න දෙන්නේ?",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d07": {
+      "text": "මොකද එයා කියන්නේ? තරහෙන් වගේ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c01": {
+      "text": "එයාගේ මාළු නරක් වෙනවා. අයිස් දියවෙලා. එයා අහන්නේ කොයි වෙලාවෙද යන්න පුළුවන් කියලා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c02": {
+      "text": "එයාට හදිසියි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d08": {
+      "text": "හැමෝටම හදිසියි. ඉන්න කියන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d09": {
+      "text": "මම වචන දහයක් කිව්වා. ඔයා එයාට දුන්නේ එකයි. මාළු ගැන කියන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d10": {
+      "text": "ඒක කියන්න තිබුණනේ. එයාගේ පෙට්ටි දෙක මම ඉස්සෙල්ලාම බලන්නම්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d11": {
+      "text": "ඔය පෙට්ටිය ඇරලා ඔක්කොම බිම තියන්න කියන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d12": {
+      "text": "අද මගේ මගුල් දවස. මේ පෙට්ටියේ තියෙන්නේ මගේ මගුල් සාරිය.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c03": {
+      "text": "ඒ එයාගේ මගුල් සාරිය, නිමල්. අද එයා බඳිනවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c04": {
+      "text": "නියෝගයක්. ඔක්කොම බිම තියන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d13": {
+      "text": "බිමද? මේක මොකක්ද කියලා ඔයා දන්නවා. එයා දන්නේ නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d14": {
+      "text": "එයා හරි. ඒ එයාගේ මගුල් සාරිය, නිමල්. මම ඔයාට ඒක කියන්න තිබුණා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d15": {
+      "text": "එහෙනම් මේසේ උඩ තියමු. එයාගෙම අතින් අරින්න දෙන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d16": {
+      "text": "මගේ මහත්තයාගේ පපුවේ කැක්කුමක්. උදේ හතේ ඉඳන් හිටගෙන ඉන්නවා. එයාව ඉස්පිරිතාලෙට යවන්න ඕනෙ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d17": {
+      "text": "එයත්ද? දැන් මොකක්ද?",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c05": {
+      "text": "එයාගේ මහත්තයාගේ පපුවේ කැක්කුමක්. දැන්ම ඉස්පිරිතාලෙට යවන්න ඕනෙ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c06": {
+      "text": "එයාගේ මහත්තයාට වාඩි වෙන්න ඕනෙ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d18": {
+      "text": "එහෙනම් වාඩි වෙන්න කියන්න. ඒකට අඬන්නේ මොකටද?",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d19": {
+      "text": "මම නරකම කොටස කිව්වේ නෑ. එයාගේ පපුවේ කැක්කුමක්. ඉස්පිරිතාලෙට යවන්න ඕනෙ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d20": {
+      "text": "හතේ ඉඳන්ද? ඇයි කවුරුත් මට කිව්වේ නැත්තේ?",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d21": {
+      "text": "එයා ඔයාට ගොඩක් පාරක් කිව්වා. ඔයාට ඒ වචන තිබුණේ නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.n02": {
+      "text": "අසනීප මනුස්සයා සෙවණේ වාඩි වෙනවා. ඉස්සෙල්ලාම යන්නේ එයා කියලා බස් එකේ රියදුරුට කියනවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d22": {
+      "text": "මේ පොතේ සිතියම් තියෙනවා. සිතියම් තහනම්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d23": {
+      "text": "ඒ මගේ භූගෝල විද්‍යා පොත. ඒකේ මුළු ලෝකෙම තියෙනවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c07": {
+      "text": "ඒක ඉස්කෝලේ පොතක්. ඒකේ මුළු ලෝකෙම තියෙනවා. අපේ කඳවුර නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c08": {
+      "text": "ළමයාට පිටුවක් කියවන්න දෙන්න. එතකොට මොකක්ද කියලා තේරෙයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d24": {
+      "text": "හරි. පොත දෙන්න. ඔක්කොම පොත් දෙන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d25": {
+      "text": "මන්නික්කවුම්, ඒ සමාවෙන්න. තන්නීර්, ඒ වතුර. නන්රි, ඒ ස්තූතියි. කාත්තිරුංගල්, ඒ ඉන්න. පෝගලාම්, ඒ යන්න පුළුවන්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d26": {
+      "text": "ළමයෙක්ට තිබහයි. ඒ මොන වචනේද?",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c09": {
+      "text": "තන්නීර්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c10": {
+      "text": "නන්රි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d27": {
+      "text": "ඒ ස්තූතියි, නිමල්. වතුර කියන්නේ තන්නීර්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d28": {
+      "text": "බාධකය ඇරුණාම?",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c11": {
+      "text": "පෝගලාම්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c12": {
+      "text": "කාත්තිරුංගල්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d29": {
+      "text": "එයාලා ඇති වෙන්න හිටියා. පෝගලාම් කියන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d30": {
+      "text": "මන්නික්...",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d31": {
+      "text": "මන්නික්කවුම්. වචනෙකින් බාගයක් කියන්නෙත් පටන් ගැන්මක්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.n03": {
+      "text": "බාධකය උඩට යනවා. බස් එක යනවා. කවුරුත් ආපහු හැරිලා බලන්නේ නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.h01": {
+      "text": "මේ බාධකයත්, එතන හිටපු හැමෝමත් මනඃකල්පිතයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.h02": {
+      "text": "රජයත් දෙමළ සන්නද්ධ කණ්ඩායමුත් අතර ගැටුම 1984 අවුරුද්ද පුරාම වැඩි වුණා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.h03": {
+      "text": "වාර්තාකරුවෙක් යාපනයට ගිය ගමනක් ගැන 1984 ඔක්තෝබර් මාසේ The Hindu පුවත්පත පළ කළා. කෝච්චියේ හිටපු නිල ඇඳුම් ඇඳපු අය මගීන්ගෙන් හැඳුනුම්පත් ඉල්ලුවා කියලා එයා ලියනවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.h04": {
+      "text": "මේ වගේ තැන්වල සොල්දාදුවොයි මගීනුයි එකිනෙකා තේරුම් ගත්තේ කොහොමද කියලා ලියවිල්ලක් අපිට තවම හම්බ වුණේ නෑ. ඒ කොටස අපේම අදහසක්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.h05": {
+      "text": "මේ සටහන් තාවකාලිකයි. ඉතිහාසඥයෙක් තවම ඒවා පරීක්ෂා කරලා නැහැ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m03.title": {
+      "text": "පටන් ගන්න එක වචනයක් ඇති",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m03.fish_all": {
+      "text": "මාළු වෙළෙන්දාගේ හැම වචනයක්ම ඔබ නිමල්ට කිව්වා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m03.fish_short": {
+      "text": "ඔබ වචන දහයක් එකක් කළා. පස්සේ ඒක හරිගැස්සුවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m03.bride_told": {
+      "text": "සාරිය බිම ගෑවුණේ නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m03.bride_order": {
+      "text": "ඔබ තේරුම් කරන්න කලින් නියෝගයක් කිව්වා. මනමාලියට ඒක මතකයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m03.sick_all": {
+      "text": "පපුවයි ඉස්පිරිතාලෙයි කියලා ඔබ කිව්වා. නිමල් එවෙලේම නැගිට්ටා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m03.sick_short": {
+      "text": "ඔබ නරකම කොටස අතෑරියා. පස්සේ ඒක කිව්වා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m03.book_world": {
+      "text": "පොතේ ලෝකෙම තියෙනවා, කඳවුර නෑ කියලා ඔබ කිව්වා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m03.book_read": {
+      "text": "ළමයාට සවන් දෙන්න කියලා ඔබ සොල්දාදුවාට කිව්වා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.prompt.listen": {
+      "text": "අහගෙන ඉන්න",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.fish": {
+      "text": "මාළු වෙළෙන්දා",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.bride": {
+      "text": "මනමාලිය",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.wife": {
+      "text": "අසනීප මනුස්සයාගේ බිරිඳ",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.kugan": {
+      "text": "කුගන්",
       "status": "machine_draft_unreviewed"
     }
   }

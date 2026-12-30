@@ -180,7 +180,9 @@ namespace EchoesNorth.Gameplay
         public void ChooseDialogue(int index)
         {
             if (Dialogue == null || Said != null) return;
-            var answer = Dialogue.Current!.Choices[index].Key;
+            var choice = Dialogue.Current!.Choices[index];
+            var answer = choice.Key;
+            if (choice.Spoken != null) SpokenLanguage = choice.Spoken == "si" ? null : choice.Spoken;
             Dialogue.Choose(index);
             if (!voice.Has(answer))
             {

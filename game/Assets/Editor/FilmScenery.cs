@@ -13,7 +13,8 @@ namespace EchoesNorth.EditorTools
     {
         private const float WideSize = 1100, Shore = 235;
 
-        public GameObject WideLand()
+        /// <summary>The paints of land that is seen from far away.</summary>
+        private void PaintWide()
         {
             Paint("far earth", "earth", new Color(0.66f, 0.50f, 0.43f), 0.02f, 0.6f);
             Paint("field green", "earth", new Color(0.34f, 0.44f, 0.22f), 0.02f, 0.5f);
@@ -22,6 +23,11 @@ namespace EchoesNorth.EditorTools
             Paint("tree leaf", null, new Color(0.12f, 0.20f, 0.07f), 0.05f, 1, true);
             Paint("lagoon", null, new Color(0.07f, 0.13f, 0.16f), 0.93f);
             Paint("bush", null, new Color(0.13f, 0.18f, 0.08f), 0.02f, 1, true);
+        }
+
+        public GameObject WideLand()
+        {
+            PaintWide();
 
             float Coast(float x) => Shore + 26 * Mathf.Sin(x / 83) + 60 * Rough(x, 3, 0.017f);
             With("far earth").Sheet(220, 220, (u, v) =>
@@ -118,7 +124,7 @@ namespace EchoesNorth.EditorTools
             copies.places = places.ToArray();
         }
 
-        private GameObject FarTree()
+        private GameObject FarTree(string name = "Tree seen from afar")
         {
             With("trunk").Tube(new[] { new Vector3(0, -0.3f, 0), new Vector3(0.1f, 1.6f, 0), new Vector3(0.3f, 3.2f, 0.1f) }, v => 0.24f - v * 0.1f, 7, false);
             foreach (var (at, r) in new[] { (new Vector3(0.2f, 4.2f, 0), 2.1f), (new Vector3(-1.4f, 3.7f, 0.6f), 1.5f), (new Vector3(1.5f, 3.6f, -0.7f), 1.6f), (new Vector3(0.3f, 3.5f, 1.6f), 1.4f), (new Vector3(-0.3f, 3.6f, -1.6f), 1.4f) })
@@ -128,10 +134,10 @@ namespace EchoesNorth.EditorTools
                     var way = new Vector3(Mathf.Cos(a) * Mathf.Cos(b), Mathf.Sin(b) * 0.72f, Mathf.Sin(a) * Mathf.Cos(b));
                     return at + way * (r * (1 + 0.35f * Rough(way.x * 3 + at.x * 5, way.z * 3 + way.y * 4, 1)));
                 }, (u, v) => new Vector2(u, v), true);
-            return Finish("Tree seen from afar", false).gameObject;
+            return Finish(name, false).gameObject;
         }
 
-        private GameObject FarPalm()
+        private GameObject FarPalm(string name = "Palm seen from afar")
         {
             With("trunk").Tube(new[] { new Vector3(0, -0.4f, 0), new Vector3(0.1f, 4.5f, 0), new Vector3(0.35f, 9, 0.1f) }, v => 0.24f - v * 0.09f, 7, false);
             var crown = new Vector3(0.35f, 9, 0.1f);
@@ -147,11 +153,11 @@ namespace EchoesNorth.EditorTools
                     return crown + turn * new Vector3(Mathf.Sin(a) * r, 0.05f - v * 0.15f, 1.05f + Mathf.Cos(a) * r);
                 }, (u, v) => new Vector2(u, v));
             }
-            return Finish("Palm seen from afar", false).gameObject;
+            return Finish(name, false).gameObject;
         }
 
         /// <summary>Low clay walls, a steep palm-leaf roof, a kitchen beside it, and a leaf fence around the yard.</summary>
-        private GameObject FarHouse()
+        private GameObject FarHouse(string name = "House seen from afar")
         {
             void Hut(Vector3 at, float w, float d, float wall, float ridge) => Place(at, Quaternion.identity, () =>
             {
@@ -172,7 +178,7 @@ namespace EchoesNorth.EditorTools
                 var length = Vector3.Distance(a, b);
                 With("thatch").Sheet(Mathf.RoundToInt(length * 1.5f), 1, (u, v) => Vector3.Lerp(a, b, u) + Vector3.up * (v * (1.7f + Rough(u * length, ax, 1.7f) * 0.4f) - 0.2f), (u, v) => new Vector2(v * 1.3f, u * length / 1.3f), true);
             }
-            return Finish("House seen from afar", false).gameObject;
+            return Finish(name, false).gameObject;
         }
 
         /// <summary>One jeep and one light truck, as in the records of July 1983. No unit sign or number is shown.</summary>

@@ -8,6 +8,7 @@
 .button:disabled { opacity: 0.4; }
 .row { flex-direction: row; align-items: center; margin-top: 18px; }
 .row .button { min-width: 100px; }
+.dialogue .button { white-space: normal; -unity-text-align: middle-center; }
 .volume { min-width: 330px; -unity-text-align: middle-center; }
 .selected { background-color: rgb(120, 92, 48); }
 .message { max-width: 1000px; white-space: normal; -unity-text-align: middle-center; color: rgb(244, 190, 120); margin: 10px; }

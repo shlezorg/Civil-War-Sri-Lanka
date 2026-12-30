@@ -22,6 +22,7 @@ The owner found some of the men too high, almost like women, and asked for rough
 
 - All men who speak Sinhala now use the clearer male voice model, made deeper and rougher, each by a different amount.
 - A computer that understands Sinhala listens to several takes of each line, and the take it understands best is used. This does not prove that a line sounds natural.
+- In Mission 3, the travellers and the teacher speak Tamil, and each answer names the language in which it is said.
 - In Mission 2, a Tamil family speaks Tamil. The box shows the meaning in Sinhala and says that the words are Tamil.
 
 ## What stays the same

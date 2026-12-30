@@ -190,10 +190,10 @@ Every mission also has to pass the shared tests in the [testing plan](09-testing
 
 **Player objectives**
 
-1. Interpret three conversations correctly
-2. Move the patient to the front of the queue
-3. Settle the argument over the schoolbooks
-4. Learn five Tamil words from Yogarani
+1. Interpret three conversations
+2. Take the sick man to the shade at the front
+3. Settle the argument about the schoolbooks
+4. Help Nimal learn five Tamil words
 
 **Completion.** The queue is cleared and Nimal has spoken to Yogarani in Tamil.
 
@@ -202,6 +202,7 @@ Every mission also has to pass the shared tests in the [testing plan](09-testing
 **Historical notes**
 
 - *Documented fact* (one source so far): Armed conflict between the state and Tamil militant groups grew through 1984. [S01]
+- *Documented fact* (one source so far): A newspaper reporter who travelled to Jaffna in autumn 1984 wrote that uniformed men on the train demanded identity cards from passengers. [S83]
 - *Interpretation* (needs research): Checkpoint experience is drawn as a composite. It needs oral-history sources before final writing.
 
 **Fictional elements.** The checkpoint and everyone at it.

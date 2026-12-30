@@ -301,6 +301,14 @@
           "check": "single_source"
         },
         {
+          "classification": "fact",
+          "text": "A newspaper reporter who travelled to Jaffna in autumn 1984 wrote that uniformed men on the train demanded identity cards from passengers.",
+          "sources": [
+            "S83"
+          ],
+          "check": "single_source"
+        },
+        {
           "classification": "interpretation",
           "text": "Checkpoint experience is drawn as a composite. It needs oral-history sources before final writing.",
           "sources": [],

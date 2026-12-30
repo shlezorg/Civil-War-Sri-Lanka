@@ -10,6 +10,8 @@ namespace EchoesNorth.Core
         public string? Next { get; set; }
         /// <summary>Optional name of a choice to remember in the save.</summary>
         public string? Remember { get; set; }
+        /// <summary>The language of this answer, such as "si" or "ta", when it differs from the line it answers.</summary>
+        public string? Spoken { get; set; }
     }
 
     public sealed class DialogueNode
@@ -17,7 +19,7 @@ namespace EchoesNorth.Core
         public string Id { get; set; } = "";
         public string Speaker { get; set; } = "";
         public string Key { get; set; } = "";
-        /// <summary>The language that is heard, when it is not Sinhala. The answers to this line are spoken in it too.</summary>
+        /// <summary>The language that is heard, when it is not Sinhala. The answers to this line are spoken in it too, unless they name another.</summary>
         public string? Spoken { get; set; }
         public string? Next { get; set; }
         public string? CompletesObjective { get; set; }

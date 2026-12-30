@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
 ## Done
 
@@ -29,14 +29,16 @@ Last updated: 29 December 2026
 - [x] A Sinhala voice for every spoken line, with a different voice for each character, moving mouths and blinking eyes ([decision 0003](docs/decisions/0003-sinhala-first.md))
 - [x] Deeper, rougher voices for the soldiers, and the clearest of several takes for each Sinhala line, as judged by a speech recogniser
 - [x] First playable version of Mission 2, "Black July": a Colombo lane by the sea, four objectives, two ways to persuade a neighbour, families who follow the player past the road, a name list, an opening film, and Tamil speech for the Tamil family
+- [x] First playable version of Mission 3, "Half a Word": a checkpoint between two lagoons, three conversations to interpret, careless translations that can be put right, a sick man to help, schoolbooks, five Tamil words, an opening film, and a schoolboy model
 - [x] Sinhala as the main text, with small English subtitles
 - [x] Windows build, started on the development laptop
 
 ## Not done
 
-- [ ] Read any historical source in full. Only search summaries have been read.
+- [ ] Read the historical sources in full. Apart from one reprinted newspaper report of 1984, read through a summary, only search summaries have been read.
+- [ ] Oral-history sources for the checkpoint of Mission 3. No record was found of how soldiers and travellers understood each other.
 - [ ] Historian review
-- [ ] Any reviewed Sinhala or Tamil translation. The Sinhala text of Missions 1 and 2 and "The Queue" is a draft by Claude, and so are the twelve Tamil lines of Mission 2. The rest of the game has no Tamil text except a few interface strings.
+- [ ] Any reviewed Sinhala or Tamil translation. The Sinhala text of Missions 1 to 3 and "The Queue" is a draft by Claude, and so are the 27 Tamil lines of Missions 2 and 3. The rest of the game has no Tamil text except a few interface strings.
 - [ ] Consent for the living historical profile
 - [ ] Documentation for the entry "Nero"
 - [ ] A native reader's confirmation that Sinhala and Tamil display correctly. The six sample strings look correct in screenshots.
@@ -51,6 +53,6 @@ Last updated: 29 December 2026
 - [ ] Actors. The voices are made by a computer.
 - [ ] Tamil voices and text for the rest of the game
 - [ ] A Tamil speaker's judgement of the Tamil lines
-- [ ] Missions 1 and 2 at final quality: subtitles for sounds, reviewed translations, reviewed history
-- [ ] Missions 3 to 30
+- [ ] Missions 1 to 3 at final quality: subtitles for sounds, reviewed translations, reviewed history
+- [ ] Missions 4 to 30
 - [ ] Multiplayer

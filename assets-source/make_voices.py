@@ -35,15 +35,20 @@ CAST = {
     "kamala": ("female", 185, 1.04, 0, 1.12),
     "husband": ("male", 118, 1.02, 0.25, 1.05),
     "baker": ("male", 100, 1.12, 0.45, 1.08),
+    "fish": ("male", 108, 1.07, 0.60, 1.02),
+    "bride": ("female", 232, 0.97, 0, 1.08),
+    "wife": ("female", 192, 1.06, 0, 1.05),
+    "kugan": ("female", 262, 0.88, 0, 1.08),  # a boy of fifteen or so
 }
 FILES = {"M1": "Sanjaya_170000.pth", "M2": "Roshan_270000.pth", "F1": "Nipunika_210000.pth"}
 # Numbers are written in digits on the screen, and must be written as words to be spoken.
 SPOKEN = [("1983 ජූලි 24", "එක්දහස් නවසිය අසූතුනේ, ජූලි විසිහතර"), ("1983 ජූලි 25", "එක්දහස් නවසිය අසූතුනේ, ජූලි විසිපහ"),
+          ("1984 නොවැම්බර්", "එක්දහස් නවසිය අසූහතරේ, නොවැම්බර්"),
           ("1983 ජූලි", "එක්දහස් නවසිය අසූතුනේ, ජූලි"),
           ("ජූලි 23 වෙනිදා", "ජූලි විසිතුන්වෙනිදා")]
-CAPTIONS = ["m01.n03", "m01.n06", "m01.n10", "m02.l01", "m02.l02", "m02.l03", "m02.r01", "m02.r02", "m02.r03", "m02.r04", "m02.n05", "m02.n06"]
+CAPTIONS = ["m01.n03", "m01.n06", "m01.n10", "m02.l01", "m02.l02", "m02.l03", "m02.r01", "m02.r02", "m02.r03", "m02.r04", "m02.n05", "m02.n06", "m03.n02", "m03.n03"]
 # An action of the player, not something that is said. The title is only shown.
-SILENT = {"m01.c08", "m01.title", "m02.title"}
+SILENT = {"m01.c08", "m01.title", "m02.title", "m03.title"}
 # Lines for which another take was clearer than take 7, judged by a speech recogniser.
 TAKES = {
     "m01.c01": 1, "m01.c02": 1, "m01.c03": 1, "m01.c04": 1, "m01.c05": 1, "m01.c06": 1, "m01.c07": 1,
@@ -59,8 +64,13 @@ TAKES = {
     "m02.d22": 2, "m02.d24": 4, "m02.i01": 1, "m02.i02": 1, "m02.i03": 4, "m02.i04": 1, "m02.i05": 5,
     "m02.i06": 1, "m02.l01": 2, "m02.l02": 3, "m02.l03": 6, "m02.n01": 3, "m02.n02": 5, "m02.n03": 2,
     "m02.n04": 1, "m02.n05": 4, "m02.n06": 2, "m02.n07": 1, "m02.r01": 5, "m02.r02": 5, "m02.r03": 4,
-    "m02.r04": 2, "p01.c01": 1, "p01.c02": 1, "p01.d01": 2, "p01.d02": 5, "p01.d03": 4, "p01.d04": 1,
-    "p01.d05": 3,
+    "m02.r04": 2, "m03.c01": 1, "m03.c02": 5, "m03.c03": 4, "m03.c05": 1, "m03.c06": 1, "m03.c07": 1,
+    "m03.c08": 1, "m03.d02": 2, "m03.d03": 1, "m03.d04": 1, "m03.d05": 1, "m03.d07": 1, "m03.d08": 1,
+    "m03.d10": 1, "m03.d11": 1, "m03.d14": 1, "m03.d15": 1, "m03.d17": 1, "m03.d18": 5, "m03.d19": 1,
+    "m03.d20": 1, "m03.d21": 1, "m03.d22": 1, "m03.d24": 2, "m03.d26": 4, "m03.d27": 2, "m03.d28": 4,
+    "m03.d29": 1, "m03.i01": 1, "m03.i02": 2, "m03.i03": 5, "m03.i04": 5, "m03.i05": 1, "m03.i06": 2,
+    "m03.n01": 2, "m03.n02": 1, "m03.n03": 4, "p01.c01": 1, "p01.c02": 1, "p01.d01": 2, "p01.d02": 5, "p01.d03": 4,
+    "p01.d04": 1, "p01.d05": 3,
 }
 
 LETTERS = dict(zip("ඛඨඝඡඣඦඪඬථධඵභඹඳඟඥකගචජඤටඩණතදනපබමයරලවශෂසහළෆ",
@@ -96,11 +106,12 @@ def lines(language="si"):
         mission = json.loads(file.read_text("utf-8"))
         for talk in mission["Dialogues"]:
             for node in talk["Nodes"]:
-                if node.get("Spoken", "si") != language:
-                    continue
-                found[node["Key"]] = node["Speaker"]
+                spoken = node.get("Spoken", "si")
+                if spoken == language:
+                    found[node["Key"]] = node["Speaker"]
                 for choice in node.get("Choices", []):
-                    found[choice["Key"]] = mission.get("Hero", "nimal")
+                    if choice.get("Spoken", spoken) == language:
+                        found[choice["Key"]] = mission.get("Hero", "nimal")
     if language == "si":
         found.update({key: "" for key in CAPTIONS})
     return {k: v for k, v in found.items() if k not in SILENT}

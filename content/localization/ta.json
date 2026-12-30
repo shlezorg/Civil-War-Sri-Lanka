@@ -92,36 +92,36 @@
       "status": "needs_translation"
     },
     "m03.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "பாதி வார்த்தை",
+      "status": "machine_draft_unreviewed"
     },
     "m03.d01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "என் மாணவர்களுக்கு ஒன்பது மணிக்குப் பரீட்சை. உங்கள் தடையும் ஒன்பது மணிக்குத்தான் திறக்கிறது.",
+      "status": "machine_draft_unreviewed"
     },
     "m03.d02": {
       "text": "",
-      "status": "untranslated"
+      "status": "needs_translation"
     },
     "m03.d03": {
       "text": "",
-      "status": "untranslated"
+      "status": "needs_translation"
     },
     "m03.o01": {
       "text": "",
-      "status": "untranslated"
+      "status": "needs_translation"
     },
     "m03.o02": {
       "text": "",
-      "status": "untranslated"
+      "status": "needs_translation"
     },
     "m03.o03": {
       "text": "",
-      "status": "untranslated"
+      "status": "needs_translation"
     },
     "m03.o04": {
       "text": "",
-      "status": "untranslated"
+      "status": "needs_translation"
     },
     "m04.title": {
       "text": "",
@@ -1825,6 +1825,278 @@
     },
     "character.teacher": {
       "text": "ஆசிரியை",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.i01": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.i02": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.i03": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.i04": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.i05": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.i06": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.n01": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d04": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d05": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d06": {
+      "text": "என் மீன் வெயிலில் கெட்டுப்போகிறது. பனிக்கட்டி உருகிவிட்டது. எப்போது எங்களைப் போக விடுவீர்கள்?",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d07": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.c01": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.c02": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d08": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d09": {
+      "text": "நான் பத்து வார்த்தைகள் சொன்னேன். நீங்கள் ஒன்றைத்தான் சொன்னீர்கள். மீனைப் பற்றிச் சொல்லுங்கள்.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d10": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d11": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d12": {
+      "text": "இன்று என் திருமணம். இந்தப் பெட்டியில் என் கூறைச் சேலை இருக்கிறது.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c03": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.c04": {
+      "text": "இது உத்தரவு. எல்லாவற்றையும் தரையில் வையுங்கள்.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d13": {
+      "text": "தரையிலா? இது என்ன என்று உங்களுக்குத் தெரியும். அவருக்குத் தெரியாது.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d14": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d15": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d16": {
+      "text": "என் கணவருக்கு நெஞ்சு வலி. ஏழு மணியிலிருந்து நிற்கிறார். அவர் ஆஸ்பத்திரிக்குப் போக வேண்டும்.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d17": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.c05": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.c06": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d18": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d19": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d20": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d21": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.n02": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d22": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d23": {
+      "text": "அது என் புவியியல் புத்தகம். அதில் உலகம் முழுவதும் இருக்கிறது.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c07": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.c08": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d24": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d25": {
+      "text": "மன்னிக்கவும். தண்ணீர். நன்றி. காத்திருங்கள். போகலாம்.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d26": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.c09": {
+      "text": "தண்ணீர்.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c10": {
+      "text": "நன்றி.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d27": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d28": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.c11": {
+      "text": "போகலாம்.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.c12": {
+      "text": "காத்திருங்கள்.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d29": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.d30": {
+      "text": "மன்னிக்...",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.d31": {
+      "text": "மன்னிக்கவும். பாதி வார்த்தையும் ஒரு தொடக்கம்தான்.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m03.n03": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.h01": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.h02": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.h03": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.h04": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "m03.h05": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "ui.results.m03.title": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "ui.results.m03.fish_all": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "ui.results.m03.fish_short": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "ui.results.m03.bride_told": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "ui.results.m03.bride_order": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "ui.results.m03.sick_all": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "ui.results.m03.sick_short": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "ui.results.m03.book_world": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "ui.results.m03.book_read": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "ui.prompt.listen": {
+      "text": "",
+      "status": "needs_translation"
+    },
+    "character.fish": {
+      "text": "மீன் வியாபாரி",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.bride": {
+      "text": "மணப்பெண்",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.wife": {
+      "text": "நோயாளியின் மனைவி",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.kugan": {
+      "text": "குகன்",
       "status": "machine_draft_unreviewed"
     }
   }
