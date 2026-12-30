@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using EchoesNorth.Core;
-using Unity.Cinemachine;
 using UnityEngine;
 
 namespace EchoesNorth.Gameplay
@@ -16,7 +15,7 @@ namespace EchoesNorth.Gameplay
         public const int Boxes = 13;
         // Ruwan sits beside the last box, so it is collected by talking to him.
         private const int RuwansBox = Boxes - 1;
-        private const float FadeSeconds = 0.9f, DarkSeconds = 1.6f;
+        private readonly ScreenFade _fade = new ScreenFade();
 
         [Header("Round: generator, water tank, gate")]
         public Transform[] round = Array.Empty<Transform>();
@@ -53,18 +52,15 @@ namespace EchoesNorth.Gameplay
         private Material _sky = null!;
         private Transform? _speaker, _listener;
         private string _talk = "";
-        private Action? _whenDark;
-        private string _fadeCaption = "";
-        private float _fade = -1, _dawn, _ending = -1;
+        private float _dawn, _ending = -1;
         private int _lightsOut;
         private bool _inMenu, _aselaWalks;
 
         public override string? Opening => "film";
         public override string? Film => "film";
         public override float EndingSeconds => 12;
-        public override bool HoldsPlayer => _fade >= 0 || _ending >= 0;
-        public override float Darkness => film.Running ? film.Darkness : _fade < 0 ? 0
-            : Mathf.Clamp01(Mathf.Min(_fade / FadeSeconds, (2 * FadeSeconds + DarkSeconds - _fade) / FadeSeconds));
+        public override bool HoldsPlayer => _fade.Running || _ending >= 0;
+        public override float Darkness => film.Running ? film.Darkness : _fade.Darkness;
 
         private void Awake()
         {
@@ -83,9 +79,9 @@ namespace EchoesNorth.Gameplay
         public override void Show(bool inMenu)
         {
             _inMenu = inMenu;
-            _fade = _ending = -1;
+            _ending = -1;
             _lightsOut = 0;
-            _whenDark = null;
+            _fade.Stop();
             film.Stop();
             Arrange();
             for (var i = 0; i < Boxes; i++) PutBox(i, Game.Done(BoxStep(i)));
@@ -162,7 +158,7 @@ namespace EchoesNorth.Gameplay
                     hands.PlayOneShot(bookOpen);
                 }
                 StartTalk(thing);
-                if (thing != "ledger") FrameTalk(player, thing is "asela" or "find" ? asela : ruwan);
+                if (thing != "ledger") FrameTalk(talkView, player, thing is "asela" or "find" ? asela : ruwan);
             }
         }
 
@@ -174,25 +170,6 @@ namespace EchoesNorth.Gameplay
             PutBox(i, true);
             Game.Step(BoxStep(i));
             if (i != RuwansBox) Game.Caption($"m01.b{i + 1:00}", 6);
-        }
-
-        /// <summary>Puts the camera beside two people who talk, on the side with more room, so that both faces are seen.</summary>
-        private void FrameTalk(Transform player, Transform other)
-        {
-            var along = Flat(other.position - player.position).normalized;
-            var middle = Flat(other.position + player.position) / 2;
-            var eyes = middle + Vector3.up * 1.45f;
-            var best = Vector3.zero;
-            foreach (var side in new[] { 1f, -1f })
-            {
-                var way = (Vector3.Cross(Vector3.up, along) * side - along * 0.35f).normalized;
-                var room = Physics.Raycast(eyes, way, out var hit, 2.7f) ? hit.distance : 2.7f;
-                if (room > best.magnitude + 0.1f) best = way * room;
-            }
-            var far = Mathf.Max(best.magnitude - 0.25f, 0.9f);
-            var from = eyes + best.normalized * far;
-            talkView.transform.SetPositionAndRotation(from, Quaternion.LookRotation(middle + Vector3.up * 1.08f - from));
-            talkView.GetComponent<CinemachineCamera>().Lens.FieldOfView = Mathf.Clamp(2 * Mathf.Atan(0.92f / far) * Mathf.Rad2Deg, 34, 66);
         }
 
         private void StartTalk(string dialogue)
@@ -214,8 +191,8 @@ namespace EchoesNorth.Gameplay
                     break;
                 case "radio": Game.Step("log"); break;
                 case "ruwan": TakeBox(RuwansBox); break;
-                case "asela": Fade("m01.n03", Arrange); break;
-                case "ledger": Fade("m01.n06", Arrange); break;
+                case "asela": Fade("m01.n03"); break;
+                case "ledger": Fade("m01.n06"); break;
                 case "find":
                     Game.Step("found");
                     _aselaWalks = true;
@@ -265,12 +242,12 @@ namespace EchoesNorth.Gameplay
             talkView.SetActive(_talk is "radio" or "asela" or "ruwan" or "find");
         }
 
-        private void Fade(string captionKey, Action whenDark)
+        private void Fade(string captionKey) => _fade.Begin(() =>
         {
-            _fade = 0;
-            _fadeCaption = captionKey;
-            _whenDark = whenDark;
-        }
+            Arrange();
+            _dawn = DawnGoal;
+            Game.Caption(captionKey, ScreenFade.DarkSeconds + 1);
+        });
 
         public override (int Done, int Of)? Progress => Game.Available("o01") ? (RoundSteps.Count(Game.Done), RoundSteps.Length)
             : Game.Available("o03") ? (BoxesDone, Boxes) : ((int, int)?)null;
@@ -310,7 +287,7 @@ namespace EchoesNorth.Gameplay
                 TurnTo(_listener, _speaker.position);
             }
             if (_aselaWalks && _ending < 0) LeadToGate(player);
-            TickFade();
+            _fade.Tick();
             if (!film.Running) _dawn = Mathf.MoveTowards(_dawn, DawnGoal, Time.deltaTime * 0.05f);
             ShowDawn();
             if (_ending >= 0) TickEnding();
@@ -327,20 +304,6 @@ namespace EchoesNorth.Gameplay
                     StartTalk("gate");
                 }
             }
-        }
-
-        private void TickFade()
-        {
-            if (_fade < 0) return;
-            _fade += Time.deltaTime;
-            if (_fade > FadeSeconds && _whenDark != null)
-            {
-                _whenDark();
-                _whenDark = null;
-                _dawn = DawnGoal;
-                Game.Caption(_fadeCaption, DarkSeconds + 1);
-            }
-            if (_fade > 2 * FadeSeconds + DarkSeconds) _fade = -1;
         }
 
         /// <summary>The lights of the village go out one by one, and the ledger is closed.</summary>

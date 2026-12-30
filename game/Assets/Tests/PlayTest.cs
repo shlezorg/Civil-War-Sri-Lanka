@@ -112,12 +112,39 @@ namespace EchoesNorth.PlayTests
             yield return null;
         }
 
+        protected static Vector3 At(float x, float z) => new Vector3(x, 0, z);
+
+        protected IEnumerator Go(params Vector3[] way)
+        {
+            foreach (var place in way) yield return WalkTo(place, 0.7f);
+        }
+
+        /// <summary>Reads a conversation to its end, always taking the same choice. Takes a picture of the named lines.</summary>
+        protected IEnumerator Read(int choice, params (string Line, string Picture)[] pictures)
+        {
+            Assert.AreEqual(GameState.Dialogue, _game.State);
+            while (_game.State == GameState.Dialogue)
+            {
+                var line = _game.Dialogue.Current;
+                foreach (var (at, name) in pictures.Where(p => p.Line == line.Id))
+                {
+                    yield return new WaitForSeconds(1.6f);
+                    yield return Picture(name);
+                }
+                if (line.Choices.Count > 0) Choose(choice);
+                else _game.AdvanceDialogue();
+                yield return null;
+            }
+        }
+
         protected IEnumerator Picture(string name)
         {
             for (var i = 0; i < 4; i++) yield return null;
             var folder = Path.Combine(Application.dataPath, "..", "Logs", "Screens");
             Directory.CreateDirectory(folder);
-            var panel = UnityEngine.Object.FindAnyObjectByType<UIDocument>().panelSettings;
+            var document = UnityEngine.Object.FindAnyObjectByType<UIDocument>();
+            document.rootVisualElement.Query<TextElement>().ForEach(t => StringAssert.DoesNotContain("[[", t.text, "A text is missing in picture " + name));
+            var panel = document.panelSettings;
             var target = new RenderTexture(1920, 1080, 24);
             var camera = Camera.main;
             camera.targetTexture = target;

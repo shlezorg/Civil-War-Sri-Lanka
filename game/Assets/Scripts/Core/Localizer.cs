@@ -42,6 +42,8 @@ namespace EchoesNorth.Core
         public string? Subtitle(string key) =>
             _language != SourceLanguage && !Get(key).IsFallback && _tables[SourceLanguage].TryGetValue(key, out var text) && text.Length > 0 ? text : null;
 
+        public bool Has(string key) => _tables[SourceLanguage].ContainsKey(key);
+
         public LocalizedText Get(string key)
         {
             if (_tables[_language].TryGetValue(key, out var text) && text.Length > 0) return new LocalizedText(text, _language, false);

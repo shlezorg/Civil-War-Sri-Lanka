@@ -153,7 +153,7 @@ namespace EchoesNorth.UI
                 Add(caption, "caption-text", T(game.CaptionKey));
                 Subtitle(caption, game.CaptionKey);
             }
-            if (game.HintKey != null) Add(low, "hint", T(game.HintKey + (game.UsingGamepad ? ".gamepad" : ".keys")));
+            if (game.HintKey != null) Add(low, "hint", T(HintText(game.HintKey)));
             if (game.Nearby != null) Add(low, "prompt", $"[{(game.UsingGamepad ? "X" : "E")}]  {T(game.Nearby.PromptKey)}");
         }
 
@@ -185,7 +185,7 @@ namespace EchoesNorth.UI
             var box = Box(_root, "dialogue");
             if (game.Said != null)
             {
-                Add(box, "speaker", T("character.nimal"));
+                Add(box, "speaker", Speaker(game.Content.Hero));
                 Add(box, "line", T(game.Said));
                 Subtitle(box, game.Said);
                 Press(box, "ui.next", game.AdvanceDialogue, turnPage);
@@ -193,7 +193,7 @@ namespace EchoesNorth.UI
             }
             var node = game.Dialogue!.Current!;
             // A line without a speaker tells what happens.
-            if (node.Speaker != "") Add(box, "speaker", T("character." + node.Speaker));
+            if (node.Speaker != "") Add(box, "speaker", Speaker(node.Speaker));
             Add(box, node.Speaker != "" ? "line" : "telling", T(node.Key));
             Subtitle(box, node.Key);
             if (node.Choices.Count == 0) Press(box, "ui.next", game.AdvanceDialogue, turnPage);
@@ -204,6 +204,10 @@ namespace EchoesNorth.UI
                 Subtitle(box, node.Choices[i].Key, "choice-english");
             }
         }
+
+        /// <summary>The name of a speaker, and the language when a line is heard in another one than Sinhala.</summary>
+        private string Speaker(string id) =>
+            T("character." + id) + (game.SpokenLanguage == null ? "" : $"  ({T("ui.spoken_" + game.SpokenLanguage)})");
 
         private void DrawPause()
         {
@@ -268,6 +272,13 @@ namespace EchoesNorth.UI
             Add(screen, "title", T(titleKey));
             if (subtitleKey != null) Add(screen, "subtitle", T(subtitleKey));
             return screen;
+        }
+
+        /// <summary>A hint that names buttons has one text for the keyboard and one for the gamepad. Others have one text.</summary>
+        private string HintText(string key)
+        {
+            var withButtons = key + (game.UsingGamepad ? ".gamepad" : ".keys");
+            return game.Text.Has(withButtons) ? withButtons : key;
         }
 
         private string T(string key)

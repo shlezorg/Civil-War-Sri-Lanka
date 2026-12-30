@@ -712,6 +712,33 @@
       "kind": "tertiary",
       "note": "",
       "read_status": "search_summary_only"
+    },
+    {
+      "id": "S80",
+      "title": "Sri Lanka's Tamils find makeshift camps a refuge from violence",
+      "publisher": "The Christian Science Monitor, 9 August 1983",
+      "url": "https://www.csmonitor.com/1983/0809/080949.html",
+      "kind": "news",
+      "note": "Counts more than 70,000 people in camps in and around Colombo.",
+      "read_status": "search_summary_only"
+    },
+    {
+      "id": "S81",
+      "title": "Race tension remains after Sri Lanka riots",
+      "publisher": "The Press, 22 October 1983, on Papers Past",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19831022.2.120",
+      "kind": "news",
+      "note": "Reports that attackers used voters' lists.",
+      "read_status": "search_summary_only"
+    },
+    {
+      "id": "S82",
+      "title": "Black July marked the 'end of community'",
+      "publisher": "Sunday Observer, 2018",
+      "url": "https://archives1.sundayobserver.lk/node/17417",
+      "kind": "news",
+      "note": "Later recollections of neighbours who sheltered Tamil families.",
+      "read_status": "search_summary_only"
     }
   ]
 }

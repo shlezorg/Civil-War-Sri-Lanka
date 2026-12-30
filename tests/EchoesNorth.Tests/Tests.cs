@@ -132,7 +132,7 @@ namespace EchoesNorth.Tests
         {
             var l = Repo.Languages;
             var keys = JsonDocument.Parse(File.ReadAllText(Path.Combine(Repo.Content, "localization", "en.json"))).RootElement.GetProperty("entries")
-                .EnumerateObject().Select(e => e.Name).Where(k => k.StartsWith("m01.") || k.StartsWith("p01.") || k.StartsWith("ui."));
+                .EnumerateObject().Select(e => e.Name).Where(k => k.StartsWith("m01.") || k.StartsWith("m02.") || k.StartsWith("p01.") || k.StartsWith("ui."));
             l.Language = "si";
             Assert.All(keys, k => Assert.False(l.Get(k).IsFallback, k));
         }
@@ -225,7 +225,7 @@ namespace EchoesNorth.Tests
     /// Mission 1 follows the deaths of thirteen real soldiers. None of them may be named, and nobody else either,
     /// except the three invented characters. A new word with a capital letter fails until a person has looked at it.
     /// </summary>
-    public class MissionOneTextTests
+    public class MissionTextTests
     {
         private const string Known = @"
             Nimal Asela Ruwan Lieutenant Sir July Jaffna Thirunelveli LTTE Tamil Palm One Two
@@ -234,27 +234,44 @@ namespace EchoesNorth.Tests
             Radio So Somebody Stand Take That The Their Then There These They Thirteen We What When Who Write
             Yes You Sri Lanka Thirty Sinhala Language Land Education Work Politics Behind But On This";
 
-        [Fact]
-        public void Nobody_real_is_named()
+        private static string KnownIn(string mission) => mission == "m01" ? Known : Known + @"
+            Arul Kamala Gunapala Selvam Amma Mister Black Wellawatte Colombo Borella Monday Muslim Mother Gunapala Anti August
+            A Groups Some Others For Go Is It Nor Two The Then Three Slowly Stay Yesterday Today People Nobody That Tell
+            Witnesses Nothing Morning Of Leave Reports How In At Hundreds Hey Which Please Everyone Good Is Mother Papers Add Reach Persuade
+            Guide Record Whose Too Come Why By Sinhalese Reported I He";
+
+        [Theory, InlineData("m01"), InlineData("m02")]
+        public void Nobody_real_is_named(string mission)
         {
-            var known = Known.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries).ToHashSet();
+            var known = KnownIn(mission).Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries).ToHashSet();
             var file = JsonDocument.Parse(File.ReadAllText(Path.Combine(Repo.Content, "localization", "en.json")));
             var unknown = file.RootElement.GetProperty("entries").EnumerateObject()
-                .Where(e => e.Name.StartsWith("m01.") || e.Name.StartsWith("ui.results.m01"))
+                .Where(e => e.Name.StartsWith(mission + ".") || e.Name.StartsWith("ui.results." + mission))
                 .SelectMany(e => Regex.Matches(e.Value.GetProperty("text").GetString()!, @"\b[A-Z][A-Za-z]+").Select(m => m.Value))
                 .Where(w => !known.Contains(w));
             Assert.Empty(unknown);
         }
 
-        [Fact]
-        public void Every_line_of_the_mission_has_a_text()
+        [Theory, InlineData("mission-01.json"), InlineData("mission-02.json")]
+        public void Every_line_of_the_mission_has_a_text(string file)
         {
-            var mission = JsonContent.LoadMission(Path.Combine(Repo.Content, "prototype", "mission-01.json"));
+            var mission = JsonContent.LoadMission(Path.Combine(Repo.Content, "prototype", file));
             var keys = mission.Dialogues.SelectMany(d => d.Nodes).SelectMany(n => n.Choices.Select(c => c.Key).Append(n.Key))
                 .Concat(mission.Mission.Objectives.Select(o => o.Key))
                 .Concat(mission.Dialogues.SelectMany(d => d.Nodes).SelectMany(n => n.Choices).Select(c => "ui.results." + c.Remember));
             var entries = JsonDocument.Parse(File.ReadAllText(Path.Combine(Repo.Content, "localization", "en.json"))).RootElement.GetProperty("entries");
             Assert.All(keys, k => Assert.True(entries.TryGetProperty(k, out _), k));
+        }
+
+        [Fact]
+        public void A_line_that_is_spoken_in_Tamil_has_Tamil_words()
+        {
+            var tamil = JsonDocument.Parse(File.ReadAllText(Path.Combine(Repo.Content, "localization", "ta.json"))).RootElement.GetProperty("entries");
+            var mission = JsonContent.LoadMission(Path.Combine(Repo.Content, "prototype", "mission-02.json"));
+            Assert.Equal("arul", mission.Hero);
+            var spoken = mission.Dialogues.SelectMany(d => d.Nodes).Where(n => n.Spoken == "ta").SelectMany(n => n.Choices.Select(c => c.Key).Append(n.Key)).ToList();
+            Assert.NotEmpty(spoken);
+            Assert.All(spoken, k => Assert.Matches(@"[\u0B80-\u0BFF]", tamil.GetProperty(k).GetProperty("text").GetString()!));
         }
     }
 }

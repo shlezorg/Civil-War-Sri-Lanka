@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using EchoesNorth.Core;
+using Unity.Cinemachine;
 using UnityEngine;
 
 namespace EchoesNorth.Gameplay
@@ -53,6 +54,25 @@ namespace EchoesNorth.Gameplay
 
         public static bool InReach(Transform who, Vector3 target, float reach = 2.2f) => Flat(who.position - target).magnitude < reach;
         protected static Vector3 Flat(Vector3 v) => new Vector3(v.x, 0, v.z);
+
+        /// <summary>Puts the camera beside two people who talk, on the side with more room, so that both faces are seen.</summary>
+        protected static void FrameTalk(GameObject talkView, Transform player, Transform other)
+        {
+            var along = Flat(other.position - player.position).normalized;
+            var middle = Flat(other.position + player.position) / 2;
+            var eyes = middle + Vector3.up * 1.45f;
+            var best = Vector3.zero;
+            foreach (var side in new[] { 1f, -1f })
+            {
+                var way = (Vector3.Cross(Vector3.up, along) * side - along * 0.35f).normalized;
+                var room = Physics.Raycast(eyes, way, out var hit, 2.7f) ? hit.distance : 2.7f;
+                if (room > best.magnitude + 0.1f) best = way * room;
+            }
+            var far = Mathf.Max(best.magnitude - 0.25f, 0.9f);
+            var from = eyes + best.normalized * far;
+            talkView.transform.SetPositionAndRotation(from, Quaternion.LookRotation(middle + Vector3.up * 1.08f - from));
+            talkView.GetComponent<CinemachineCamera>().Lens.FieldOfView = Mathf.Clamp(2 * Mathf.Atan(0.92f / far) * Mathf.Rad2Deg, 34, 66);
+        }
 
         protected static void TurnTo(Transform who, Vector3 place, float degreesPerSecond = 180)
         {

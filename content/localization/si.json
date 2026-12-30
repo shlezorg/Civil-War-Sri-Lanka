@@ -60,36 +60,36 @@
       "status": "machine_draft_unreviewed"
     },
     "m02.title": {
-      "text": "",
-      "status": "untranslated"
+      "text": "කළු ජූලිය",
+      "status": "machine_draft_unreviewed"
     },
     "m02.d01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මහන මැෂින් එක ගන්නද? එපා. තාත්තාගේ පින්තූරේ ගන්න.",
+      "status": "machine_draft_unreviewed"
     },
     "m02.d02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මගේ පිටිපස්සේ කාමරේ එකොළොස් දෙනෙක් ඉන්නවා. මම හැමෝටම කියලා තියෙන්නේ, මම තනියම ඉන්නේ කියලා.",
+      "status": "machine_draft_unreviewed"
     },
     "m02.d03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "මම ඇඳන් ඉන්නෙත්, අර හන්දියේ ඉන්න අයගේම නිල ඇඳුම. එයාලා ඇයි නිකන් බලාගෙන ඉන්නේ?",
+      "status": "machine_draft_unreviewed"
     },
     "m02.o01": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පිටිපස්සේ පටුමග දිගේ කමලාගේ ගෙදරට යන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m02.o02": {
-      "text": "",
-      "status": "untranslated"
+      "text": "දොර අරින්න කියලා ගුණපාලව කැමති කරවන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m02.o03": {
-      "text": "",
-      "status": "untranslated"
+      "text": "පවුල් තුනක් ඉස්කෝලෙට එක්කගෙන යන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m02.o04": {
-      "text": "",
-      "status": "untranslated"
+      "text": "ආරක්ෂාවට ආපු අයගේ නම් ලියන්න",
+      "status": "machine_draft_unreviewed"
     },
     "m03.title": {
       "text": "",
@@ -1056,7 +1056,7 @@
       "status": "machine_draft_unreviewed"
     },
     "ui.prototype_note": {
-      "text": "මුල් අනුවාදය. දැනට කොටස් දෙකයි.",
+      "text": "මුල් අනුවාදය. දැනට කොටස් තුනයි.",
       "status": "machine_draft_unreviewed"
     },
     "ui.translation_pending": {
@@ -1517,6 +1517,314 @@
     },
     "ui.film.fiction": {
       "text": "කඳවුරත් එහි මිනිසුනුත් මනඃකල්පිතයි. කාලය සත්‍යයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.i01": {
+      "text": "කොළඹ, වැල්ලවත්ත. 1983 ජූලි 25, සඳුදා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.i02": {
+      "text": "මේ පටුමංවල සිංහල, දෙමළ, මුස්ලිම් පවුල් අවුරුදු ගාණක් එකම තාප්පෙට ජීවත් වුණා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.i03": {
+      "text": "ඊයේ රෑ බොරැල්ලෙන් ප්‍රචණ්ඩත්වය පටන් ගත්තා. උදේ වෙනකොට නගරය උඩින් දුම් නැග්ගා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.i04": {
+      "text": "මිනිස්සු කල්ලි පාරෙන් පාරට ගියා. ඒ අය අතේ දෙමළ ගෙවල්වල ලැයිස්තු තිබුණා කියලා, දැකපු අය කියනවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.i05": {
+      "text": "සමහර අසල්වැසියෝ ඒ අයට එකතු වුණා. තවත් අය දොර ඇරලා, එහා ගෙදර අයව හංගගත්තා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.i06": {
+      "text": "එදා උදේ, තරුණ දෙමළ සොල්දාදුවෙක් නිවාඩුවට ගෙදර එමින් හිටියා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.n01": {
+      "text": "අරුල්ට දවස් තුනක නිවාඩුවක්. කෝච්චිය නැවැත්තුවේ නෑ. ඒ නිසා ඔහු රේල් පාර දිගේ ඇවිදගෙන ආවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d04": {
+      "text": "අම්මා ඉන්නේ තුන්වෙනි ගෙදර. පාරෙන් යන්න බෑ. ගෙවල් පිටිපස්සෙන් යන්න ඕනෙ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.l01": {
+      "text": "කාණුවේ පවුලක ඇල්බම් එකක් වැටිලා. කවුරුහරි ඒක පාගලා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.l02": {
+      "text": "මේ සෙල්වම්ගේ ඇඳුම් මහන කඩේ. නාම පුවරුව තාම රස්නෙයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.l03": {
+      "text": "හන්දියේ සොල්දාදුවෝ දෙන්නෙක් ඉන්නවා. එයාලා අනිත් පැත්ත බලාගෙන.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d05": {
+      "text": "අම්මා, මේ මම. අරුල්. දොර අරින්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d06": {
+      "text": "ඇයි ඔයා මෙහෙ ආවේ? ඔය නිල ඇඳුම දැක්කොත්, එයාලා ඔයාටත් ගහයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d07": {
+      "text": "වෙලාවක් නෑ, අම්මා. දැන්ම එන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.c01": {
+      "text": "පින්තූරේ ගත්තා. වෙන මොකුත් වැඩක් නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.c02": {
+      "text": "ගෙදර ඔප්පුවත් ගමු. දවසක කවුරුහරි අහයි මේක කාගෙද කියලා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.n02": {
+      "text": "කමලා දොර වහලා යතුරු දානවා. හවස් වෙනකොට දොරක් තියෙන්නේ නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d08": {
+      "text": "ගුණපාල මාමේ. මේ අරුල්. කමලාගේ පුතා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d09": {
+      "text": "යන්න ළමයෝ. මෙහේ ඉන්නේ මම විතරයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.c03": {
+      "text": "අම්මා මාත් එක්ක. අපිට යන්න වෙන තැනක් නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.c04": {
+      "text": "ඇතුළේ ළමයෙක් අඬනවා මට ඇහෙනවා. මට ඇහෙනවා නම්, එයාලටත් ඇහෙනවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.n03": {
+      "text": "ටික වෙලාවක් කිසි දෙයක් හෙල්ලෙන්නේ නෑ. ඊට පස්සේ අගුල ඇරෙනවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d10": {
+      "text": "අවුරුදු තිහක් මම රේල්ලුවේ වැඩ කළා. ඒකට මම ළඟ උත්තරයක් නෑ, පුතේ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d11": {
+      "text": "පටුමගෙන් එහා ඉස්කෝලෙ ඇරලා. මිනිස්සු එහෙට යනවා. ඒත් අපි ඔක්කොම එකපාර යන්න බෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d12": {
+      "text": "එහෙනම් එක පවුලක් ගානේ. මම ඉස්සරහින් යන්නම්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d13": {
+      "text": "මට බය නෑ. අවුරුදු තිහක් මම මේ පටුමගේ ඇවිද්දා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d14": {
+      "text": "මගේ නෝනාට වේගෙන් ඇවිදින්න බෑ. කරුණාකරලා හිමින් යමු.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d15": {
+      "text": "එහෙනම් හිමින් යමු. මගේ පිටිපස්සෙන් එන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d16": {
+      "text": "ඊයේ මම එයාලට පාන් වික්කා. අද එයාලා මගේ නම දන්නේ ලැයිස්තුවකින්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d17": {
+      "text": "මම ඒක වෙන ලැයිස්තුවක ලියන්නම්, අයියා. හොඳ එකක.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.r01": {
+      "text": "පාරේ මිනිස්සු. හැමෝම ආපහු තාප්පෙ පිටිපස්සට යනවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.r02": {
+      "text": "පළවෙනි පවුල ඉස්කෝලෙට ආවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.r03": {
+      "text": "දෙවෙනි පවුල ඉස්කෝලෙට ආවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.r04": {
+      "text": "තුන්වෙනි පවුල ඉස්කෝලෙට ආවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d18": {
+      "text": "ඒයි. උඹ මොන රෙජිමේන්තුවේද? කවුද මේ මිනිස්සු?",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.c05": {
+      "text": "මගේ පවුල.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.c06": {
+      "text": "පාරෙන් එහාට යන්න ඕනෙ මිනිස්සු. උඹටත් අපිත් එක්ක එන්න පුළුවන්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d19": {
+      "text": "අපිට කවුරුවත් නියෝගයක් දුන්නේ නෑ. පලයන්. මම මොකුත් දැක්කේ නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d20": {
+      "text": "මට මතක තියෙන්නේ ඒක තමයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d21": {
+      "text": "ඔයාට දෙමළ ලියන්න පුළුවන්ද? හොඳයි. මට ලියන්න පුළුවන් සිංහල විතරයි. නම් හරියට තියෙන්න ඕනෙ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d22": {
+      "text": "මම ලිපිකාරයෙක්. එයාලට මේසෙ ළඟට එන්න කියන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.n04": {
+      "text": "ඔහු හැම නමක්ම දෙපාරක් ලියනවා. අකුරු වර්ග දෙකකින්. පෝලිම කෙටි වෙන්නේ නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.c07": {
+      "text": "ආපු අයගේ නම් ලියමු. අදට ඒ ඇති.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.c08": {
+      "text": "තාම නාපු අයටත් පිටුවක් තියමු.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d23": {
+      "text": "ගෙදර නැති වුණා. ඔයා ඉන්නවා. ඒකත් ලියන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.n05": {
+      "text": "පහුවදා උදේ. මිනිස්සු සිය ගාණක්. එක වතුර කරාමයයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.n06": {
+      "text": "ගුණපාලගේ කාමරේ හිටපු එකොළොස් දෙනාගෙන්, දෙන්නෙක් තාම ඇවිත් නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.d24": {
+      "text": "පළවෙනි පිටුව ඉවරයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.n07": {
+      "text": "ඔහු පිටුව පෙරළලා, ඊළඟ පවුලට කතා කරනවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.h01": {
+      "text": "මේ මෙහෙවරේ පවුල්, පටුමග, අසල්වැසියෝ සහ ඉස්කෝලෙ මනඃකල්පිතයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.h02": {
+      "text": "1983 ජූලි 23න් පස්සේ දවස්වල, දෙමළ ජනතාවට එරෙහි ප්‍රචණ්ඩත්වය කොළඹ සහ වෙනත් ප්‍රදේශවල පැතිරුණා. වැල්ලවත්ත වැඩියෙන්ම හානි වුණු තැන්වලින් එකක්.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.h03": {
+      "text": "ප්‍රහාරකයෝ ඡන්ද ලැයිස්තු පාවිච්චි කළා කියලත්, සිංහල අය ගොඩක් දෙනෙක් දෙමළ අසල්වැසියන්ව හංගගත්තා කියලත්, එදා සහ පසුව ලියවුණු වාර්තා කියනවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.h04": {
+      "text": "මිය ගිය ගණන ගැන එකඟතාවක් නෑ. වාර්තා වෙන ගණන් 300 ඉඳලා 5,000ට වැඩි වෙනකම් යනවා. ප්‍රචණ්ඩත්වය කොච්චර සංවිධානය කළ එකක්ද කියන එකත් විවාදිතයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.h05": {
+      "text": "1983 අගෝස්තුවේ පුවත්පතක් වාර්තා කළේ, කොළඹ සහ අවට කඳවුරුවල 70,000කට වැඩි පිරිසක් හිටියා කියලා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "m02.h06": {
+      "text": "මේ සටහන් තාවකාලිකයි. ඉතිහාසඥයෙක් තවම ඒවා පරීක්ෂා කරලා නැහැ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m02.title": {
+      "text": "නම් දෙකක් අඩුයි",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m02.photograph": {
+      "text": "ඔබ ගත්තේ පින්තූරේ විතරයි. කමලා රෑ තිස්සේම ඒක අතේ තියාගෙන හිටියා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m02.papers": {
+      "text": "ඔබ ගෙදර ඔප්පුවත් ගත්තා. ඒවා පස්සේ වැදගත් වෙයි.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m02.mother": {
+      "text": "ඔබ ගුණපාලට ඇත්ත කිව්වා. එයා දොර ඇරියා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m02.child": {
+      "text": "ඔබට ළමයාව ඇහුණා. ගුණපාල පවුල් ටික ජනේලෙන් ඈත් කළා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m02.family": {
+      "text": "ඔබ පවුල් තුනක් ඔබේ කියලා කිව්වා. සොල්දාදුවා ආයෙත් ඇහුවේ නෑ.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m02.asked_soldier": {
+      "text": "අපිත් එක්ක එන්න කියලා ඔබ සොල්දාදුවාට කිව්වා. එයා හන්දියේම නතර වුණා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m02.arrived": {
+      "text": "ආපු හැමෝගෙම නම් ඔබ ලිව්වා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.results.m02.missing": {
+      "text": "නැති අයට ඔබ පිටුවක් තිබ්බා. සති ගාණක් මිනිස්සු ඒක කියවන්න ආවා.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.prompt.look": {
+      "text": "බලන්න",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.prompt.knock": {
+      "text": "දොරට තට්ටු කරන්න",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.prompt.guide": {
+      "text": "ඉස්කෝලෙට එක්කගෙන යන්න",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.prompt.register": {
+      "text": "නම් ලියන්න",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.hint.wait": {
+      "text": "පාර හිස් වෙනකම් තාප්පෙ පිටිපස්සේ ඉන්න",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.hint.cross": {
+      "text": "පාර හිස්. දැන් යන්න.",
+      "status": "machine_draft_unreviewed"
+    },
+    "ui.spoken_ta": {
+      "text": "දෙමළෙන්",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.arul": {
+      "text": "අරුල්",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.kamala": {
+      "text": "කමලා",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.gunapala": {
+      "text": "ගුණපාල",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.husband": {
+      "text": "සැමියා",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.baker": {
+      "text": "පාන් කාරයා",
+      "status": "machine_draft_unreviewed"
+    },
+    "character.teacher": {
+      "text": "ගුරුතුමිය",
       "status": "machine_draft_unreviewed"
     }
   }

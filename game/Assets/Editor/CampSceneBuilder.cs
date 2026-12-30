@@ -153,7 +153,7 @@ namespace EchoesNorth.EditorTools
         /// Gives a man in the background the face of another model, darker or lighter, so that the few models
         /// we have do not look like one man standing in many places.
         /// </summary>
-        private static GameObject Face(Transform person, string from, float amount)
+        public static GameObject Face(Transform person, string from, float amount)
         {
             var skin = person.GetComponentInChildren<SkinnedMeshRenderer>();
             skin.sharedMaterials = skin.sharedMaterials.Select(m =>

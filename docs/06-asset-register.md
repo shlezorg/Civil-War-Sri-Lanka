@@ -30,11 +30,11 @@ This list covers the 30 campaign missions, and none of them is built yet. Materi
 | Ledger prop | 1 | First version in Mission 1 |
 | Night palmyra skybox | 1 | First version in Mission 1 |
 | Generator and radio audio | 1 | First version in Mission 1 |
-| Colombo street kit | 2 | Not started |
-| School shelter interior | 2 | Not started |
-| Crowd audio without words | 2 | Not started |
-| Smoke effects | 2 | Not started |
-| Household props | 2 | Not started |
+| Colombo street kit | 2 | First version in Mission 2 |
+| School shelter interior | 2 | First version in Mission 2 |
+| Crowd audio without words | 2 | First version in Mission 2 |
+| Smoke effects | 2 | First version in Mission 2 |
+| Household props | 2 | First version in Mission 2 |
 | Checkpoint and barrier kit | 3 | First version in the prototype |
 | 1980s bus and bicycles | 3 | First version of the bus in the prototype |
 | Schoolbook props | 3 | Not started |

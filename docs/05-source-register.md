@@ -103,3 +103,6 @@
 | S77 | [Chemmani mass graves: excavations reignite hopes](https://www.sundayobserver.lk/2025/07/06/news-features/56418/chemmani-mass-graves-excavations-reignite-hopes-for-families-of-the-disappeared) | Sunday Observer, 2025 | news | 19 |  |
 | S78 | [Suthumalai speech and arms handover: LTTE leader biography](https://en.wikipedia.org/wiki/Velupillai_Prabhakaran) | Wikipedia | tertiary | 8 |  |
 | S79 | [Effect of the 2004 Indian Ocean earthquake on Sri Lanka](https://en.wikipedia.org/wiki/Effect_of_the_2004_Indian_Ocean_earthquake_on_Sri_Lanka) | Wikipedia | tertiary | 23 |  |
+| S80 | [Sri Lanka's Tamils find makeshift camps a refuge from violence](https://www.csmonitor.com/1983/0809/080949.html) | The Christian Science Monitor, 9 August 1983 | news | 2 | Counts more than 70,000 people in camps in and around Colombo. |
+| S81 | [Race tension remains after Sri Lanka riots](https://paperspast.natlib.govt.nz/newspapers/CHP19831022.2.120) | The Press, 22 October 1983, on Papers Past | news | 2 | Reports that attackers used voters' lists. |
+| S82 | [Black July marked the 'end of community'](https://archives1.sundayobserver.lk/node/17417) | Sunday Observer, 2018 | news | 2 | Later recollections of neighbours who sheltered Tamil families. |

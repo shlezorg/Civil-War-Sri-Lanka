@@ -18,31 +18,6 @@ namespace EchoesNorth.PlayTests
         protected override string SceneName => "Camp";
         protected override void Loaded() => _world = Object.FindAnyObjectByType<CampWorld>();
 
-        private static Vector3 At(float x, float z) => new Vector3(x, 0, z);
-
-        private IEnumerator Go(params Vector3[] way)
-        {
-            foreach (var place in way) yield return WalkTo(place, 0.7f);
-        }
-
-        /// <summary>Reads a conversation to its end, always taking the same choice. Takes a picture of the named lines.</summary>
-        private IEnumerator Read(int choice, params (string Line, string Picture)[] pictures)
-        {
-            Assert.AreEqual(GameState.Dialogue, _game.State);
-            while (_game.State == GameState.Dialogue)
-            {
-                var line = _game.Dialogue.Current;
-                foreach (var (at, name) in pictures.Where(p => p.Line == line.Id))
-                {
-                    yield return new WaitForSeconds(1.6f);
-                    yield return Picture(name);
-                }
-                if (line.Choices.Count > 0) Choose(choice);
-                else _game.AdvanceDialogue();
-                yield return null;
-            }
-        }
-
         private IEnumerator WaitForDark()
         {
             for (var until = Time.time + 10; _world.HoldsPlayer && Time.time < until;) yield return null;
@@ -140,7 +115,7 @@ namespace EchoesNorth.PlayTests
             yield return null;
             yield return null;
             yield return null;
-            Assert.AreEqual("Checkpoint", SceneManager.GetActiveScene().name);
+            Assert.AreEqual("Lane", SceneManager.GetActiveScene().name);
         }
 
         private string Hint() => _game.HintKey;

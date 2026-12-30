@@ -13,6 +13,8 @@ namespace EchoesNorth.Content
     {
         [JsonRequired] public MissionDefinition Mission { get; set; } = new MissionDefinition();
         [JsonRequired] public List<DialogueDefinition> Dialogues { get; set; } = new List<DialogueDefinition>();
+        /// <summary>The character the player leads.</summary>
+        public string Hero { get; set; } = "nimal";
         [JsonRequired] public string ResultsTitleKey { get; set; } = "";
         /// <summary>What is known about the real events, shown after the mission.</summary>
         public List<string> HistoryKeys { get; set; } = new List<string>();

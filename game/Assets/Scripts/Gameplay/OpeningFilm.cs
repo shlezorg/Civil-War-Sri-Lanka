@@ -31,6 +31,9 @@ namespace EchoesNorth.Gameplay
         private float _time, _length, _fog;
 
         public bool Running => _shot >= 0;
+        /// <summary>The number of the shot, from 0, and how long it has run.</summary>
+        public int Current => _shot;
+        public float Seconds => _time;
         public float Light => shots[_shot].light;
         public float Darkness => !Running ? 0 : Mathf.Clamp01(1 - Mathf.Min(_time, _length - _time) / FadeSeconds);
 

@@ -1,0 +1,366 @@
+{
+  "Schema": 1,
+  "Note": "Mission 2, first playable version. All people, the lane and the school are fictional. No violence against a person is shown, and there is no countdown.",
+  "Hero": "arul",
+  "ResultsTitleKey": "ui.results.m02.title",
+  "HistoryKeys": [
+    "m02.h01",
+    "m02.h02",
+    "m02.h03",
+    "m02.h04",
+    "m02.h05",
+    "m02.h06"
+  ],
+  "Mission": {
+    "Id": "m02",
+    "TitleKey": "m02.title",
+    "Objectives": [
+      {
+        "Id": "o01",
+        "Key": "m02.o01",
+        "Requires": []
+      },
+      {
+        "Id": "o02",
+        "Key": "m02.o02",
+        "Requires": [
+          "o01"
+        ]
+      },
+      {
+        "Id": "o03",
+        "Key": "m02.o03",
+        "Requires": [
+          "o02"
+        ]
+      },
+      {
+        "Id": "o04",
+        "Key": "m02.o04",
+        "Requires": [
+          "o03"
+        ]
+      }
+    ]
+  },
+  "Dialogues": [
+    {
+      "Id": "film",
+      "Start": "f1",
+      "Nodes": [
+        {
+          "Id": "f1",
+          "Speaker": "",
+          "Key": "m02.i01",
+          "Next": "f2"
+        },
+        {
+          "Id": "f2",
+          "Speaker": "",
+          "Key": "m02.i02",
+          "Next": "f3"
+        },
+        {
+          "Id": "f3",
+          "Speaker": "",
+          "Key": "m02.i03",
+          "Next": "f4"
+        },
+        {
+          "Id": "f4",
+          "Speaker": "",
+          "Key": "m02.i04",
+          "Next": "f5"
+        },
+        {
+          "Id": "f5",
+          "Speaker": "",
+          "Key": "m02.i05",
+          "Next": "f6"
+        },
+        {
+          "Id": "f6",
+          "Speaker": "",
+          "Key": "m02.i06",
+          "Next": "f7"
+        },
+        {
+          "Id": "f7",
+          "Speaker": "",
+          "Key": "m02.title"
+        }
+      ]
+    },
+    {
+      "Id": "opening",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "",
+          "Key": "m02.n01",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "arul",
+          "Key": "m02.d04"
+        }
+      ]
+    },
+    {
+      "Id": "kamala",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "arul",
+          "Key": "m02.d05",
+          "Spoken": "ta",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "kamala",
+          "Key": "m02.d06",
+          "Spoken": "ta",
+          "Next": "c"
+        },
+        {
+          "Id": "c",
+          "Speaker": "arul",
+          "Key": "m02.d07",
+          "Spoken": "ta",
+          "Next": "d"
+        },
+        {
+          "Id": "d",
+          "Speaker": "kamala",
+          "Key": "m02.d01",
+          "Spoken": "ta",
+          "Choices": [
+            {
+              "Key": "m02.c01",
+              "Next": "e",
+              "Remember": "m02.photograph"
+            },
+            {
+              "Key": "m02.c02",
+              "Next": "e",
+              "Remember": "m02.papers"
+            }
+          ]
+        },
+        {
+          "Id": "e",
+          "Speaker": "",
+          "Key": "m02.n02",
+          "CompletesObjective": "o01"
+        }
+      ]
+    },
+    {
+      "Id": "gunapala",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "arul",
+          "Key": "m02.d08",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "gunapala",
+          "Key": "m02.d09",
+          "Choices": [
+            {
+              "Key": "m02.c03",
+              "Next": "c",
+              "Remember": "m02.mother"
+            },
+            {
+              "Key": "m02.c04",
+              "Next": "c",
+              "Remember": "m02.child"
+            }
+          ]
+        },
+        {
+          "Id": "c",
+          "Speaker": "",
+          "Key": "m02.n03",
+          "Next": "d"
+        },
+        {
+          "Id": "d",
+          "Speaker": "gunapala",
+          "Key": "m02.d02",
+          "Next": "e"
+        },
+        {
+          "Id": "e",
+          "Speaker": "arul",
+          "Key": "m02.d03",
+          "Next": "f"
+        },
+        {
+          "Id": "f",
+          "Speaker": "gunapala",
+          "Key": "m02.d10",
+          "Next": "g"
+        },
+        {
+          "Id": "g",
+          "Speaker": "gunapala",
+          "Key": "m02.d11",
+          "Next": "h"
+        },
+        {
+          "Id": "h",
+          "Speaker": "arul",
+          "Key": "m02.d12",
+          "CompletesObjective": "o02"
+        }
+      ]
+    },
+    {
+      "Id": "family0",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "kamala",
+          "Key": "m02.d13",
+          "Spoken": "ta"
+        }
+      ]
+    },
+    {
+      "Id": "family1",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "husband",
+          "Key": "m02.d14",
+          "Spoken": "ta",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "arul",
+          "Key": "m02.d15",
+          "Spoken": "ta"
+        }
+      ]
+    },
+    {
+      "Id": "family2",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "baker",
+          "Key": "m02.d16",
+          "Spoken": "ta",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "arul",
+          "Key": "m02.d17",
+          "Spoken": "ta"
+        }
+      ]
+    },
+    {
+      "Id": "corner",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "soldier",
+          "Key": "m02.d18",
+          "Choices": [
+            {
+              "Key": "m02.c05",
+              "Next": "b",
+              "Remember": "m02.family"
+            },
+            {
+              "Key": "m02.c06",
+              "Next": "b",
+              "Remember": "m02.asked_soldier"
+            }
+          ]
+        },
+        {
+          "Id": "b",
+          "Speaker": "soldier",
+          "Key": "m02.d19",
+          "Next": "c"
+        },
+        {
+          "Id": "c",
+          "Speaker": "arul",
+          "Key": "m02.d20"
+        }
+      ]
+    },
+    {
+      "Id": "register",
+      "Start": "a",
+      "Nodes": [
+        {
+          "Id": "a",
+          "Speaker": "teacher",
+          "Key": "m02.d21",
+          "Next": "b"
+        },
+        {
+          "Id": "b",
+          "Speaker": "arul",
+          "Key": "m02.d22",
+          "Next": "c"
+        },
+        {
+          "Id": "c",
+          "Speaker": "",
+          "Key": "m02.n04",
+          "Next": "d"
+        },
+        {
+          "Id": "d",
+          "Speaker": "kamala",
+          "Key": "m02.d23",
+          "Spoken": "ta",
+          "Next": "e"
+        },
+        {
+          "Id": "e",
+          "Speaker": "arul",
+          "Key": "m02.d24",
+          "Choices": [
+            {
+              "Key": "m02.c07",
+              "Next": "f",
+              "Remember": "m02.arrived"
+            },
+            {
+              "Key": "m02.c08",
+              "Next": "f",
+              "Remember": "m02.missing"
+            }
+          ]
+        },
+        {
+          "Id": "f",
+          "Speaker": "",
+          "Key": "m02.n07",
+          "CompletesObjective": "o04"
+        }
+      ]
+    }
+  ]
+}

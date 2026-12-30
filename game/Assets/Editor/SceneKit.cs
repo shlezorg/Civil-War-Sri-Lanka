@@ -22,6 +22,7 @@ namespace EchoesNorth.EditorTools
         {
             PeopleBuilder.Build();
             CampSceneBuilder.Build();
+            LaneSceneBuilder.Build();
             CheckpointSceneBuilder.Build();
             // The first scene is the one the game starts with.
             EditorBuildSettings.scenes = Campaign.Missions.Select(m => new EditorBuildSettingsScene(ScenePath(m.Scene), true)).ToArray();
@@ -47,10 +48,10 @@ namespace EchoesNorth.EditorTools
             so.ApplyModifiedPropertiesWithoutUndo();
         }
 
-        /// <summary>Nimal, in plain army green, with the camera that follows him.</summary>
-        public static PlayerMovement Player(Vector3 position, float yaw)
+        /// <summary>The character that the player leads, with the camera that follows.</summary>
+        public static PlayerMovement Player(Vector3 position, float yaw, string model = "nimal", string name = "Nimal")
         {
-            var player = Person("nimal", "Nimal", position, yaw);
+            var player = Person(model, name, position, yaw);
             Object.DestroyImmediate(player.GetComponent<Collider>());
             var body = player.gameObject.AddComponent<CharacterController>();
             body.center = new Vector3(0, 0.9f, 0);
@@ -210,7 +211,7 @@ namespace EchoesNorth.EditorTools
                 var feet = person.gameObject.AddComponent<Footsteps>();
                 feet.steps = Steps(ground);
                 feet.floors = floors.Select(f => new Footsteps.Floor { area = new Bounds(f.Middle, f.Size), steps = Steps(f.Steps) }).ToArray();
-                feet.source = Source(person.transform, null, person.name == "Nimal" ? 0.5f : 0.45f, 1, false, 3, 22);
+                feet.source = Source(person.transform, null, person.GetComponent<PlayerMovement>() != null ? 0.5f : 0.45f, 1, false, 3, 22);
             }
         }
 

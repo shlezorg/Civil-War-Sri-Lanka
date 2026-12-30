@@ -132,7 +132,7 @@ Every mission also has to pass the shared tests in the [testing plan](09-testing
 
 1. Reach Kamala's house by the back lanes
 2. Persuade Gunapala to open his door
-3. Guide three families between hiding places
+3. Guide three families to the school
 4. Record who arrived at the shelter
 
 **Completion.** At least one family reaches the school. The ending notes who is still missing.
@@ -144,6 +144,8 @@ Every mission also has to pass the shared tests in the [testing plan](09-testing
 - *Documented fact* (seen in more than one source): Anti-Tamil violence spread through Colombo and other areas in the days after 23 July 1983. [S02, S04]
 - *Disputed account* (seen in more than one source): The number killed. Reported estimates run from about 300 to more than 5,000. [S02, S04]
 - *Disputed account* (needs research): How far the violence was organised, and why security forces often failed to stop it. [S04]
+- *Documented fact* (needs research): Reports from the time and later accounts say that attackers used voters' lists. [S81]
+- *Documented fact* (needs research): Some Sinhalese residents hid Tamil neighbours, and schools, temples and churches were used as shelters. [S80, S82]
 
 **Fictional elements.** All families, the street layout and the shelter school.
 

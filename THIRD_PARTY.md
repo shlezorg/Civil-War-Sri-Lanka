@@ -11,9 +11,10 @@
 | Ground067, Asphalt026C, CorrugatedSteel005, Planks012, Wood049, Fabric030, ThatchedRoof001A, Concrete034 | Earth, road, roofs, wood, cloth and plaster | [ambientCG](https://ambientcg.com) | CC0 | 29 December 2026 |
 | Kloofendal 48d Partly Cloudy (Pure Sky) | Sky | [Poly Haven](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) | CC0 | 29 December 2026 |
 | Kenney Impact Sounds, RPG Audio and Interface Sounds: 28 of the sounds | Footsteps, wood, metal, cloth, books and buttons | [kenney.nl](https://kenney.nl/assets), downloaded from the copy at [ETdoFresh/kenney.nl](https://github.com/ETdoFresh/kenney.nl) | CC0 | 29 December 2026 |
-| SinhalaVITS-TTS voices M1, M2 and F1, by Dialog Axiata PLC and the Dialog-UoM Research Lab | Making the spoken Sinhala lines | [huggingface.co/dialoglk](https://huggingface.co/dialoglk) | MPL-2.0 | 29 December 2026 |
+| SinhalaVITS-TTS voices M1 and F1, by Dialog Axiata PLC and the Dialog-UoM Research Lab | Making the spoken Sinhala lines | [huggingface.co/dialoglk](https://huggingface.co/dialoglk) | MPL-2.0 | 29 December 2026 |
+| Indic-TTS Tamil voices, by AI4Bharat | Making the spoken Tamil lines | [AI4Bharat/Indic-TTS](https://github.com/AI4Bharat/Indic-TTS) | MIT | 29 December 2026 |
 
-The voice models are not in this repository or in the game. Only the spoken lines that `assets-source/make_voices.py` made with them are. Each character has a voice of its own, made by changing the pitch and pace of one of the three. The people who lent their voices to the models are not actors in this game, and no real person of the story is imitated. One article calls the release non-commercial, while the pages of the models state MPL-2.0. Ask Dialog before the game is sold.
+The voice models are not in this repository or in the game. Only the spoken lines that `assets-source/make_voices.py` made with them are. Each character has a voice of its own, made by changing the pitch, pace, depth and roughness of one of these voices. The people who lent their voices to the models are not actors in this game, and no real person of the story is imitated. One article calls the release non-commercial, while the pages of the models state MPL-2.0. Ask Dialog before the game is sold.
 
 The Rocketbox licence is in `game/Assets/Art/Licences/`. We changed this material:
 
@@ -22,9 +23,9 @@ The Rocketbox licence is in `game/Assets/Art/Licences/`. We changed this materia
 - Legs hidden under a saree or sarong were left out.
 - The sky was turned, and its sun was made less bright, by `assets-source/soften_sky.py`. The night and dawn skies of Mission 1 are our own work, made by `assets-source/make_night_sky.py`.
 
-The sarees, sarong, bus, buildings, barrier, palms, luggage and ground are our own work. They are made by code in `game/Assets/Editor/` and `assets-source/make_cloth.py`.
+The sarees, sarong, bus, buildings, barrier, palms, luggage and ground are our own work, and so are the houses, shops, school, railway, trees and smoke of Mission 2. They are made by code in `game/Assets/Editor/` and `assets-source/make_cloth.py`.
 
-Water, wind, birds, crows, insects, frogs, engines, the generator, radio noise and the pencil are our own work. `assets-source/make_sounds.py` calculates them, and no recording is used. The Kenney licence texts are beside the sounds in `game/Assets/Audio/Kenney/`, and some files were renamed.
+Water, wind, birds, crows, insects, frogs, engines, the generator, radio noise, the pencil, the sea, fire, the distant crowd and knocking are our own work. The crowd has no words. `assets-source/make_sounds.py` calculates them, and no recording is used. The Kenney licence texts are beside the sounds in `game/Assets/Audio/Kenney/`, and some files were renamed.
 
 The font licences are beside the fonts in `game/Assets/Fonts/`. The fonts themselves are unmodified, but the files were renamed.
 

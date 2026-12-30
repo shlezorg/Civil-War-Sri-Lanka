@@ -232,6 +232,7 @@ def render_assets(d):
                     "Original score and a period ambience library"]) + "\n",
            "## Mission assets\n", "| Asset | Missions | Status |\n|---|---|---|"]
     drafts = {"Checkpoint and barrier kit": "First version in the prototype", "1980s bus and bicycles": "First version of the bus in the prototype",
+              **{a: "First version in Mission 2" for a in ("Colombo street kit", "School shelter interior", "Crowd audio without words", "Smoke effects", "Household props")},
               **{a: "First version in Mission 1" for a in ("Army camp kit", "Radio hut interior", "Ledger prop", "Night palmyra skybox", "Generator and radio audio")}}
     out += [f"| {a} | {', '.join(map(str, n))} | {drafts.get(a, 'Not started')} |" for a, n in first.items()]
     return "\n".join(out) + "\n"

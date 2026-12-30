@@ -153,6 +153,61 @@ def pencil():
     return np.concatenate(parts)
 
 
+def sea():
+    """Waves that break on rocks, one after the other."""
+    s = 30
+    out = noise(s, band(60, 700, 0.9)) * 0.35
+    hiss, rumble = noise(s, band(500, 6500, 0.7)), noise(s, band(70, 420, 0.6))
+    t = times(s)
+    for k in range(5):
+        since = (t - k * 6 - rng.uniform(0, 1.6)) % s
+        out += rumble * np.exp(-((since - 1.6) / 0.9) ** 2) * 0.9
+        out += hiss * np.where(since < 2, np.exp(-((since - 2) / 0.6) ** 2), np.exp(-(since - 2) / 1.7)) * 0.7
+    return out
+
+
+def fire():
+    s = 16
+    out = noise(s, band(50, 260, 0.8)) * (0.3 + swell(s, 0.3, 2)) * 0.6 + noise(s, band(700, 5000, 0.8)) * 0.10
+    for at in rng.random(330) * s:
+        t = times(rng.uniform(0.003, 0.03))
+        add(out, rng.standard_normal(t.size) * np.exp(-t * rng.uniform(150, 700)), at, rng.random() ** 3 * 4)
+    return out
+
+
+def crowd():
+    """Many men shouting far away. It is made from tones and holds no words of any language."""
+    s = 20
+    n = int(s * RATE)
+    out = np.zeros(n)
+    for _ in range(46):
+        at = rng.random() * s
+        for _ in range(rng.integers(2, 6)):
+            t = times(rng.uniform(0.14, 0.5))
+            pitch = rng.uniform(130, 250) * (1 + 0.25 * np.sin(np.pi * t / t[-1]))
+            beat = 2 * np.pi * np.cumsum(pitch) / RATE
+            first, second = rng.uniform(450, 800), rng.uniform(1000, 1700)
+            call = sum(np.sin(k * beat) / k * (np.exp(-((k * 180 - first) / 200) ** 2) + 0.5 * np.exp(-((k * 180 - second) / 260) ** 2)) * 3 for k in range(1, 12))
+            add(out, fade(call, 0.03, 0.09), at, rng.uniform(0.2, 1))
+            at += t[-1] + rng.uniform(0.02, 0.25)
+    # Distance takes the high sounds away, and walls send the rest back many times.
+    f = np.fft.rfftfreq(n, 1 / RATE)
+    room = np.zeros(n)
+    tail = times(1.6)
+    room[:tail.size] = rng.standard_normal(tail.size) * np.exp(-tail * 3.2) * 0.05
+    room[0] = 1
+    out = np.fft.irfft(np.fft.rfft(out) * np.fft.rfft(room) / (1 + (f / 900) ** 2) * (f > 90), n)
+    return out / out.std() + noise(s, band(120, 700, 0.8)) * 0.25
+
+
+def knock():
+    out = np.zeros(int(0.95 * RATE))
+    for at, gain in ((0.02, 0.8), (0.26, 0.7), (0.50, 1.0)):
+        t = times(0.16)
+        add(out, sum(np.sin(2 * np.pi * p * t) * np.exp(-t * d) * g for p, d, g in ((165, 38, 1), (330, 60, 0.6), (610, 95, 0.35))) + rng.standard_normal(t.size) * np.exp(-t * 420) * 0.5, at, gain)
+    return out
+
+
 def tick(pitch):
     u = times(0.05)
     return np.sin(2 * np.pi * pitch * u) * np.exp(-u * 120)
@@ -188,3 +243,8 @@ if __name__ == "__main__":
     save(out, "bird_2", whistle([(0.13, 2900, 2300, 150, 0.06), (0.10, 2500, 2700, 100, 0.05), (0.24, 2600, 1900, 200, 0.1)]), 0.4)
     save(out, "crow_0", np.concatenate([crow(), np.zeros(9000), crow(0.36, 500), np.zeros(9000), crow(0.3, 490)]), 0.5)
     save(out, "crow_1", np.concatenate([crow(0.4, 470), np.zeros(14000), crow(0.42, 455)]), 0.5)
+    # Added for Mission 2, at the end, so that the sounds above stay exactly as they were.
+    save(out, "sea_loop", sea(), 0.7)
+    save(out, "fire_loop", fire(), 0.7)
+    save(out, "crowd_loop", crowd(), 0.6)
+    save(out, "knock", knock(), 0.7)

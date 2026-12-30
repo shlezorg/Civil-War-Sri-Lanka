@@ -84,7 +84,7 @@
       "status": "source"
     },
     "m02.o03": {
-      "text": "Guide three families between hiding places",
+      "text": "Guide three families to the school",
       "status": "source"
     },
     "m02.o04": {
@@ -1517,6 +1517,314 @@
     },
     "ui.film.fiction": {
       "text": "The camp and its people are invented. The time is real.",
+      "status": "source"
+    },
+    "m02.i01": {
+      "text": "Wellawatte, Colombo. Monday, 25 July 1983.",
+      "status": "source"
+    },
+    "m02.i02": {
+      "text": "In these lanes, Sinhala, Tamil and Muslim families had lived wall to wall for years.",
+      "status": "source"
+    },
+    "m02.i03": {
+      "text": "The violence began in Borella the night before. By morning there was smoke over the city.",
+      "status": "source"
+    },
+    "m02.i04": {
+      "text": "Groups of men went from street to street. Witnesses say they carried lists of Tamil homes.",
+      "status": "source"
+    },
+    "m02.i05": {
+      "text": "Some neighbours joined them. Others opened their doors and hid the people next door.",
+      "status": "source"
+    },
+    "m02.i06": {
+      "text": "That morning, a young Tamil soldier was walking home on leave.",
+      "status": "source"
+    },
+    "m02.n01": {
+      "text": "Arul has three days of leave. The train did not stop, so he walked here along the line.",
+      "status": "source"
+    },
+    "m02.d04": {
+      "text": "Mother is in the third house. I cannot use the road. I have to go behind the houses.",
+      "status": "source"
+    },
+    "m02.l01": {
+      "text": "A family album lies in the drain. Somebody has stepped on it.",
+      "status": "source"
+    },
+    "m02.l02": {
+      "text": "The tailor was called Selvam. The sign is still warm.",
+      "status": "source"
+    },
+    "m02.l03": {
+      "text": "Two soldiers stand at the corner. They are looking the other way.",
+      "status": "source"
+    },
+    "m02.d05": {
+      "text": "Amma, it's me. Arul. Open the door.",
+      "status": "source"
+    },
+    "m02.d06": {
+      "text": "Why did you come here? If they see that uniform, they will beat you too.",
+      "status": "source"
+    },
+    "m02.d07": {
+      "text": "There is no time, Amma. Come now.",
+      "status": "source"
+    },
+    "m02.c01": {
+      "text": "I have the photograph. Nothing else matters.",
+      "status": "source"
+    },
+    "m02.c02": {
+      "text": "The papers of the house too. One day somebody will ask whose it was.",
+      "status": "source"
+    },
+    "m02.n02": {
+      "text": "Kamala locks the door. By evening there will be no door.",
+      "status": "source"
+    },
+    "m02.d08": {
+      "text": "Mister Gunapala. It's Arul. Kamala's son.",
+      "status": "source"
+    },
+    "m02.d09": {
+      "text": "Go away, child. There is nobody here but me.",
+      "status": "source"
+    },
+    "m02.c03": {
+      "text": "My mother is with me. We have nowhere else to go.",
+      "status": "source"
+    },
+    "m02.c04": {
+      "text": "I can hear a child crying in there. If I can hear it, they can too.",
+      "status": "source"
+    },
+    "m02.n03": {
+      "text": "For a while nothing moves. Then the bolt is drawn back.",
+      "status": "source"
+    },
+    "m02.d10": {
+      "text": "I worked on the railway for thirty years. I have no answer for that, son.",
+      "status": "source"
+    },
+    "m02.d11": {
+      "text": "The school beyond the lane is open. People are going there. But not all of us at once.",
+      "status": "source"
+    },
+    "m02.d12": {
+      "text": "Then one family at a time. I will walk in front.",
+      "status": "source"
+    },
+    "m02.d13": {
+      "text": "I am not afraid. I have walked this lane for thirty years.",
+      "status": "source"
+    },
+    "m02.d14": {
+      "text": "My wife cannot walk fast. Please, slowly.",
+      "status": "source"
+    },
+    "m02.d15": {
+      "text": "Slowly, then. Stay behind me.",
+      "status": "source"
+    },
+    "m02.d16": {
+      "text": "Yesterday I sold them bread. Today they know my name from a list.",
+      "status": "source"
+    },
+    "m02.d17": {
+      "text": "I will write it on another list, sir. A better one.",
+      "status": "source"
+    },
+    "m02.r01": {
+      "text": "Men on the road. Everyone goes back behind the wall.",
+      "status": "source"
+    },
+    "m02.r02": {
+      "text": "The first family is at the school.",
+      "status": "source"
+    },
+    "m02.r03": {
+      "text": "The second family is at the school.",
+      "status": "source"
+    },
+    "m02.r04": {
+      "text": "The third family is at the school.",
+      "status": "source"
+    },
+    "m02.d18": {
+      "text": "Hey. Which regiment are you? Who are these people?",
+      "status": "source"
+    },
+    "m02.c05": {
+      "text": "My family.",
+      "status": "source"
+    },
+    "m02.c06": {
+      "text": "People who need the road. You could walk with us.",
+      "status": "source"
+    },
+    "m02.d19": {
+      "text": "Nobody gave us an order. Go. I have seen nothing.",
+      "status": "source"
+    },
+    "m02.d20": {
+      "text": "That is what I will remember.",
+      "status": "source"
+    },
+    "m02.d21": {
+      "text": "You can write Tamil? Good. I only write Sinhala, and the names must be right.",
+      "status": "source"
+    },
+    "m02.d22": {
+      "text": "I am a clerk. Tell them to come to the table.",
+      "status": "source"
+    },
+    "m02.n04": {
+      "text": "He writes every name twice, in two alphabets. The queue does not get shorter.",
+      "status": "source"
+    },
+    "m02.c07": {
+      "text": "Write who has arrived. That is enough for today.",
+      "status": "source"
+    },
+    "m02.c08": {
+      "text": "Leave a page for the ones who have not come.",
+      "status": "source"
+    },
+    "m02.d23": {
+      "text": "The house is gone. You are here. Write that down too.",
+      "status": "source"
+    },
+    "m02.n05": {
+      "text": "Morning. Hundreds of people, and one tap.",
+      "status": "source"
+    },
+    "m02.n06": {
+      "text": "Of the eleven people in Gunapala's back room, two have not arrived.",
+      "status": "source"
+    },
+    "m02.d24": {
+      "text": "The first page is full.",
+      "status": "source"
+    },
+    "m02.n07": {
+      "text": "He turns the page, and calls the next family.",
+      "status": "source"
+    },
+    "m02.h01": {
+      "text": "The families, the lane, the neighbours and the school in this mission are invented.",
+      "status": "source"
+    },
+    "m02.h02": {
+      "text": "Anti-Tamil violence spread through Colombo and other areas in the days after 23 July 1983. Wellawatte was among the worst hit places.",
+      "status": "source"
+    },
+    "m02.h03": {
+      "text": "Reports from the time and later accounts say that attackers used voters’ lists, and that many Sinhalese people hid Tamil neighbours.",
+      "status": "source"
+    },
+    "m02.h04": {
+      "text": "The number killed is disputed. Reported estimates run from about 300 to more than 5,000. How far the violence was organised is also disputed.",
+      "status": "source"
+    },
+    "m02.h05": {
+      "text": "In August 1983 a newspaper counted more than 70,000 people in shelters in and around Colombo.",
+      "status": "source"
+    },
+    "m02.h06": {
+      "text": "These notes are provisional. A historian has not checked them yet.",
+      "status": "source"
+    },
+    "ui.results.m02.title": {
+      "text": "Two names are missing",
+      "status": "source"
+    },
+    "ui.results.m02.photograph": {
+      "text": "You took only the photograph. Kamala holds it all night.",
+      "status": "source"
+    },
+    "ui.results.m02.papers": {
+      "text": "You took the papers of the house. They will matter later.",
+      "status": "source"
+    },
+    "ui.results.m02.mother": {
+      "text": "You told Gunapala the truth, and he opened the door.",
+      "status": "source"
+    },
+    "ui.results.m02.child": {
+      "text": "You heard the child. Gunapala moved the families away from the window.",
+      "status": "source"
+    },
+    "ui.results.m02.family": {
+      "text": "You called three families yours. The soldier did not ask again.",
+      "status": "source"
+    },
+    "ui.results.m02.asked_soldier": {
+      "text": "You asked the soldier to walk with you. He stayed at the corner.",
+      "status": "source"
+    },
+    "ui.results.m02.arrived": {
+      "text": "You wrote down everyone who arrived.",
+      "status": "source"
+    },
+    "ui.results.m02.missing": {
+      "text": "You kept a page for the missing. People came to read it for weeks.",
+      "status": "source"
+    },
+    "ui.prompt.look": {
+      "text": "Look",
+      "status": "source"
+    },
+    "ui.prompt.knock": {
+      "text": "Knock",
+      "status": "source"
+    },
+    "ui.prompt.guide": {
+      "text": "Lead them to the school",
+      "status": "source"
+    },
+    "ui.prompt.register": {
+      "text": "Write the names",
+      "status": "source"
+    },
+    "ui.hint.wait": {
+      "text": "Wait behind the wall until the road is empty",
+      "status": "source"
+    },
+    "ui.hint.cross": {
+      "text": "The road is empty. Go now.",
+      "status": "source"
+    },
+    "ui.spoken_ta": {
+      "text": "in Tamil",
+      "status": "source"
+    },
+    "character.arul": {
+      "text": "Arul",
+      "status": "source"
+    },
+    "character.kamala": {
+      "text": "Kamala",
+      "status": "source"
+    },
+    "character.gunapala": {
+      "text": "Gunapala",
+      "status": "source"
+    },
+    "character.husband": {
+      "text": "A husband",
+      "status": "source"
+    },
+    "character.baker": {
+      "text": "The baker",
+      "status": "source"
+    },
+    "character.teacher": {
+      "text": "A teacher",
       "status": "source"
     }
   }

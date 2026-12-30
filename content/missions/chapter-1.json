@@ -195,6 +195,23 @@
             "S04"
           ],
           "check": "needs_research"
+        },
+        {
+          "classification": "fact",
+          "text": "Reports from the time and later accounts say that attackers used voters' lists.",
+          "sources": [
+            "S81"
+          ],
+          "check": "needs_research"
+        },
+        {
+          "classification": "fact",
+          "text": "Some Sinhalese residents hid Tamil neighbours, and schools, temples and churches were used as shelters.",
+          "sources": [
+            "S80",
+            "S82"
+          ],
+          "check": "needs_research"
         }
       ],
       "fictional_elements": "All families, the street layout and the shelter school.",

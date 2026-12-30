@@ -17,6 +17,8 @@ namespace EchoesNorth.Core
         public string Id { get; set; } = "";
         public string Speaker { get; set; } = "";
         public string Key { get; set; } = "";
+        /// <summary>The language that is heard, when it is not Sinhala. The answers to this line are spoken in it too.</summary>
+        public string? Spoken { get; set; }
         public string? Next { get; set; }
         public string? CompletesObjective { get; set; }
         public List<DialogueChoice> Choices { get; set; } = new List<DialogueChoice>();

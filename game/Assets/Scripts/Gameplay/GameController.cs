@@ -36,8 +36,10 @@ namespace EchoesNorth.Gameplay
         public GameState State { get; private set; } = GameState.Menu;
         public Localizer Text { get; private set; } = null!;
         public DialogueRunner? Dialogue { get; private set; }
-        /// <summary>The answer that Nimal is saying aloud, until the conversation goes on.</summary>
+        /// <summary>The answer that the player is saying aloud, until the conversation goes on.</summary>
         public string? Said { get; private set; }
+        /// <summary>The language of the line on the screen, when it is not Sinhala.</summary>
+        public string? SpokenLanguage { get; private set; }
         public bool InFilm => Dialogue != null && _talk == world.Film;
         /// <summary>How long the line on the screen stays when it goes on by itself.</summary>
         public float LineSeconds { get; private set; }
@@ -187,7 +189,7 @@ namespace EchoesNorth.Gameplay
             }
             Said = answer;
             voice.Say(answer);
-            world.Speaking(new DialogueNode { Speaker = "nimal", Key = answer }, player.transform);
+            world.Speaking(new DialogueNode { Speaker = Content.Hero, Key = answer }, player.transform);
             Changed?.Invoke();
         }
 
@@ -339,7 +341,8 @@ namespace EchoesNorth.Gameplay
 
         private void SayLine()
         {
-            var spoken = voice.Say(Dialogue!.Current!.Key);
+            SpokenLanguage = Dialogue!.Current!.Spoken;
+            var spoken = voice.Say(Dialogue.Current.Key);
             LineSeconds = spoken > 0 ? spoken + 1.9f : 5;
             _lineEnds = Time.time + LineSeconds;
         }
